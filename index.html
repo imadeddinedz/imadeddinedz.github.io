@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="data:,">
+  <link rel="canonical" href="https://imadeddine.pages.dev/">
   <title>Imad Eddine — Storefront Speed, Automation Rescue &amp; Playwright CI</title>
   <meta name="description" content="Preview-first fixed sprints for Shopify speed cleanup, n8n/Apps Script reliability, and Playwright + Axe WCAG CI regression gates.">
   <style>
@@ -21,7 +22,9 @@
     .metric { font-weight: 700; color: var(--accent); font-size: 0.95rem; margin-bottom: 6px; }
     .cta { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 8px; padding: 18px; margin-top: 28px; }
     a { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
-    ul { margin: 8px 0 0 18px; padding: 0; color: var(--muted); }
+    ul { margin: 10px 0 0 18px; padding: 0; color: var(--muted); }
+    li { margin-bottom: 12px; }
+    .ci-link { display: inline-block; margin-top: 4px; font-size: 0.92rem; }
     footer { margin-top: 40px; font-size: 0.9rem; color: var(--muted); }
   </style>
   <script type="application/ld+json">
@@ -29,8 +32,9 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Imad Eddine",
-    "url": "https://imadeddinedz.github.io/",
+    "url": "https://imadeddine.pages.dev/",
     "sameAs": [
+      "https://imadeddinedz.github.io/",
       "https://github.com/imadeddinedz",
       "https://contra.com/imad_eddine_6kio6u47/services"
     ],
@@ -82,10 +86,20 @@
           <p>Replaced opaque fire-and-forget Apps Script POSTs with verified JSON status responses, idempotency keys, and error-workflow dead-letter logging.</p>
         </article>
       </div>
+      <h3>Open-Source Tooling &amp; Live CI</h3>
       <ul>
-        <li><a href="https://github.com/imadeddinedz/shopify-bloat-audit">shopify-bloat-audit</a> &mdash; Open-source Shopify asset &amp; render-blocking scanner</li>
-        <li><a href="https://github.com/imadeddinedz/ops-automation-patterns">ops-automation-patterns</a> &mdash; n8n Error Trigger watchdog &amp; Apps Script <code>LockService</code> patterns</li>
-        <li><a href="https://github.com/imadeddinedz/playwright-axe-ci-starter">playwright-axe-ci-starter</a> &mdash; Semantic Playwright + <code>@axe-core/playwright</code> starter</li>
+        <li>
+          <a href="https://github.com/imadeddinedz/shopify-bloat-audit">shopify-bloat-audit</a> &mdash; Open-source Shopify asset &amp; render-blocking scanner<br>
+          <a class="ci-link" href="https://github.com/imadeddinedz/shopify-bloat-audit/actions/workflows/ci.yml">Live CI: shopify-bloat-audit (ruff + pytest)</a>
+        </li>
+        <li>
+          <a href="https://github.com/imadeddinedz/ops-automation-patterns">ops-automation-patterns</a> &mdash; n8n Error Trigger watchdog &amp; Apps Script <code>LockService</code> patterns<br>
+          <a class="ci-link" href="https://github.com/imadeddinedz/ops-automation-patterns/actions/workflows/ci.yml">Live CI: ops-automation-patterns (ruff + HMAC/idempotency tests)</a>
+        </li>
+        <li>
+          <a href="https://github.com/imadeddinedz/playwright-axe-ci-starter">playwright-axe-ci-starter</a> &mdash; Semantic Playwright + <code>@axe-core/playwright</code> starter<br>
+          <a class="ci-link" href="https://github.com/imadeddinedz/playwright-axe-ci-starter/actions/workflows/e2e.yml">Live CI: playwright-axe-ci-starter (Playwright + Axe E2E)</a>
+        </li>
       </ul>
     </section>
 
@@ -95,7 +109,7 @@
     </aside>
 
     <footer>
-      <p>Built cleanly in plain HTML/CSS with 0 third-party scripts and 0 tracking pixels.</p>
+      <p>Built cleanly in plain HTML/CSS with 0 third-party scripts and 0 tracking pixels. Canonical site: <a href="https://imadeddine.pages.dev/">imadeddine.pages.dev</a> &middot; GitHub Pages mirror: <a href="https://imadeddinedz.github.io/">imadeddinedz.github.io</a>.</p>
     </footer>
   </main>
 </body>
