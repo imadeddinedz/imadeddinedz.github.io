@@ -273,7 +273,7 @@
           <h3>Architecture Decisions</h3>
           <ul>
             <li><strong>4-Rung VFS Resolver:</strong> Matches <span class="mono">Exact AST → CoW VFS → Fuzzy Jaccard → SANDBOX_BLOCKED</span> so offline prompt-regression tests execute without mutating host directories.</li>
-            <li><strong>Single-Source DLP (`Scan == Redact`):</strong> Eliminates detector-vs-sanitizer regex drift across cassette sharing and loopback telemetry.</li>
+            <li><strong>Single-Source DLP (<span class="mono">Scan == Redact</span>):</strong> Eliminates detector-vs-sanitizer regex drift across cassette sharing and loopback telemetry.</li>
             <li><strong>Cryptographic <span class="mono" translate="no">mcp.lock</span>:</strong> Pins server tool definitions and UI metadata against mid-session rug pulls, invisible <span class="mono">U+E0000..E007F</span> Unicode tags, and cumulative slow-drip exfiltration.</li>
           </ul>
         </div>
@@ -287,7 +287,7 @@
       </div>
       <div class="study-footer">
         <span>Release <span class="mono">v0.1.0</span> · MIT License · Zero-CGO static builds across 6 OS/Arch targets</span>
-        <div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
           <a class="btn" href="https://imadeddinedz.github.io/wirevcr/">Launch WASM Playground</a>
           <a class="btn btn-primary" href="https://github.com/imadeddinedz/wirevcr">Inspect Source</a>
         </div>

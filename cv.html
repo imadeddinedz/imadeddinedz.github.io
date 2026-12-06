@@ -132,7 +132,54 @@
       }
     }
 
+    .focus-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      padding: 3px;
+      border-radius: 6px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--rule-strong);
+    }
+
+    .focus-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 0 6px;
+    }
+
+    .focus-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 140ms ease-out, color 140ms ease-out;
+    }
+
+    .focus-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    @media (hover: hover) {
+      .focus-btn[aria-pressed="false"]:hover {
+        background: #E2E8F0;
+      }
+    }
+
     .btn:focus-visible,
+    .focus-btn:focus-visible,
     a:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
@@ -239,10 +286,14 @@
 
     .summary-text {
       margin: 0;
+      padding-left: 7.5pt;
+      border-left: 2.25pt solid var(--accent);
       color: var(--ink-secondary);
       font-size: 8.65pt;
       line-height: 1.34;
       text-wrap: pretty;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
 
     /* Experience / Project Entries */
@@ -372,6 +423,10 @@
       .toolbar {
         margin: 10px 12px;
       }
+      .focus-btn {
+        min-height: 36px;
+        padding: 6px 10px;
+      }
       .sheet {
         width: calc(100% - 24px);
         min-height: auto;
@@ -425,6 +480,12 @@
       <span class="toolbar-title">Imad Eddine — ATS Single-Page CV</span>
     </div>
     <div class="toolbar-actions">
+      <div class="focus-group" role="group" aria-label="Role focus layout">
+        <span class="focus-label">Focus:</span>
+        <button class="focus-btn" type="button" data-focus="balanced" aria-pressed="true">Balanced</button>
+        <button class="focus-btn" type="button" data-focus="systems" aria-pressed="false">Systems &amp; Go</button>
+        <button class="focus-btn" type="button" data-focus="erp" aria-pressed="false">ERP &amp; Full-Stack</button>
+      </div>
       <a class="btn" href="./case-studies.html">Case Studies</a>
       <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
       <a class="btn btn-primary" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download PDF</a>
@@ -548,5 +609,62 @@
       </ul>
     </section>
   </main>
+
+  <script>
+    (function () {
+      const sheet = document.querySelector('main.sheet');
+      const roleEl = document.querySelector('.cv-role');
+      const getSection = (id) => {
+        const el = document.getElementById(id);
+        return el ? el.closest('section') : null;
+      };
+      const secSummary = getSection('sec-summary');
+      const secExp = getSection('sec-experience');
+      const secOss = getSection('sec-oss');
+      const secProj = getSection('sec-projects');
+      const secSkills = getSection('sec-skills-edu');
+      const buttons = Array.from(document.querySelectorAll('.focus-btn'));
+      if (!sheet || !roleEl || !secSummary || !secExp || !secOss || !secProj || !secSkills) return;
+
+      const defaultRole = roleEl.textContent.trim();
+      const presets = {
+        balanced: {
+          role: defaultRole,
+          order: [secSummary, secExp, secOss, secProj, secSkills]
+        },
+        systems: {
+          role: 'Systems, Security &amp; Infrastructure Engineer — Go, CLI Tooling &amp; CDP',
+          order: [secSummary, secOss, secExp, secProj, secSkills]
+        },
+        erp: {
+          role: 'Data-Automation, Enterprise Systems &amp; Full-Stack Engineer — SQL, Python &amp; TypeScript',
+          order: [secSummary, secExp, secProj, secOss, secSkills]
+        }
+      };
+
+      function applyFocus(mode, syncUrl) {
+        const cfg = presets[mode] || presets.balanced;
+        const activeMode = presets[mode] ? mode : 'balanced';
+        roleEl.innerHTML = cfg.role;
+        cfg.order.forEach((el) => sheet.appendChild(el));
+        buttons.forEach((btn) => {
+          btn.setAttribute('aria-pressed', btn.dataset.focus === activeMode ? 'true' : 'false');
+        });
+        if (syncUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          if (activeMode === 'balanced') url.searchParams.delete('focus');
+          else url.searchParams.set('focus', activeMode);
+          window.history.replaceState(null, '', url.pathname + url.search);
+        }
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => applyFocus(btn.dataset.focus, true));
+      });
+
+      const requested = new URLSearchParams(window.location.search).get('focus');
+      if (requested && presets[requested]) applyFocus(requested, false);
+    })();
+  </script>
 </body>
 </html>
