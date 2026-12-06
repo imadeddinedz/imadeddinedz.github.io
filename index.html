@@ -4,9 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="data:,">
-  <link rel="canonical" href="https://imadeddine.pages.dev/">
-  <title>Imad Eddine — Storefront Speed, Automation Rescue &amp; Playwright CI</title>
-  <meta name="description" content="Preview-first fixed sprints for Shopify speed cleanup, n8n/Apps Script reliability, and Playwright + Axe WCAG CI regression gates.">
+  <link rel="canonical" href="https://imadeddinedz.github.io/">
+  <title>Imad Eddine — Go Systems, AI Agent Tooling, Storefront Speed &amp; CI Engineering</title>
+  <meta name="description" content="Static Go (CGO_ENABLED=0) AI agent &amp; web-perf tooling (WireVCR, LoafTap), plus preview-first fixed sprints for Shopify speed cleanup, n8n/Apps Script reliability, and Playwright + Axe CI.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Imad Eddine — Go Systems, AI Agent Tooling, Storefront Speed &amp; CI">
+  <meta property="og:description" content="Creator of WireVCR (WASM AI agent flight recorder &amp; MCP firewall) and LoafTap (Go CDP LoAF profiler). Preview-first fixed sprints via Contra escrow ($0 upfront).">
+  <meta property="og:url" content="https://imadeddinedz.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Imad Eddine — Go Systems, AI Agent Tooling &amp; Performance Engineering">
+  <meta name="twitter:description" content="Pure-Go MCP/agent tooling (WireVCR, LoafTap), upstream Go OSS PRs, and preview-first Shopify/n8n/Playwright CI sprints.">
   <style>
     :root { --bg: #ffffff; --fg: #0f172a; --muted: #475569; --border: #cbd5e1; --card: #f8fafc; --accent: #0f766e; }
     * { box-sizing: border-box; }
@@ -21,6 +28,10 @@
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
     .metric { font-weight: 700; color: var(--accent); font-size: 0.95rem; margin-bottom: 6px; }
     .cta { background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 8px; padding: 18px; margin-top: 28px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; }
+    .btn { display: inline-block; padding: 8px 14px; border-radius: 6px; border: 1px solid var(--accent); text-decoration: none; font-size: 0.95rem; }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-secondary { background: #ffffff; color: var(--accent); }
     a { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
     ul { margin: 10px 0 0 18px; padding: 0; color: var(--muted); }
     li { margin-bottom: 12px; }
@@ -32,24 +43,51 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Imad Eddine",
-    "url": "https://imadeddine.pages.dev/",
+    "url": "https://imadeddinedz.github.io/",
     "sameAs": [
-      "https://imadeddinedz.github.io/",
       "https://github.com/imadeddinedz",
       "https://contra.com/imad_eddine_6kio6u47/services"
     ],
     "email": "mailto:dev.imadeddine@gmail.com",
-    "jobTitle": "Storefront Performance & Automation Engineer"
+    "jobTitle": "Systems, Performance & Automation Engineer"
   }
   </script>
 </head>
 <body>
   <main>
     <header>
-      <h1>Preview-first speed, automation, and CI fixes.</h1>
-      <p class="lead">I help Shopify stores, SaaS teams, and boutique agencies ship unblocked mobile checkouts, failure-proof n8n/Apps Script pipelines, and zero-flake Playwright + WCAG CI checks.</p>
+      <h1>Preview-first Go tooling, storefront speed, and CI fixes.</h1>
+      <p class="lead">I build pure-Go AI agent &amp; browser-performance tooling (<a href="https://github.com/imadeddinedz/wirevcr">WireVCR</a>, <a href="https://github.com/imadeddinedz/loaftap">LoafTap</a>) and ship fixed-scope sprints for Shopify checkout speed, n8n/Apps Script reliability, and zero-flake Playwright + WCAG CI gates.</p>
       <p><strong>Risk Reversal:</strong> Work runs on an unpublished duplicate theme or staging fork PR. You test the live preview and before/after traces first &mdash; <strong>$0 upfront</strong> until verified, released via <a href="https://contra.com/imad_eddine_6kio6u47/services">Contra escrow</a>.</p>
+      <div class="pill-row">
+        <a class="btn btn-primary" href="https://contra.com/imad_eddine_6kio6u47/services">Hire via Contra Escrow</a>
+        <a class="btn btn-secondary" href="https://imadeddinedz.github.io/wirevcr/">Try WireVCR WASM Playground</a>
+        <a class="btn btn-secondary" href="mailto:dev.imadeddine@gmail.com">Email Directly</a>
+      </div>
     </header>
+
+    <section aria-labelledby="oss-proof">
+      <h2 id="oss-proof">Verified Open-Source Systems &amp; Benchmarks</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://github.com/imadeddinedz/wirevcr">WireVCR</a> &middot; <a href="https://imadeddinedz.github.io/wirevcr/">Live WASM</a></h3>
+          <div class="metric">100% P/R (30 vectors) &middot; 92 &micro;s &middot; 1.8 MB gz</div>
+          <p>Static Go (<code>CGO_ENABLED=0</code>) AI-agent wire recorder, Plane-B CoW VFS sandbox replay, Needleman-Wunsch trajectory diff, 6-bucket Tokenflation &amp; prompt-cache-bust profiler, <code>mcp.lock</code> + DLP/SQL/Shell/CUA firewall &amp; <code>stdio</code> MCP server (<code>v0.1.0</code>, 6 OS/Arch targets + WASM).</p>
+          <a class="ci-link" href="https://github.com/imadeddinedz/wirevcr/actions/workflows/ci.yml">CI: Linux / macOS / Windows + WASM</a>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/imadeddinedz/loaftap">LoafTap</a> &middot; <a href="https://github.com/imadeddinedz/loaftap/releases/tag/v0.1.0">v0.1.0</a></h3>
+          <div class="metric">0% A/A FPR (100 trials) &middot; 0.00px delta prune</div>
+          <p>Pure-Go CDP profiler for W3C Long Animation Frames, Base64 VLQ source-map blame, 2-pass HAR-pinned 3P quarantine, layout-verified dead CSS pruning (<code>3,865 B</code> removed on fixture), Mann-Whitney U + Cliff&rsquo;s <code>d</code> CI gates &amp; <code>stdio</code> MCP server.</p>
+          <a class="ci-link" href="https://github.com/imadeddinedz/loaftap/actions/workflows/ci.yml">CI: Linux / macOS / Windows race tests</a>
+        </article>
+        <article class="card">
+          <h3>Upstream Go OSS: <a href="https://github.com/StaysUp/agentbus">StaysUp/agentbus</a></h3>
+          <div class="metric">PR #268 Approved &middot; 4/4 CI Checks Green</div>
+          <p>Authored <a href="https://github.com/StaysUp/agentbus/pull/268">PR #268</a> (<code>GET /sessions/{id}/context</code> &amp; <code>/search</code> 404 semantics &mdash; approved by contributor review, 4/4 CI green incl. macOS &amp; AppArmor jail) and peer-reviewed <a href="https://github.com/StaysUp/agentbus/pull/287">PR #287</a> (<code>APPROVED</code>).</p>
+        </article>
+      </div>
+    </section>
 
     <section aria-labelledby="services">
       <h2 id="services">Fixed-Scope Sprints</h2>
@@ -70,32 +108,25 @@
           <p>Replace brittle selectors with semantic locators, de-flake checkout suites across repeated CI runs, and block WCAG 2.0 AA regressions.</p>
         </article>
       </div>
+      <p><strong>Need Go/MCP tooling, CI evaluation harnesses, or custom agent guardrails?</strong> Scope directly via <a href="mailto:dev.imadeddine@gmail.com">email</a> or a custom <a href="https://contra.com/imad_eddine_6kio6u47/services">Contra contract</a>.</p>
     </section>
 
     <section aria-labelledby="teardowns">
-      <h2 id="teardowns">Technical Tear-Downs &amp; Tooling</h2>
+      <h2 id="teardowns">Reproducible Audits &amp; Open-Source Starters</h2>
       <div class="grid">
         <article class="card">
-          <h3>Case Trace: DTC Store Script Freeze</h3>
-          <div class="metric">8,980 ms &rarr; Sub-300 ms target</div>
-          <p>Identified stacked page-builder + review + CRM embeds stalling initial mobile tap responsiveness before Add to Cart, with duplicate-theme conditional loading checklist.</p>
+          <h3>LoafTap 3P Quarantine Trace</h3>
+          <div class="metric">88.0 ms &rarr; 61.0 ms blocking (-27 ms)</div>
+          <p>Multi-origin Chromium 158 trace isolating third-party blocking delta (<code>240 ms &rarr; 216 ms</code> LCP) and pruning <code>3,865 B</code> unused CSS with verified <code>0.00px</code> layout delta across desktop &amp; mobile viewports.</p>
         </article>
         <article class="card">
-          <h3>Case Trace: Silent Registration Loss</h3>
+          <h3>Automation Reliability Pattern</h3>
           <div class="metric">no-cors 403/500 trap resolved</div>
-          <p>Replaced opaque fire-and-forget Apps Script POSTs with verified JSON status responses, idempotency keys, and error-workflow dead-letter logging.</p>
+          <p>Replaced opaque fire-and-forget Apps Script POSTs with verified JSON status responses, HMAC verification, <code>LockService</code> concurrency guards, and n8n <code>Error Trigger</code> dead-letter alerting.</p>
         </article>
       </div>
-      <h3>Open-Source Tooling &amp; Live CI</h3>
+      <h3>Additional Open-Source Repositories &amp; Live CI</h3>
       <ul>
-        <li>
-          <a href="https://github.com/imadeddinedz/wirevcr">wirevcr</a> (<a href="https://imadeddinedz.github.io/wirevcr/">Live Browser WASM Playground</a>) &mdash; Single-binary Go (<code>CGO_ENABLED=0</code>) wire flight recorder, Plane-A/B CoW VFS sandbox replay, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation &amp; cache-bust profiler, cryptographic <code>mcp.lock</code> + DLP/SQL/Shell/CUA Driver firewall, TUI, embedded UI &amp; <code>stdio</code> MCP server<br>
-          <a class="ci-link" href="https://github.com/imadeddinedz/wirevcr/actions/workflows/ci.yml">Live CI: wirevcr (Linux / macOS / Windows tests, WASM &amp; GoReleaser v0.1.0)</a>
-        </li>
-        <li>
-          <a href="https://github.com/imadeddinedz/loaftap">loaftap</a> &mdash; Single-binary Go (<code>CGO_ENABLED=0</code>) CDP profiler for W3C Long Animation Frames, VLQ source-map blame, 2-pass HAR 3P quarantine, layout-verified dead CSS pruning (<code>.patch</code>), Mann-Whitney U + Cliff&rsquo;s <code>d</code> CI gates, embedded UI &amp; <code>stdio</code> MCP server<br>
-          <a class="ci-link" href="https://github.com/imadeddinedz/loaftap/actions/workflows/ci.yml">Live CI: loaftap (Linux / macOS / Windows race tests + GoReleaser v0.1.0)</a>
-        </li>
         <li>
           <a href="https://github.com/imadeddinedz/shopify-bloat-audit">shopify-bloat-audit</a> &mdash; Open-source Shopify asset &amp; render-blocking scanner<br>
           <a class="ci-link" href="https://github.com/imadeddinedz/shopify-bloat-audit/actions/workflows/ci.yml">Live CI: shopify-bloat-audit (ruff + pytest)</a>
@@ -117,7 +148,7 @@
     </aside>
 
     <footer>
-      <p>Built cleanly in plain HTML/CSS with 0 third-party scripts and 0 tracking pixels. Canonical site: <a href="https://imadeddine.pages.dev/">imadeddine.pages.dev</a> &middot; GitHub Pages mirror: <a href="https://imadeddinedz.github.io/">imadeddinedz.github.io</a>.</p>
+      <p>Built cleanly in plain HTML/CSS with 0 third-party scripts and 0 tracking pixels. Canonical site: <a href="https://imadeddinedz.github.io/">imadeddinedz.github.io</a> &middot; <a href="https://github.com/imadeddinedz">GitHub</a>.</p>
     </footer>
   </main>
 </body>
