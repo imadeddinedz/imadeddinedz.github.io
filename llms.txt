@@ -1,0 +1,34 @@
+# Imad Eddine (imadeddinedz)
+
+> Systems, data-automation & full-stack software engineer based in Chlef, Algeria (UTC+1 · CET full-day & 14:00–20:00 UTC+1 US East overlap).
+
+## Primary Links
+- Portfolio: https://imadeddinedz.github.io/
+- Case Studies & Architecture Notes: https://imadeddinedz.github.io/case-studies.html
+- Printable Web CV: https://imadeddinedz.github.io/cv.html
+- Single-Page ATS PDF Resume: https://imadeddinedz.github.io/Imad_Eddine_CV.pdf
+- WireVCR Live Browser WASM Playground: https://imadeddinedz.github.io/wirevcr/
+- GitHub: https://github.com/imadeddinedz
+- Contra Fixed-Scope Escrow Services: https://contra.com/imad_eddine_6kio6u47/services
+- Email: dev.imadeddine@gmail.com
+
+## Flagship Repositories
+- [WireVCR](https://github.com/imadeddinedz/wirevcr) (Go, CGO_ENABLED=0, MCP, WASM): Single-binary AI agent flight recorder, Plane-A/B Copy-on-Write VFS replay engine, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation & prompt-cache profiler, cryptographic `mcp.lock` + DLP/SQL/Shell/CUA firewall. Verified: 18/18 packages pass, 100.00% precision/recall on 30 corpus vectors, 92.0 us median analyze, 1.8 MB gzipped browser WASM engine.
+- [LoafTap](https://github.com/imadeddinedz/loaftap) (Go, CDP, RFC 6455, MCP): Chromium DevTools profiler for W3C Long Animation Frames, Base64 VLQ source-map blame, 2-pass HAR-pinned 3P quarantine, layout-verified dead CSS `.patch` pruner (3,865 B removed at 0.00px max box delta), and Mann-Whitney U + Cliff's d CI gates (0.00% vs 16.00% naive A/A false-positive rate across 100 trials).
+- [LendLoop](https://github.com/imadeddinedz/lendloop) (Next.js 15 App Router, Clerk, Convex, TypeScript, Tailwind v4, self-hosted n8n + Postgres): Privacy-first tool lending platform enforcing minimal public field projection, server-side RBAC + loan overlap guardrails, bidirectional constant-time HMAC-SHA256 webhooks with 300s replay tolerance, and idempotent notifications (20/20 Vitest specs passing).
+
+## Production Data Engineering & Founder Experience
+- Multi-Branch Legacy ERP to Power BI Consolidation (Chlef, Medea & Relizane, Algeria): Integrated 3 separate legacy showroom ERP databases across 3 Algerian wilayas into one unified Power BI reporting model plus a wholesale distribution depot ERP feed, automating cross-branch reconciliation.
+- OptiDZ (optidz.com, private repo, founder project): ERP schema auto-discovery, dirty-data normalization & business-aware AI SaaS built ~90% launch-ready (Electron local DB connector, Node.js/Express/Prisma/PostgreSQL backend, Next.js 14/TypeScript UI, AWS Bedrock AI assistant, Terraform IaC) prior to losing AWS account access.
+
+## Upstream Go Contributions (Open PRs & Reviews)
+- https://github.com/dagucloud/dagu/pull/4694 — Prevent command substitution of expanded variables in eval fields
+- https://github.com/dagucloud/dagu/pull/4703 — Share WEBHOOK_PAYLOAD_FILE copy with isolated steps & reset retry state
+- https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
+- https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
+- https://github.com/kenn-io/agentsview/pull/3675 — Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
+- https://github.com/StaysUp/agentbus/pull/268 — Return 404 consistently across session context & search endpoints (Fixes #260, contributor-approved)
+- https://github.com/StaysUp/agentbus/pull/287 — Peer review approval on session event filter alignment
+
+## Education
+- B.A. in Economics (In Progress) — Hassiba Benbouali University of Chlef (UHBC, El Hassania Campus), Chlef, Algeria.

@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#05070B" />
+  <title>Engineering Case Studies &amp; ADRs — Imad Eddine</title>
+  <meta name="description" content="Architectural deep dives and failure post-mortems across WireVCR, LoafTap, Multi-Wilaya Legacy ERP to Power BI, OptiDZ, and LendLoop." />
+  <link rel="canonical" href="https://imadeddinedz.github.io/case-studies.html" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/ibm-plex-serif-600.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face {
+      font-family: 'IBM Plex Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url('./fonts/ibm-plex-sans-var.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'IBM Plex Serif';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('./fonts/ibm-plex-serif-600.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400 500;
+      font-display: swap;
+      src: url('./fonts/jetbrains-mono-var.woff2') format('woff2');
+    }
+
+    :root,
+    html[data-theme="dark"] {
+      --bg-void: #05070B;
+      --bg-plate: #0C1018;
+      --bg-plate-2: #121826;
+      --bg-pill: rgba(12, 16, 24, 0.82);
+      --ink-primary: #F8FAFC;
+      --ink-secondary: #C3CFE0;
+      --ink-muted: #8E9EB8;
+      --border-subtle: rgba(148, 163, 184, 0.18);
+      --border-specular: rgba(255, 255, 255, 0.14);
+      --border-control: #64748B;
+      --accent: #1D4ED8;
+      --accent-hover: #1E40AF;
+      --accent-text: #7BB4FF;
+      --accent-tint: rgba(37, 99, 235, 0.18);
+      --emerald: #34D399;
+      --emerald-bg: #064E3B;
+      --emerald-ink: #6EE7B7;
+      --focus-ring: #60A5FA;
+    }
+
+    html[data-theme="light"] {
+      --bg-void: #F3F5F8;
+      --bg-plate: #FFFFFF;
+      --bg-plate-2: #EEF2F7;
+      --bg-pill: rgba(255, 255, 255, 0.90);
+      --ink-primary: #0B121B;
+      --ink-secondary: #334155;
+      --ink-muted: #52627A;
+      --border-subtle: #DCE2EA;
+      --border-specular: rgba(11, 18, 27, 0.08);
+      --border-control: #64748B;
+      --accent: #0E4D92;
+      --accent-hover: #09376B;
+      --accent-text: #0E4D92;
+      --accent-tint: #E8F0FA;
+      --emerald: #0B5D40;
+      --emerald-bg: #E6F4EE;
+      --emerald-ink: #0B5D40;
+      --focus-ring: #0E4D92;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      scroll-padding-top: 96px;
+      background: var(--bg-void);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      background: var(--bg-void);
+      color: var(--ink-primary);
+      overflow-x: clip;
+    }
+    a { color: var(--accent-text); text-underline-offset: 3px; }
+    :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+    .skip-link {
+      position: absolute; inset-block-start: -120px; inset-inline-start: 16px;
+      z-index: 200; padding: 10px 16px; background: var(--accent); color: #FFFFFF;
+      font-weight: 600; border-radius: 6px; text-decoration: none;
+    }
+    .skip-link:focus { inset-block-start: 14px; }
+
+    .container { width: 100%; max-width: 1040px; margin-inline: auto; padding-inline: 24px; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.9em; font-variant-numeric: tabular-nums; }
+
+    .nav-wrap {
+      padding: 14px 16px 0;
+    }
+    @media (min-width: 820px) {
+      .nav-wrap { position: sticky; top: 0; z-index: 100; }
+    }
+    .nav-pill {
+      max-width: 1120px; margin-inline: auto; padding: 10px 16px;
+      background: var(--bg-pill); border: 1px solid var(--border-subtle);
+      border-top-color: var(--border-specular); border-radius: 12px;
+      backdrop-filter: blur(14px);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--ink-primary); text-decoration: none; font-weight: 700;
+    }
+    .nav-links {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px;
+      list-style: none; margin: 0; padding: 0;
+    }
+    .nav-link {
+      display: inline-flex; align-items: center; min-height: 40px; padding-inline: 4px;
+      color: var(--ink-secondary); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+    }
+    @media (hover: hover) {
+      .nav-link:hover { color: var(--accent-text); text-decoration: underline; }
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 40px; padding: 8px 14px; border-radius: 6px;
+      border: 1px solid var(--border-control); background: var(--bg-plate); color: var(--ink-primary);
+      font-family: inherit; font-size: 0.875rem; font-weight: 600; text-decoration: none; cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent); border-color: #60A5FA; color: #FFFFFF;
+    }
+    @media (hover: hover) {
+      .btn:hover { background: var(--bg-plate-2); }
+      .btn-primary:hover { background: var(--accent-hover); }
+    }
+
+    .hero {
+      padding: 56px 0 36px;
+      background-image: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(37, 99, 235, 0.16), transparent 70%);
+    }
+    h1 {
+      font-family: 'IBM Plex Serif', Georgia, serif;
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
+      font-weight: 600; line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 14px;
+    }
+    .lead { margin: 0 0 24px; color: var(--ink-secondary); max-width: 64ch; font-size: 1.0625rem; }
+
+    .toc {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      padding: 14px 16px; background: var(--bg-plate);
+      border: 1px solid var(--border-subtle); border-radius: 10px;
+    }
+    .toc a {
+      display: inline-flex; align-items: center; min-height: 36px; padding: 4px 10px;
+      border-radius: 5px; background: var(--bg-plate-2); font-size: 0.875rem; font-weight: 600; text-decoration: none;
+    }
+
+    .study {
+      margin-block: 28px;
+      background: var(--bg-plate);
+      border: 1px solid var(--border-subtle);
+      border-top-color: var(--border-specular);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .study-kicker {
+      display: inline-block; margin-bottom: 8px;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.8rem;
+      color: var(--emerald); font-weight: 500;
+    }
+    h2 {
+      font-family: 'IBM Plex Serif', Georgia, serif;
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      font-weight: 600; margin: 0 0 12px; letter-spacing: -0.02em;
+    }
+    .study p { color: var(--ink-secondary); max-width: 68ch; margin: 0 0 14px; }
+
+    .adr-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px;
+    }
+    .adr-box {
+      min-width: 0; background: var(--bg-plate-2); border: 1px solid var(--border-subtle);
+      border-radius: 8px; padding: 18px;
+    }
+    .adr-box h3 {
+      margin: 0 0 8px; font-size: 1rem; color: var(--ink-primary);
+    }
+    .adr-box ul {
+      margin: 0; padding-left: 18px; color: var(--ink-secondary); font-size: 0.92rem; display: grid; gap: 6px;
+    }
+    .adr-box strong { color: var(--ink-primary); }
+
+    .study-footer {
+      margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border-subtle);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      font-size: 0.875rem; color: var(--ink-muted);
+    }
+
+    footer {
+      padding: 36px 0 48px; border-top: 1px solid var(--border-subtle);
+      color: var(--ink-muted); font-size: 0.9rem;
+    }
+    .footer-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+    }
+
+    @media (max-width: 780px) {
+      .adr-grid { grid-template-columns: minmax(0, 1fr); }
+      .study { padding: 20px 16px; }
+      .container { padding-inline: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="nav-wrap">
+    <header class="nav-pill">
+      <a class="brand" href="./index.html">
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#0F172A"/>
+          <path d="M18 19h8M22 19v26M18 45h8" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linecap="square"/>
+          <path d="M35 19h13M35 19v26M35 32h10.5M35 45h13" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="square"/>
+        </svg>
+        <span>Imad Eddine</span>
+      </a>
+      <nav aria-label="Case studies navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="./index.html">Portfolio Home</a></li>
+          <li><a class="nav-link" href="./cv.html">Web CV</a></li>
+          <li><button type="button" class="btn" id="theme-toggle" aria-pressed="false">Light Mode</button></li>
+          <li><a class="btn btn-primary" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download CV</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <h1>Engineering Case Studies &amp; Architecture Notes</h1>
+      <p class="lead">Technical trade-offs, failure modes, and measured outcomes across production data consolidation, pure-Go tooling, and full-stack security guarantees.</p>
+      <nav class="toc" aria-label="Jump to case study">
+        <a href="#wirevcr-adr">01 · WireVCR CoW &amp; WrapStdio</a>
+        <a href="#loaftap-adr">02 · LoafTap MWU &amp; CSS Prune</a>
+        <a href="#erp-bi-adr">03 · 3-Wilaya ERP → Power BI + OptiDZ</a>
+        <a href="#lendloop-adr">04 · LendLoop Security &amp; HMAC</a>
+      </nav>
+    </section>
+
+    <article class="study" id="wirevcr-adr">
+      <span class="study-kicker">CASE 01 · SYSTEMS &amp; AI AGENT SECURITY · GO + JS/WASM</span>
+      <h2>WireVCR: Non-Destructive Agent Replay &amp; Pipe-Drain Concurrency</h2>
+      <p>
+        Standard HTTP VCR cassettes break immediately when a system prompt or MCP schema edits a single sentence—causing coding agents to alter file read paths or retry shell steps. WireVCR pairs live Plane-A sandboxing with an in-memory Copy-on-Write (<span class="mono" translate="no">io/fs</span>) Plane-B engine that resolves tool arguments deterministically across four fallback rungs.
+      </p>
+      <div class="adr-grid">
+        <div class="adr-box">
+          <h3>Architecture Decisions</h3>
+          <ul>
+            <li><strong>4-Rung VFS Resolver:</strong> Matches <span class="mono">Exact AST → CoW VFS → Fuzzy Jaccard → SANDBOX_BLOCKED</span> so offline prompt-regression tests execute without mutating host directories.</li>
+            <li><strong>Single-Source DLP (`Scan == Redact`):</strong> Eliminates detector-vs-sanitizer regex drift across cassette sharing and loopback telemetry.</li>
+            <li><strong>Cryptographic <span class="mono" translate="no">mcp.lock</span>:</strong> Pins server tool definitions and UI metadata against mid-session rug pulls, invisible <span class="mono">U+E0000..E007F</span> Unicode tags, and cumulative slow-drip exfiltration.</li>
+          </ul>
+        </div>
+        <div class="adr-box">
+          <h3>Root Cause Resolved &amp; Proof</h3>
+          <ul>
+            <li><strong>Cross-Platform <span class="mono" translate="no">WrapStdio</span> Race:</strong> <span class="mono">cmd.Wait()</span> closed pipes concurrently while <span class="mono">StdoutPipe()</span> readers had not finished draining, causing intermittent failures across Windows and macOS runners.</li>
+            <li><strong>Measured Performance:</strong> <span class="mono">92.0 µs</span> median session analyze, <span class="mono">346.0 µs</span> CoW replay, <span class="mono">100.00%</span> P/R on <span class="mono">30</span> security corpus vectors, <span class="mono">18/18</span> Go packages green, and <span class="mono">1.8 MB</span> gzipped browser WASM runtime.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="study-footer">
+        <span>Release <span class="mono">v0.1.0</span> · MIT License · Zero-CGO static builds across 6 OS/Arch targets</span>
+        <div>
+          <a class="btn" href="https://imadeddinedz.github.io/wirevcr/">Launch WASM Playground</a>
+          <a class="btn btn-primary" href="https://github.com/imadeddinedz/wirevcr">Inspect Source</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="study" id="loaftap-adr">
+      <span class="study-kicker">CASE 02 · CHROMIUM INTERNALS &amp; CI STATS · GO + CDP</span>
+      <h2>LoafTap: Replacing Noisy Lighthouse Averages with MWU + HAR Quarantine</h2>
+      <p>
+        Single-run mean Lighthouse thresholds trigger double-digit false positives on shared CI runners because upstream third-party scripts and OS scheduling jitter skew paint timings randomly.
+      </p>
+      <div class="adr-grid">
+        <div class="adr-box">
+          <h3>Why Static &amp; Naive Gates Failed</h3>
+          <ul>
+            <li><strong>CDN Jitter &amp; 3P Drift:</strong> LoafTap records a first pass and replays 1P-only vs 1P+3P locally via CDP <span class="mono">Fetch.fulfillRequest</span>, attributing transitive <span class="mono">Network.Initiator</span> chains cleanly.</li>
+            <li><strong>Statistical Guardrail:</strong> Replaces raw <span class="mono">&gt;15 ms</span> averages with two-sided Mann-Whitney U and Cliff’s <span class="mono">d</span> effect size. Across <span class="mono">100</span> shared-CPU A/A trials (<span class="mono">n=7/arm</span>), A/A false positives dropped from <span class="mono">16.00%</span> to <span class="mono">0.00%</span> while keeping <span class="mono">81.00%</span> TPR on <span class="mono">+60 ms</span> regressions.</li>
+          </ul>
+        </div>
+        <div class="adr-box">
+          <h3>Shadow-Verified Dead CSS Pruning</h3>
+          <ul>
+            <li><strong>Safety Before Diffs:</strong> Reconciles Blink <span class="mono">CSS.stopRuleUsageTracking</span> coverage against AST byte spans while preserving <span class="mono">@keyframes</span>, <span class="mono">@font-face</span>, and dynamic hover/focus states.</li>
+            <li><strong>Invariant Assertion:</strong> Injects the pruned CSS on desktop (<span class="mono">1280×800</span>) and mobile (<span class="mono">390×844</span>) viewports via CDP <span class="mono">Fetch</span>, asserting <span class="mono">0.00px</span> landmark bounding-box drift before emitting a <span class="mono">.patch</span> (<span class="mono">3,865 B</span> pruned across <span class="mono">30</span> rules).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="study-footer">
+        <span>Release <span class="mono">v0.1.0</span> · Direct RFC 6455 WebSocket + <span class="mono">stdio</span> MCP Server</span>
+        <a class="btn btn-primary" href="https://github.com/imadeddinedz/loaftap">Inspect LoafTap on GitHub</a>
+      </div>
+    </article>
+
+    <article class="study" id="erp-bi-adr">
+      <span class="study-kicker">CASE 03 · PRODUCTION DATA SYSTEMS · ALGERIA ERPs + OPTIDZ</span>
+      <h2>Multi-Wilaya Legacy ERP Consolidation &amp; OptiDZ Architecture</h2>
+      <p>
+        Before focusing on developer and CI tooling, I solved operational reporting fragmentation directly inside Algerian multi-branch retail and distribution businesses—and productized those schema lessons into OptiDZ.
+      </p>
+      <div class="adr-grid">
+        <div class="adr-box">
+          <h3>3-Wilaya &amp; Wholesale Depot Consolidation</h3>
+          <ul>
+            <li><strong>Chlef, Médéa &amp; Relizane Showrooms:</strong> Joined <span class="mono">3</span> separate legacy showroom ERP databases lacking shared primary keys into one unified Power BI reporting model.</li>
+            <li><strong>Wholesale Distribution Depot:</strong> Connected a wholesale depot’s legacy database straight to Power BI, automating daily stock valuation, sales velocity, and cross-branch margin reconciliation without staff manual spreadsheet merges.</li>
+          </ul>
+        </div>
+        <div class="adr-box">
+          <h3>OptiDZ Founder Build (<span class="mono">optidz.com</span> · ~90% Complete)</h3>
+          <ul>
+            <li><strong>Desktop Extraction + API:</strong> Built an <span class="mono">Electron</span> local connector feeding a <span class="mono">Node.js / Express / Prisma / PostgreSQL</span> normalization backend that auto-detects dirty legacy ERP tables.</li>
+            <li><strong>UI &amp; Business AI:</strong> Shipped a <span class="mono">Next.js 14 / TypeScript</span> executive portal, <span class="mono">AWS Bedrock</span> conversational analyst over company tables, and <span class="mono">Terraform</span> infrastructure (~90% launch-ready before AWS account access loss).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="study-footer">
+        <span>Production Power BI Modeling · SQL · Prisma · PostgreSQL · Electron · Next.js 14 · AWS Bedrock</span>
+        <a class="btn" href="./cv.html">View Full CV Timeline</a>
+      </div>
+    </article>
+
+    <article class="study" id="lendloop-adr">
+      <span class="study-kicker">CASE 04 · FULL-STACK APPLICATION &amp; AUTOMATION · NEXT.JS + CONVEX + N8N</span>
+      <h2>LendLoop: Zero-Leak Catalog Projections &amp; Bidirectional HMAC Automation</h2>
+      <p>
+        Built as a complete reference implementation for regulated and privacy-conscious SaaS workflows combining modern Next.js React 19 UI, Clerk authentication, Convex server mutations, and self-hosted Postgres-backed n8n pipelines.
+      </p>
+      <div class="adr-grid">
+        <div class="adr-box">
+          <h3>Data &amp; Auth Guardrails</h3>
+          <ul>
+            <li><strong>Minimal Public Projection:</strong> Unauthenticated catalog queries call <span class="mono">sanitizePublicTool</span>, projecting only <span class="mono">{ _id, name, category, status }</span> and stripping owner/borrower PII server-side.</li>
+            <li><strong>State-Machine Integrity:</strong> Clerk JWT claims verify identity while Convex mutations strictly enforce inclusive date-overlap validation, self-borrow blocking, and valid state transitions.</li>
+          </ul>
+        </div>
+        <div class="adr-box">
+          <h3>Signed Workflow Reliability</h3>
+          <ul>
+            <li><strong>Constant-Time HMAC + Skew Guard:</strong> Outbound webhooks and inbound n8n callbacks validate <span class="mono">${timestamp}.${rawBody}</span> signatures in constant time and reject stale requests beyond <span class="mono">300s</span>.</li>
+            <li><strong>20/20 Automated Vitest Specs:</strong> Verified domain overlaps, HMAC skew boundaries, opaque <span class="mono">usr_&lt;hex12&gt;</span> PII masking, and idempotent reminder keys (<span class="mono">overdue:&lt;loanId&gt;:&lt;YYYY-MM-DD&gt;</span>).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="study-footer">
+        <span>Next.js 15 · Clerk · Convex · Tailwind v4 · Self-Hosted n8n · 20/20 Vitest Passing</span>
+        <a class="btn btn-primary" href="https://github.com/imadeddinedz/lendloop">Inspect LendLoop Repo</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Imad Eddine · Chlef, Algeria (UTC+1) · dev.imadeddine@gmail.com</span>
+      <div>
+        <a href="./index.html">Portfolio</a> ·
+        <a href="./cv.html">Web CV</a> ·
+        <a href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download PDF</a> ·
+        <a href="https://github.com/imadeddinedz">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        root.setAttribute('data-theme', saved);
+      }
+      function syncBtn() {
+        if (!btn) return;
+        const isLight = root.getAttribute('data-theme') === 'light';
+        btn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+        btn.textContent = isLight ? 'Obsidian Mode' : 'Light Mode';
+      }
+      syncBtn();
+      if (btn) {
+        btn.addEventListener('click', function () {
+          const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+          syncBtn();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

