@@ -21,12 +21,12 @@
 - Multi-Branch Legacy ERP to Power BI Consolidation (Chlef, Medea & Relizane, Algeria): Integrated 3 separate legacy showroom ERP databases across 3 Algerian wilayas into one unified Power BI reporting model plus a wholesale distribution depot ERP feed, automating cross-branch reconciliation.
 - OptiDZ (optidz.com, private repo, founder project): ERP schema auto-discovery, dirty-data normalization & business-aware AI SaaS built ~90% launch-ready (Electron local DB connector, Node.js/Express/Prisma/PostgreSQL backend, Next.js 14/TypeScript UI, AWS Bedrock AI assistant, Terraform IaC) prior to losing AWS account access.
 
-## Upstream Go Contributions (Open PRs & Reviews)
+## Upstream Go Contributions (Merged & Open PRs)
 - https://github.com/dagucloud/dagu/pull/4694 — Prevent command substitution of expanded variables in eval fields
 - https://github.com/dagucloud/dagu/pull/4703 — Share WEBHOOK_PAYLOAD_FILE copy with isolated steps & reset retry state
 - https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
 - https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
-- https://github.com/kenn-io/agentsview/pull/3675 — Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
+- https://github.com/kenn-io/agentsview/pull/3675 — [MERGED] Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
 - https://github.com/StaysUp/agentbus/pull/268 — Return 404 consistently across session context & search endpoints (Fixes #260, contributor-approved)
 - https://github.com/StaysUp/agentbus/pull/287 — Peer review approval on session event filter alignment
 
