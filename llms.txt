@@ -27,6 +27,7 @@
 - https://github.com/dagucloud/dagu/pull/4694 — Prevent command substitution of expanded variables in eval fields
 - https://github.com/dagucloud/dagu/pull/4703 — Share WEBHOOK_PAYLOAD_FILE copy with isolated steps & reset retry state
 - https://github.com/dagucloud/dagu/pull/4738 — Renew scheduler lock lease before planner flushes & cancel/await Init on Stop (Fixes #4725)
+- https://github.com/dagucloud/dagu/pull/4740 — Serialize GitSync local DAG writes, deletes, and handoffs under DAG store write lock (Fixes #4726)
 - https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
 - https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
 - https://github.com/kenn-io/agentsview/pull/3675 — [MERGED] Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
