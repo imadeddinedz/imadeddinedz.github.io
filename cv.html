@@ -474,7 +474,7 @@
   </style>
 </head>
 <body>
-  <div class="toolbar no-print">
+  <nav class="toolbar no-print" aria-label="CV controls and export">
     <div class="toolbar-left">
       <a class="btn" href="./index.html">Back to Portfolio</a>
       <span class="toolbar-title">Imad Eddine — ATS Single-Page CV</span>
@@ -490,7 +490,7 @@
       <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
       <a class="btn btn-primary" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf">Download PDF</a>
     </div>
-  </div>
+  </nav>
 
   <main class="sheet" aria-label="Curriculum Vitae of Imad Eddine">
     <header class="cv-header">
@@ -544,12 +544,21 @@
 
       <article class="entry">
         <div class="entry-head">
+          <h3 class="entry-title">PkgWall — Pure-Go Supply-Chain Firewall &amp; Pre-Install AST Diff</h3>
+          <span class="entry-meta"><a class="inline-link" href="https://github.com/imadeddinedz/pkgwall">github.com/imadeddinedz/pkgwall</a> · <a class="inline-link" href="https://imadeddinedz.github.io/pkgwall/">Live WASM</a> · <span class="mono" translate="no">v0.1.0</span></span>
+        </div>
+        <ul class="bullets">
+          <li><strong>Engine &amp; Live WASM:</strong> Pure-Go (<span class="mono" translate="no">CGO_ENABLED=0</span>) deobfuscation, Go/JS/TS/Python AST &amp; lifecycle scanner, taint tracker, BFS CVE reachability, capability differ, <span translate="no">mcp</span> server, and live browser WASM tarball/OSV analyzer (<span class="mono">11/11</span> Go packages green; <span class="mono">100.0%</span> P/R on 32 fixtures; 42-file monorepo in <span class="mono">62.96 ms</span>).</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
           <h3 class="entry-title">WireVCR — AI Agent Flight Recorder &amp; MCP Firewall</h3>
           <span class="entry-meta"><a class="inline-link" href="https://github.com/imadeddinedz/wirevcr">github.com/imadeddinedz/wirevcr</a> · <a class="inline-link" href="https://imadeddinedz.github.io/wirevcr/">Live WASM</a> · <span class="mono" translate="no">v0.1.0</span></span>
         </div>
         <ul class="bullets">
-          <li><strong>Engine &amp; Verification:</strong> Engineered a single-binary (<span class="mono" translate="no">CGO_ENABLED=0</span>) HTTP/SSE/MCP wire recorder, Plane-A/B Copy-on-Write (<span class="mono" translate="no">io/fs</span>) <span style="white-space:nowrap;">4-rung</span> replay sandbox, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation + cache-bust profiler, cryptographic <span translate="no">mcp.lock</span> + DLP/SQL/Shell/CUA guard, TUI, and <span translate="no">1.8 MB</span> gzipped browser WASM engine (<span class="mono">18/18</span> Go packages pass; <span class="mono">100.00%</span> P/R on 30 corpus vectors; <span class="mono">92.0 µs</span> median analyze).</li>
-          <li><strong>Cross-Platform Concurrency Fix:</strong> Diagnosed and resolved a pipe-draining race in <span class="mono" translate="no">WrapStdio</span> (<span class="mono" translate="no">StdoutPipe</span> read before <span class="mono" translate="no">cmd.Wait</span>), restoring passing CI across Linux, macOS, Windows, Android ARM64, and WASM targets.</li>
+          <li><strong>Engine &amp; Concurrency Fix:</strong> Single-binary (<span class="mono" translate="no">CGO_ENABLED=0</span>) HTTP/SSE/MCP flight recorder, Plane-A/B CoW (<span class="mono" translate="no">io/fs</span>) replay sandbox, Needleman-Wunsch differ, 6-bucket Tokenflation profiler, <span translate="no">mcp.lock</span> guard, and <span translate="no">1.8 MB</span> WASM engine (<span class="mono">18/18</span> Go packages; <span class="mono">100%</span> P/R; <span class="mono">92.0 µs</span> median); fixed <span class="mono" translate="no">WrapStdio</span> pipe race for green 5-OS CI.</li>
         </ul>
       </article>
 
@@ -566,10 +575,10 @@
       <article class="entry">
         <div class="entry-head">
           <h3 class="entry-title">Upstream Go PRs (<span translate="no">dagu</span>, <span translate="no">deeporg</span>, <span translate="no">agentsview</span>, <span translate="no">agentbus</span>)</h3>
-          <span class="entry-meta">1 Merged · 5 Open PRs</span>
+          <span class="entry-meta">1 Merged · 6 Open PRs</span>
         </div>
         <ul class="bullets">
-          <li><strong>Workflow Security &amp; Runtime (<a class="inline-link" href="https://github.com/dagucloud/dagu/pull/4694">dagu #4694</a>, <a class="inline-link" href="https://github.com/dagucloud/dagu/pull/4703">#4703</a>):</strong> Prevented shell command substitution of expanded variables in <span class="mono">eval</span> fields; fixed untrusted webhook payload file propagation across isolated steps and reset stale evaluated state before inline retries.</li>
+          <li><strong>Workflow Security &amp; Scheduler HA (<a class="inline-link" href="https://github.com/dagucloud/dagu/pull/4694">dagu #4694</a>, <a class="inline-link" href="https://github.com/dagucloud/dagu/pull/4703">#4703</a>, <a class="inline-link" href="https://github.com/dagucloud/dagu/pull/4738">#4738</a>):</strong> Prevented <span class="mono">eval</span> shell substitution; propagated <span class="mono">WEBHOOK_PAYLOAD_FILE</span> to isolated steps; renewed lock leases with bounded timeout before planner flushes and canceled/awaited concurrent <span class="mono">Init</span> on <span class="mono">Stop</span>.</li>
           <li><strong>Config Persistence &amp; CAS (<a class="inline-link" href="https://github.com/dosco/deeporg/pull/701">deeporg #701</a>, <a class="inline-link" href="https://github.com/dosco/deeporg/pull/702">#702</a>):</strong> Persisted <span class="mono">gj_config</span> apply writes to managed artifact stores and added version-checked compare-and-swap (CAS) config updates to prevent lost concurrent writes.</li>
           <li><strong>Parser &amp; HTTP API Integrity (<a class="inline-link" href="https://github.com/kenn-io/agentsview/pull/3675">agentsview #3675 merged</a>, <a class="inline-link" href="https://github.com/StaysUp/agentbus/pull/268">agentbus #268</a>, <a class="inline-link" href="https://github.com/StaysUp/agentbus/pull/287">#287 review</a>):</strong> Added OpenClaw SQLite <span class="mono">schema_version 43</span> decoding with UTF-16 surrogate tolerance; unified missing-session 404 guards across context/search API routes (contributor-approved, all CI checks passing) and completed peer review approval on <span class="mono">#287</span>.</li>
         </ul>

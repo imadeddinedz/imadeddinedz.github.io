@@ -7,12 +7,14 @@
 - Case Studies & Architecture Notes: https://imadeddinedz.github.io/case-studies.html
 - Printable Web CV: https://imadeddinedz.github.io/cv.html
 - Single-Page ATS PDF Resume: https://imadeddinedz.github.io/Imad_Eddine_CV.pdf
+- PkgWall Live Browser WASM Workbench: https://imadeddinedz.github.io/pkgwall/
 - WireVCR Live Browser WASM Playground: https://imadeddinedz.github.io/wirevcr/
 - GitHub: https://github.com/imadeddinedz
 - Contra Fixed-Scope Escrow Services: https://contra.com/imad_eddine_6kio6u47/services
 - Email: dev.imadeddine@gmail.com
 
 ## Flagship Repositories
+- [PkgWall](https://github.com/imadeddinedz/pkgwall) (Go, CGO_ENABLED=0, MCP, WASM): Pre-install static AST capability diff, multi-stage deobfuscation, env->net taint tracking, BFS entrypoint reachability, and live npm/OSV inspection (`https://imadeddinedz.github.io/pkgwall/`). Verified: `11/11` Go packages pass, `100.0%` P/R/F1 across `32` corpus fixtures, `42`-file Next.js/Convex scan in `62.96 ms`.
 - [WireVCR](https://github.com/imadeddinedz/wirevcr) (Go, CGO_ENABLED=0, MCP, WASM): Single-binary AI agent flight recorder, Plane-A/B Copy-on-Write VFS replay engine, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation & prompt-cache profiler, cryptographic `mcp.lock` + DLP/SQL/Shell/CUA firewall. Verified: 18/18 packages pass, 100.00% precision/recall on 30 corpus vectors, 92.0 us median analyze, 1.8 MB gzipped browser WASM engine.
 - [LoafTap](https://github.com/imadeddinedz/loaftap) (Go, CDP, RFC 6455, MCP): Chromium DevTools profiler for W3C Long Animation Frames, Base64 VLQ source-map blame, 2-pass HAR-pinned 3P quarantine, layout-verified dead CSS `.patch` pruner (3,865 B removed at 0.00px max box delta), and Mann-Whitney U + Cliff's d CI gates (0.00% vs 16.00% naive A/A false-positive rate across 100 trials).
 - [LendLoop](https://github.com/imadeddinedz/lendloop) (Next.js 15 App Router, Clerk, Convex, TypeScript, Tailwind v4, self-hosted n8n + Postgres): Privacy-first tool lending platform enforcing minimal public field projection, server-side RBAC + loan overlap guardrails, bidirectional constant-time HMAC-SHA256 webhooks with 300s replay tolerance, and idempotent notifications (20/20 Vitest specs passing).
@@ -24,6 +26,7 @@
 ## Upstream Go Contributions (Merged & Open PRs)
 - https://github.com/dagucloud/dagu/pull/4694 — Prevent command substitution of expanded variables in eval fields
 - https://github.com/dagucloud/dagu/pull/4703 — Share WEBHOOK_PAYLOAD_FILE copy with isolated steps & reset retry state
+- https://github.com/dagucloud/dagu/pull/4738 — Renew scheduler lock lease before planner flushes & cancel/await Init on Stop (Fixes #4725)
 - https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
 - https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
 - https://github.com/kenn-io/agentsview/pull/3675 — [MERGED] Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)

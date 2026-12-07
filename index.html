@@ -40,6 +40,7 @@
       "sameAs": [
         "https://github.com/imadeddinedz",
         "https://contra.com/imad_eddine_6kio6u47/services",
+        "https://imadeddinedz.github.io/pkgwall/",
         "https://imadeddinedz.github.io/wirevcr/"
       ],
       "knowsAbout": [
@@ -1100,12 +1101,12 @@
             <aside class="hero-topology" aria-label="Live runtime systems summary">
               <div class="topo-head">
                 <span>Production &amp; Tooling Mesh</span>
-                <span class="mono" style="color:var(--emerald);">5 Open · 1 Merged PR</span>
+                <span class="mono" style="color:var(--emerald);">6 Open · 1 Merged PR</span>
               </div>
-              <svg class="sim-svg" viewBox="0 0 460 198" role="img" aria-label="Vector signal topology linking WireVCR WASM, LoafTap CDP, 3-Wilaya ERP to Power BI, and LendLoop n8n pipelines">
+              <svg class="sim-svg" viewBox="0 0 460 198" role="img" aria-label="Vector signal topology linking WireVCR WASM, PkgWall AST, LoafTap CDP, 3-Wilaya ERP to Power BI, and LendLoop n8n pipelines">
                 <rect x="16" y="16" width="176" height="44" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.3"/>
-                <text x="104" y="35" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">WireVCR (Go + WASM)</text>
-                <text x="104" y="50" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">CoW VFS · 92µs · 100% P/R</text>
+                <text x="104" y="35" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">PkgWall &amp; WireVCR (WASM)</text>
+                <text x="104" y="50" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">AST/Taint · CoW VFS · 100% P/R</text>
 
                 <rect x="16" y="76" width="176" height="44" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="1.3"/>
                 <text x="104" y="95" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">LoafTap (RFC 6455 CDP)</text>
@@ -1122,14 +1123,14 @@
 
                 <rect x="286" y="54" width="158" height="88" rx="8" fill="#0B1220" stroke="#60A5FA" stroke-width="1.5"/>
                 <text x="365" y="80" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verified Outputs</text>
-                <text x="365" y="99" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">dagu #4694 · #4703</text>
+                <text x="365" y="99" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">dagu #4694 · #4703 · #4738</text>
                 <text x="365" y="114" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">deeporg #701 · #702</text>
                 <text x="365" y="129" fill="#C6D1E2" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">agentsview · agentbus</text>
               </svg>
               <div class="topo-metrics">
                 <div class="topo-kpi">
-                  <div class="topo-kpi-val">18/18 · 20/20</div>
-                  <div class="topo-kpi-lbl">WireVCR Go &amp; LendLoop Vitest</div>
+                  <div class="topo-kpi-val">11/11 · 18/18</div>
+                  <div class="topo-kpi-lbl">PkgWall &amp; WireVCR Go Suites</div>
                 </div>
                 <div class="topo-kpi">
                   <div class="topo-kpi-val">UTC+1 Sync</div>
@@ -1147,7 +1148,8 @@
               <h2 id="sim-heading" style="font-size:0.96rem; font-weight:700; margin:0; color:var(--ink-primary);">Interactive Architecture &amp; Telemetry Workbench</h2>
             </div>
             <div class="tablist" role="tablist" aria-label="Interactive engineering systems">
-              <button type="button" class="tab-btn" role="tab" id="tab-wirevcr" aria-selected="true" aria-controls="panel-wirevcr" tabindex="0">WireVCR · Replay &amp; Diff</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-pkgwall" aria-selected="true" aria-controls="panel-pkgwall" tabindex="0">PkgWall · Live OSV &amp; AST</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-wirevcr" aria-selected="false" aria-controls="panel-wirevcr" tabindex="-1">WireVCR · Replay &amp; Diff</button>
               <button type="button" class="tab-btn" role="tab" id="tab-loaftap" aria-selected="false" aria-controls="panel-loaftap" tabindex="-1">LoafTap · Flamegraph</button>
               <button type="button" class="tab-btn" role="tab" id="tab-erp" aria-selected="false" aria-controls="panel-erp" tabindex="-1">ERP → Power BI + OptiDZ</button>
               <button type="button" class="tab-btn" role="tab" id="tab-lendloop" aria-selected="false" aria-controls="panel-lendloop" tabindex="-1">LendLoop · HMAC Guard</button>
@@ -1155,8 +1157,57 @@
             </div>
           </div>
 
+          <!-- PANEL 0: PKGWALL LIVE NPM + OSV + WASM WORKBENCH -->
+          <div class="sim-panel" role="tabpanel" id="panel-pkgwall" aria-labelledby="tab-pkgwall">
+            <div class="sim-grid">
+              <div>
+                <h3 class="sim-title">PkgWall — Live npm + OSV.dev Audit &amp; WASM Capability Diff</h3>
+                <p class="sim-copy">Queries real <span class="mono">registry.npmjs.org</span> metadata and live <span class="mono">api.osv.dev</span> advisories on click, or opens the compiled <span class="mono">pkgwall.wasm</span> tarball AST/taint workbench.</p>
+
+                <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+                  <label for="pkgwall-pkg-input" class="visually-hidden">npm package name</label>
+                  <input id="pkgwall-pkg-input" type="text" value="lodash" placeholder="npm package (e.g. lodash)" style="flex:1 1 130px;min-width:0;padding:8px 10px;border-radius:8px;border:1px solid var(--border-control);background:var(--bg-canvas);color:var(--ink-primary);font-family:var(--mono);font-size:0.84rem;" />
+                  <label for="pkgwall-ver-input" class="visually-hidden">npm version</label>
+                  <input id="pkgwall-ver-input" type="text" value="4.17.20" placeholder="version" style="flex:0 1 92px;min-width:0;padding:8px 10px;border-radius:8px;border:1px solid var(--border-control);background:var(--bg-canvas);color:var(--ink-primary);font-family:var(--mono);font-size:0.84rem;" />
+                  <button type="button" id="pkgwall-query-btn" class="btn btn-primary btn-sm">Query Live API</button>
+                </div>
+
+                <div class="scenario-bar" role="group" aria-label="Real npm registry packages">
+                  <button type="button" class="chip-btn pkg-preset" data-pkg="lodash" data-ver="4.17.20" aria-pressed="false">lodash@4.17.20 (Live OSV)</button>
+                  <button type="button" class="chip-btn pkg-preset" data-pkg="chalk" data-ver="5.3.0" aria-pressed="false">chalk@5.3.0 (Clean ESM)</button>
+                </div>
+
+                <div class="meter-card" aria-live="polite">
+                  <div class="meter-head">
+                    <span>Live API Status (No Pre-Run Mock Data)</span>
+                    <span class="mono" id="pkgwall-status" style="color:var(--emerald-ink);">READY</span>
+                  </div>
+                  <p id="pkgwall-summary" style="margin:0; font-size:0.875rem; color:var(--ink-secondary);">
+                    Click Query Live API above for real registry + OSV lookup, or launch the full client-side Go WASM binary to inspect uncompressed .tgz/.whl AST &amp; taint paths.
+                  </p>
+                </div>
+
+                <div class="cta-row">
+                  <a class="btn btn-primary btn-sm" href="https://imadeddinedz.github.io/pkgwall/">Launch PkgWall WASM Workbench</a>
+                  <a class="btn btn-sm" href="https://github.com/imadeddinedz/pkgwall">Inspect Go Repo</a>
+                </div>
+              </div>
+
+              <div class="terminal-box">
+                <div class="terminal-bar">
+                  <span id="pkgwall-term-title">pkgwall (idle — awaiting live input)</span>
+                  <button type="button" class="copy-cmd-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/imadeddinedz/pkgwall/main/scripts/install.sh | sh">Copy Install</button>
+                </div>
+                <pre class="terminal-pre" id="pkgwall-term-pre" tabindex="0" role="region" aria-label="PkgWall live npm and OSV output" translate="no">Engine idle cleanly (zero hardcoded output on boot).
+- Live endpoint A : https://registry.npmjs.org/&lt;pkg&gt;/&lt;ver&gt;
+- Live endpoint B : https://api.osv.dev/v1/query
+- Full tarball AST: https://imadeddinedz.github.io/pkgwall/</pre>
+              </div>
+            </div>
+          </div>
+
           <!-- PANEL 1: WIREVR INTERACTIVE + NEEDLEMAN-WUNSCH DIFF -->
-          <div class="sim-panel" role="tabpanel" id="panel-wirevcr" aria-labelledby="tab-wirevcr">
+          <div class="sim-panel" role="tabpanel" id="panel-wirevcr" aria-labelledby="tab-wirevcr" hidden>
             <div class="sim-grid">
               <div>
                 <h3 class="sim-title">WireVCR — Plane-B CoW VFS Replay &amp; Trajectory Diff</h3>
@@ -1574,10 +1625,24 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
             <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Go Systems</button>
             <button type="button" class="filter-btn" data-filter="starters" aria-pressed="false">Full-Stack &amp; QA</button>
           </div>
-          <p id="ledger-status" class="ledger-status" role="status" aria-live="polite">Showing 11 of 11 entries</p>
+          <p id="ledger-status" class="ledger-status" role="status" aria-live="polite">Showing 13 of 13 entries</p>
         </div>
 
         <div class="plate" id="ledger-list">
+          <article class="ledger-row" data-category="upstream">
+            <div>
+              <div class="ledger-repo" translate="no">dagucloud/dagu</div>
+              <span class="ledger-id">PR #4738 · Fixes #4725</span>
+            </div>
+            <div class="ledger-desc">
+              <strong>Renewed scheduler lock leases before planner watermark flushes &amp; canceled concurrent <span class="mono">Init</span> on <span class="mono">Stop</span>.</strong> Bounded hung <span class="mono">Heartbeat</span> renewals, wired supervisor leases into project units, and eliminated watcher double-close races.
+            </div>
+            <div class="ledger-actions">
+              <span class="badge">Open PR</span>
+              <a class="ledger-link" href="https://github.com/dagucloud/dagu/pull/4738">Inspect dagu #4738</a>
+            </div>
+          </article>
+
           <article class="ledger-row" data-category="upstream">
             <div>
               <div class="ledger-repo" translate="no">dagucloud/dagu</div>
@@ -1673,6 +1738,20 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
             <div class="ledger-actions">
               <span class="badge ok">Review Approved</span>
               <a class="ledger-link" href="https://github.com/StaysUp/agentbus/pull/287">Inspect review #287</a>
+            </div>
+          </article>
+
+          <article class="ledger-row" data-category="systems">
+            <div>
+              <div class="ledger-repo" translate="no">imadeddinedz/pkgwall</div>
+              <span class="ledger-id">Go + WASM · v0.1.0</span>
+            </div>
+            <div class="ledger-desc">
+              <strong>Pre-install package diff firewall, deobfuscation &amp; taint reachability analyzer.</strong> Scans Go, JS/TS &amp; Python archives via <span class="mono">io/fs</span> with <span class="mono">api.osv.dev</span> CVE matching and a live browser WASM workbench (<span class="mono">100.0%</span> P/R across 32 corpus vectors; 42-file monorepo in 62.96 ms).
+            </div>
+            <div class="ledger-actions">
+              <a class="badge ok" href="https://imadeddinedz.github.io/pkgwall/">Live WASM</a>
+              <a class="ledger-link" href="https://github.com/imadeddinedz/pkgwall">View PkgWall Repo</a>
             </div>
           </article>
 
@@ -1817,6 +1896,7 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
         <li><a href="./cv.html">Web CV</a></li>
         <li><a href="./case-studies.html">Case Studies</a></li>
         <li><a href="https://github.com/imadeddinedz">GitHub</a></li>
+        <li><a href="https://imadeddinedz.github.io/pkgwall/">PkgWall WASM</a></li>
         <li><a href="https://imadeddinedz.github.io/wirevcr/">WireVCR WASM</a></li>
         <li><a href="https://contra.com/imad_eddine_6kio6u47/services">Contra Services</a></li>
       </ul>
@@ -1834,9 +1914,11 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
       <li><a class="cmdk-item" role="option" href="./Imad_Eddine_CV.pdf" download="Imad_Eddine_CV.pdf" data-terms="cv resume pdf download ats"><span>Download Single-Page ATS CV (PDF)</span><span class="cmdk-meta">PDF · 1 Page</span></a></li>
       <li><a class="cmdk-item" role="option" href="./cv.html" data-terms="web cv printable resume roles"><span>Open Role-Tailorable Web CV</span><span class="cmdk-meta">/cv.html</span></a></li>
       <li><a class="cmdk-item" role="option" href="./case-studies.html" data-terms="case studies architecture adr deep dive"><span>Read Deep-Dive Engineering Case Studies</span><span class="cmdk-meta">/case-studies.html</span></a></li>
+      <li><a class="cmdk-item" role="option" href="https://imadeddinedz.github.io/pkgwall/" data-terms="pkgwall wasm supply chain osv ast taint go"><span>Launch PkgWall Live WASM Package Firewall</span><span class="cmdk-meta">Live Engine</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://imadeddinedz.github.io/wirevcr/" data-terms="wirevcr wasm playground go replay"><span>Launch WireVCR Browser WASM Playground</span><span class="cmdk-meta">Live Engine</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/imadeddinedz/loaftap" data-terms="loaftap cdp performance profiler css"><span>Inspect LoafTap Repository</span><span class="cmdk-meta">Go + CDP</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/imadeddinedz/lendloop" data-terms="lendloop nextjs clerk convex n8n"><span>Inspect LendLoop Platform</span><span class="cmdk-meta">20/20 Vitest</span></a></li>
+      <li><a class="cmdk-item" role="option" href="https://github.com/dagucloud/dagu/pull/4738" data-terms="dagu pr 4738 lock lease flush upstream"><span>Inspect dagucloud/dagu #4738 (Fixes #4725)</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/dagucloud/dagu/pull/4694" data-terms="dagu pr 4694 security eval upstream"><span>Inspect dagucloud/dagu #4694</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/dosco/deeporg/pull/702" data-terms="deeporg pr 702 cas upstream go"><span>Inspect dosco/deeporg #702</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://contra.com/imad_eddine_6kio6u47/services" data-terms="contra sprint escrow hire book"><span>Book Fixed-Scope Sprint on Contra</span><span class="cmdk-meta">$249–$399</span></a></li>
@@ -2260,6 +2342,71 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
         });
       });
 
+      // 11b. Live PkgWall npm + OSV.dev Lookup (Real CORS API calls on click only)
+      async function queryLivePkgWall(pkgName, ver) {
+        const pkg = (pkgName || '').trim();
+        const v = (ver || '').trim();
+        const st = document.getElementById('pkgwall-status');
+        const sum = document.getElementById('pkgwall-summary');
+        const title = document.getElementById('pkgwall-term-title');
+        const pre = document.getElementById('pkgwall-term-pre');
+        if (!pkg || !v || !st || !pre) return;
+        st.textContent = 'FETCHING…';
+        st.style.color = 'var(--amber)';
+        title.textContent = pkg + '@' + v + ' (live HTTP fetch)';
+        try {
+          const encoded = pkg.startsWith('@') ? '@' + encodeURIComponent(pkg.slice(1)) : encodeURIComponent(pkg);
+          const [npmResp, osvResp] = await Promise.all([
+            fetch('https://registry.npmjs.org/' + encoded + '/' + encodeURIComponent(v)),
+            fetch('https://api.osv.dev/v1/query', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ package: { name: pkg, ecosystem: 'npm' }, version: v })
+            })
+          ]);
+          if (!npmResp.ok) throw new Error('npm HTTP ' + npmResp.status);
+          const manifest = await npmResp.json();
+          const osv = osvResp.ok ? await osvResp.json() : { vulns: [] };
+          const vulns = Array.isArray(osv.vulns) ? osv.vulns : [];
+          const scripts = manifest.scripts ? Object.keys(manifest.scripts) : [];
+          const hasLifecycle = scripts.some(k => /^(preinstall|install|postinstall|prepare)$/.test(k));
+          st.textContent = (vulns.length > 0 || hasLifecycle) ? (vulns.length + ' CVEs') : 'CLEAN';
+          st.style.color = (vulns.length > 0 || hasLifecycle) ? 'var(--danger)' : 'var(--emerald-ink)';
+          sum.textContent = 'Live data returned from registry.npmjs.org + api.osv.dev: ' + vulns.length + ' known advisories, tarball: ' + (manifest.dist?.tarball ? 'ready' : 'n/a') + '.';
+          pre.textContent = JSON.stringify({
+            package: manifest.name,
+            version: manifest.version,
+            lifecycle_scripts: scripts.filter(k => /^(preinstall|install|postinstall|prepare)$/.test(k)),
+            dependencies_count: Object.keys(manifest.dependencies || {}).length,
+            osv_advisories_count: vulns.length,
+            osv_ids: vulns.slice(0, 6).map(x => x.id),
+            tarball_url: manifest.dist?.tarball || '',
+            wasm_tarball_scanner: 'https://imadeddinedz.github.io/pkgwall/'
+          }, null, 2);
+        } catch (err) {
+          st.textContent = 'ERROR';
+          st.style.color = 'var(--danger)';
+          sum.textContent = 'Live lookup failed: ' + err.message;
+          pre.textContent = 'Error querying live registry: ' + err.message;
+        }
+      }
+      const pkgBtn = document.getElementById('pkgwall-query-btn');
+      if (pkgBtn) {
+        pkgBtn.addEventListener('click', function () {
+          queryLivePkgWall(document.getElementById('pkgwall-pkg-input').value, document.getElementById('pkgwall-ver-input').value);
+        });
+      }
+      document.querySelectorAll('.pkg-preset').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.pkg-preset').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+          const p = btn.getAttribute('data-pkg');
+          const v = btn.getAttribute('data-ver');
+          document.getElementById('pkgwall-pkg-input').value = p;
+          document.getElementById('pkgwall-ver-input').value = v;
+          queryLivePkgWall(p, v);
+        });
+      });
+
       // 12. Real Client-Side Bloat Audit Scanner Demo
       const scanFixtures = {
         shopify: {
@@ -2320,8 +2467,13 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
         };
         preEl.textContent = JSON.stringify(report, null, 2);
       }
-      analyzeSample('shopify');
+      document.getElementById('scan-verdict').textContent = 'READY';
+      document.getElementById('scan-verdict').style.color = 'var(--emerald-ink)';
+      document.getElementById('scan-summary').textContent = 'Select a sample payload below or scan this live page DOM in your browser.';
+      document.getElementById('scan-term-title').textContent = 'shopify-bloat-audit (ready)';
+      document.getElementById('scan-term-pre').textContent = 'Click a button above to parse HTML with DOMParser or inspect live page <head> scripts, CLS images, and JSON-LD.';
       document.querySelectorAll('.scan-preset').forEach(function (btn) {
+        btn.setAttribute('aria-pressed', 'false');
         btn.addEventListener('click', function () {
           document.querySelectorAll('.scan-preset').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
           analyzeSample(btn.getAttribute('data-scan'));

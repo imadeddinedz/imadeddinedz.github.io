@@ -255,15 +255,47 @@
       <h1>Engineering Case Studies &amp; Architecture Notes</h1>
       <p class="lead">Technical trade-offs, failure modes, and measured outcomes across production data consolidation, pure-Go tooling, and full-stack security guarantees.</p>
       <nav class="toc" aria-label="Jump to case study">
-        <a href="#wirevcr-adr">01 · WireVCR CoW &amp; WrapStdio</a>
-        <a href="#loaftap-adr">02 · LoafTap MWU &amp; CSS Prune</a>
-        <a href="#erp-bi-adr">03 · 3-Wilaya ERP → Power BI + OptiDZ</a>
-        <a href="#lendloop-adr">04 · LendLoop Security &amp; HMAC</a>
+        <a href="#pkgwall-adr">01 · PkgWall AST &amp; Taint Diff</a>
+        <a href="#wirevcr-adr">02 · WireVCR CoW &amp; WrapStdio</a>
+        <a href="#loaftap-adr">03 · LoafTap MWU &amp; CSS Prune</a>
+        <a href="#erp-bi-adr">04 · 3-Wilaya ERP → Power BI + OptiDZ</a>
+        <a href="#lendloop-adr">05 · LendLoop Security &amp; HMAC</a>
       </nav>
     </section>
 
+    <article class="study" id="pkgwall-adr">
+      <span class="study-kicker">CASE 01 · SUPPLY-CHAIN SECURITY &amp; AST ANALYSIS · GO + WASM</span>
+      <h2>PkgWall: Pre-Install Capability Diffing &amp; Zero-Upload WASM Inspection</h2>
+      <p>
+        Standard audit CLIs flag transitive lockfile CVEs without proving reachability and completely miss novel malicious install scripts hidden behind Base64, hex, or dynamic string assembly inside minor package bumps.
+      </p>
+      <div class="adr-grid">
+        <div class="adr-box">
+          <h3>Compound Taint, Deobfuscation &amp; BFS Reachability</h3>
+          <ul>
+            <li><strong>Multi-Stage Normalization:</strong> Decodes <span class="mono">Base64</span>, <span class="mono">Hex</span>, <span class="mono">String.fromCharCode</span>, and string concatenation across Go, JS/TS, Python (<span class="mono">setup.py</span>), and <span class="mono">package.json</span> lifecycle scripts.</li>
+            <li><strong>Deterministic Accuracy &amp; Speed:</strong> Skips build artifacts (<span class="mono">node_modules</span>, <span class="mono">.next</span>, <span class="mono">vendor</span>) in <span class="mono">ScanFS</span>, hitting <span class="mono">100.0%</span> P/R/F1 across <span class="mono">32</span> corpus vectors and scanning a <span class="mono">42</span>-file Next.js/Convex monorepo in <span class="mono">62.96 ms</span>.</li>
+          </ul>
+        </div>
+        <div class="adr-box">
+          <h3>Live Browser WASM Tarball + OSV.dev Workbench</h3>
+          <ul>
+            <li><strong>In-Memory Archive Decoding:</strong> Compiled Go packages (<span class="mono">pkgwall.wasm</span>) unpack <span class="mono">.tgz</span>/<span class="mono">.whl</span>/<span class="mono">.zip</span> archives via <span class="mono">archive/tar</span> and <span class="mono">archive/zip</span> in browser memory with zero disk writes or backend uploads.</li>
+            <li><strong>Zero Auto-Run Mocks:</strong> Boots cleanly to <span class="mono">READY</span> and fetches real npm tarballs from <span class="mono">registry.npmjs.org</span> plus live <span class="mono">api.osv.dev</span> advisories on user action.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="study-footer">
+        <span>Release <span class="mono">v0.1.0</span> · MIT License · <span class="mono">11/11</span> Go packages green on Ubuntu, Windows &amp; macOS</span>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a class="btn" href="https://imadeddinedz.github.io/pkgwall/">Launch WASM Workbench</a>
+          <a class="btn btn-primary" href="https://github.com/imadeddinedz/pkgwall">Inspect Source</a>
+        </div>
+      </div>
+    </article>
+
     <article class="study" id="wirevcr-adr">
-      <span class="study-kicker">CASE 01 · SYSTEMS &amp; AI AGENT SECURITY · GO + JS/WASM</span>
+      <span class="study-kicker">CASE 02 · SYSTEMS &amp; AI AGENT SECURITY · GO + JS/WASM</span>
       <h2>WireVCR: Non-Destructive Agent Replay &amp; Pipe-Drain Concurrency</h2>
       <p>
         Standard HTTP VCR cassettes break immediately when a system prompt or MCP schema edits a single sentence—causing coding agents to alter file read paths or retry shell steps. WireVCR pairs live Plane-A sandboxing with an in-memory Copy-on-Write (<span class="mono" translate="no">io/fs</span>) Plane-B engine that resolves tool arguments deterministically across four fallback rungs.
