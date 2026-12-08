@@ -30,6 +30,7 @@
 - https://github.com/dagucloud/dagu/pull/4740 — Serialize GitSync local DAG writes, deletes, and handoffs under DAG store write lock (Fixes #4726)
 - https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
 - https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
+- https://github.com/wundergraph/graphql-go-tools/pull/1812 — Flatten arbitrarily nested arrays during GraphQL federation fetch path entity selection
 - https://github.com/kenn-io/agentsview/pull/3675 — [MERGED] Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
 - https://github.com/StaysUp/agentbus/pull/268 — Return 404 consistently across session context & search endpoints (Fixes #260, contributor-approved)
 - https://github.com/StaysUp/agentbus/pull/287 — Peer review approval on session event filter alignment

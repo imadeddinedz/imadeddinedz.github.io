@@ -1101,7 +1101,7 @@
             <aside class="hero-topology" aria-label="Live runtime systems summary">
               <div class="topo-head">
                 <span>Production &amp; Tooling Mesh</span>
-                <span class="mono" style="color:var(--emerald);">7 Open · 1 Merged PR</span>
+                <span class="mono" style="color:var(--emerald);">8 Open · 1 Merged PR</span>
               </div>
               <svg class="sim-svg" viewBox="0 0 460 198" role="img" aria-label="Vector signal topology linking WireVCR WASM, PkgWall AST, LoafTap CDP, 3-Wilaya ERP to Power BI, and LendLoop n8n pipelines">
                 <rect x="16" y="16" width="176" height="44" rx="6" fill="#0F172A" stroke="#3B82F6" stroke-width="1.3"/>
@@ -1124,7 +1124,7 @@
                 <rect x="286" y="54" width="158" height="88" rx="8" fill="#0B1220" stroke="#60A5FA" stroke-width="1.5"/>
                 <text x="365" y="80" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verified Outputs</text>
                 <text x="365" y="99" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="8.6" text-anchor="middle">dagu #4694 #4703 #4738 #4740</text>
-                <text x="365" y="114" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">deeporg #701 · #702</text>
+                <text x="365" y="114" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="9.0" text-anchor="middle">deeporg #701·702 · gql-tools #1812</text>
                 <text x="365" y="129" fill="#C6D1E2" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">agentsview · agentbus</text>
               </svg>
               <div class="topo-metrics">
@@ -1625,7 +1625,7 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
             <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Go Systems</button>
             <button type="button" class="filter-btn" data-filter="starters" aria-pressed="false">Full-Stack &amp; QA</button>
           </div>
-          <p id="ledger-status" class="ledger-status" role="status" aria-live="polite">Showing 14 of 14 entries</p>
+          <p id="ledger-status" class="ledger-status" role="status" aria-live="polite">Showing 15 of 15 entries</p>
         </div>
 
         <div class="plate" id="ledger-list">
@@ -1696,6 +1696,20 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
             <div class="ledger-actions">
               <span class="badge">Open PR</span>
               <a class="ledger-link" href="https://github.com/dosco/deeporg/pull/701">Inspect deeporg #701</a>
+            </div>
+          </article>
+
+          <article class="ledger-row" data-category="upstream">
+            <div>
+              <div class="ledger-repo" translate="no">wundergraph/graphql-go-tools</div>
+              <span class="ledger-id">PR #1812 · Federation</span>
+            </div>
+            <div class="ledger-desc">
+              <strong>Flattened nested lists (<span class="mono">[[T]]</span>, <span class="mono">[[[T]]]</span>) in GraphQL federation <span class="mono">selectItems</span>.</strong> Preserved zero-alloc 1D fast paths and added 2-subgraph HTTP federation tests covering nullable matrices and polymorphic interfaces.
+            </div>
+            <div class="ledger-actions">
+              <span class="badge">Open PR</span>
+              <a class="ledger-link" href="https://github.com/wundergraph/graphql-go-tools/pull/1812">Inspect gql-tools #1812</a>
             </div>
           </article>
 
@@ -1936,6 +1950,7 @@ Deterministic: <span class="tok-pass">true</span> · Median Analyze: 92.0 µs
       <li><a class="cmdk-item" role="option" href="https://github.com/dagucloud/dagu/pull/4738" data-terms="dagu pr 4738 lock lease flush upstream"><span>Inspect dagucloud/dagu #4738 (Fixes #4725)</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/dagucloud/dagu/pull/4694" data-terms="dagu pr 4694 security eval upstream"><span>Inspect dagucloud/dagu #4694</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://github.com/dosco/deeporg/pull/702" data-terms="deeporg pr 702 cas upstream go"><span>Inspect dosco/deeporg #702</span><span class="cmdk-meta">Open Go PR</span></a></li>
+      <li><a class="cmdk-item" role="option" href="https://github.com/wundergraph/graphql-go-tools/pull/1812" data-terms="wundergraph graphql-go-tools pr 1812 federation nested lists"><span>Inspect wundergraph/graphql-go-tools #1812</span><span class="cmdk-meta">Open Go PR</span></a></li>
       <li><a class="cmdk-item" role="option" href="https://contra.com/imad_eddine_6kio6u47/services" data-terms="contra sprint escrow hire book"><span>Book Fixed-Scope Sprint on Contra</span><span class="cmdk-meta">$249–$399</span></a></li>
       <li><button type="button" class="cmdk-item" role="option" id="cmdk-theme-action" data-terms="theme dark obsidian light mode toggle"><span>Switch Obsidian / Paper Light Theme</span><span class="cmdk-meta">Appearance</span></button></li>
     </ul>
