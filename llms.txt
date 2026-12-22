@@ -11,6 +11,7 @@
 - PkgWall Live Browser WASM Workbench: https://imadeddinedz.github.io/pkgwall/
 - WireVCR Live Browser WASM Playground: https://imadeddinedz.github.io/wirevcr/
 - GitHub: https://github.com/imadeddinedz
+- English Certificate: EF SET 64/100 (C1 Advanced, C2 Reading) - https://cert.efset.org/en/amk9Ri
 - Email: dev.imadeddine@gmail.com
 
 ## Flagship Repositories & Live Products
