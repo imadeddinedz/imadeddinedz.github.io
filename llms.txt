@@ -1,39 +1,39 @@
-# Imad Eddine (imadeddinedz)
+# Imad Eddine Kouadri (imadeddinedz)
 
-> Systems, data-automation & full-stack software engineer based in Chlef, Algeria (UTC+1 · CET full-day & 14:00–20:00 UTC+1 US East overlap).
+> Systems, backend, data-automation & full-stack software engineer based in Chlef, Algeria (UTC+1, full CET overlap & 14:00-20:00 UTC+1 US East overlap).
 
 ## Primary Links
 - Portfolio: https://imadeddinedz.github.io/
 - Case Studies & Architecture Notes: https://imadeddinedz.github.io/case-studies.html
 - Printable Web CV: https://imadeddinedz.github.io/cv.html
 - Single-Page ATS PDF Resume: https://imadeddinedz.github.io/Imad_Eddine_CV.pdf
+- FolioClose Live SaaS: https://folioclose.imad-api.workers.dev
 - PkgWall Live Browser WASM Workbench: https://imadeddinedz.github.io/pkgwall/
 - WireVCR Live Browser WASM Playground: https://imadeddinedz.github.io/wirevcr/
 - GitHub: https://github.com/imadeddinedz
-- Contra Fixed-Scope Escrow Services: https://contra.com/imad_eddine_6kio6u47/services
 - Email: dev.imadeddine@gmail.com
 
-## Flagship Repositories
-- [PkgWall](https://github.com/imadeddinedz/pkgwall) (Go, CGO_ENABLED=0, MCP, WASM): Pre-install static AST capability diff, multi-stage deobfuscation, env->net taint tracking, BFS entrypoint reachability, and live npm/OSV inspection (`https://imadeddinedz.github.io/pkgwall/`). Verified: `11/11` Go packages pass, `100.0%` P/R/F1 across `32` corpus fixtures, `42`-file Next.js/Convex scan in `62.96 ms`.
-- [WireVCR](https://github.com/imadeddinedz/wirevcr) (Go, CGO_ENABLED=0, MCP, WASM): Single-binary AI agent flight recorder, Plane-A/B Copy-on-Write VFS replay engine, Needleman-Wunsch trajectory differ, 6-bucket Tokenflation & prompt-cache profiler, cryptographic `mcp.lock` + DLP/SQL/Shell/CUA firewall. Verified: 18/18 packages pass, 100.00% precision/recall on 30 corpus vectors, 92.0 us median analyze, 1.8 MB gzipped browser WASM engine.
-- [LoafTap](https://github.com/imadeddinedz/loaftap) (Go, CDP, RFC 6455, MCP): Chromium DevTools profiler for W3C Long Animation Frames, Base64 VLQ source-map blame, 2-pass HAR-pinned 3P quarantine, layout-verified dead CSS `.patch` pruner (3,865 B removed at 0.00px max box delta), and Mann-Whitney U + Cliff's d CI gates (0.00% vs 16.00% naive A/A false-positive rate across 100 trials).
-- [LendLoop](https://github.com/imadeddinedz/lendloop) (Next.js 15 App Router, Clerk, Convex, TypeScript, Tailwind v4, self-hosted n8n + Postgres): Privacy-first tool lending platform enforcing minimal public field projection, server-side RBAC + loan overlap guardrails, bidirectional constant-time HMAC-SHA256 webhooks with 300s replay tolerance, and idempotent notifications (20/20 Vitest specs passing).
+## Flagship Repositories & Live Products
+- [WireVCR](https://github.com/imadeddinedz/wirevcr) (Go, CGO_ENABLED=0, MCP, WASM): Single-binary AI agent flight recorder, Plane-A/B Copy-on-Write VFS replay engine, Needleman-Wunsch trajectory differ, token/cache profiler, DLP/SQL/shell guard, 1.8 MB gzipped browser WASM engine. 18/18 Go test packages pass, 100% P/R across 30 security vectors, 92.0 us median analyze. Listed in TensorBlock/awesome-mcp-servers (#8222) and Jenqyang/Awesome-AI-Agents (#946).
+- [PkgWall](https://github.com/imadeddinedz/pkgwall) (Go, CGO_ENABLED=0, MCP, WASM): Zero-dependency AST & lifecycle scanner for npm, PyPI, and Go with deobfuscation, env->net taint tracking, BFS CVE reachability, stdio MCP server, and live WASM tarball/OSV auditor. 11/11 Go packages pass, 100% P/R across 32 fixtures, 42-file monorepo scanned in 62.96 ms.
+- [LoafTap](https://github.com/imadeddinedz/loaftap) (Go, CDP, RFC 6455, MCP): Chromium DevTools profiler for W3C Long Animation Frames, VLQ source-map blame, 2-pass HAR 3P quarantine, layout-verified CSS pruning (3,865 B removed at 0.00px max box delta), and Mann-Whitney U + Cliff's d CI gates. Listed in TensorBlock/awesome-mcp-servers (#8223).
+- [FolioClose](https://folioclose.imad-api.workers.dev) (Cloudflare Workers, Hono, D1 SQLite, Preact/TypeScript): Live STR owner-statement SaaS with OAuth2 PKCE (4 providers), RFC 5545 iCal sync cron, encrypted secrets vault, Whop Standard Webhooks billing, and 67/67 Vitest tests passing.
+- [LendLoop](https://github.com/imadeddinedz/lendloop) (Next.js 15, Clerk, Convex, n8n + Postgres): HMAC-SHA256 webhooks (300s replay guard) and 20/20 Vitest specs passing.
 
-## Production Data Engineering & Founder Experience
-- Multi-Branch Legacy ERP to Power BI Consolidation (Chlef, Medea & Relizane, Algeria): Integrated 3 separate legacy showroom ERP databases across 3 Algerian wilayas into one unified Power BI reporting model plus a wholesale distribution depot ERP feed, automating cross-branch reconciliation.
-- OptiDZ (optidz.com, private repo, founder project): ERP schema auto-discovery, dirty-data normalization & business-aware AI SaaS built ~90% launch-ready (Electron local DB connector, Node.js/Express/Prisma/PostgreSQL backend, Next.js 14/TypeScript UI, AWS Bedrock AI assistant, Terraform IaC) prior to losing AWS account access.
+## Work Experience
+- BI, Data & Operations Associate - Vision / LG Distributor (Chlef, Algeria, 2026 - Present): Connected 3 showroom ERP databases (Chlef, Medea, Relizane) plus a wholesale depot ERP into a 5-page Power BI reporting model; prepared Konka TV CKD manufacturing specification packages (~3,000 initial units); supported marketing, pricing, and vendor coordination with Chinese suppliers.
+- OptiDZ (optidz.com, 2026, Paused): Built Electron local DB bridge, schema auto-discovery API (Node.js, Express, Prisma, PostgreSQL), Next.js 14 analytics frontend, AWS Bedrock Q&A assistant, and Terraform IaC (~90% launch-ready before AWS account access loss).
 
-## Upstream Go Contributions (Merged & Open PRs)
-- https://github.com/dagucloud/dagu/pull/4694 — Prevent command substitution of expanded variables in eval fields
-- https://github.com/dagucloud/dagu/pull/4703 — Share WEBHOOK_PAYLOAD_FILE copy with isolated steps & reset retry state
-- https://github.com/dagucloud/dagu/pull/4738 — Renew scheduler lock lease before planner flushes & cancel/await Init on Stop (Fixes #4725)
-- https://github.com/dagucloud/dagu/pull/4740 — Serialize GitSync local DAG writes, deletes, and handoffs under DAG store write lock (Fixes #4726)
-- https://github.com/dosco/deeporg/pull/701 — Persist gj_config apply writes & respect managed artifact store
-- https://github.com/dosco/deeporg/pull/702 — Version-checked compare-and-swap writes for stored configuration
-- https://github.com/wundergraph/graphql-go-tools/pull/1812 — Flatten arbitrarily nested arrays during GraphQL federation fetch path entity selection
-- https://github.com/kenn-io/agentsview/pull/3675 — [MERGED] Decode OpenClaw SQLite schema 43 navigation_json events (Fixes #3660)
-- https://github.com/StaysUp/agentbus/pull/268 — Return 404 consistently across session context & search endpoints (Fixes #260, contributor-approved)
-- https://github.com/StaysUp/agentbus/pull/287 — Peer review approval on session event filter alignment
+## Upstream Go Contributions (8 Merged, 1 Open)
+- https://github.com/dagucloud/dagu/pull/4694 - [MERGED] Blocked shell command substitution in eval fields
+- https://github.com/dagucloud/dagu/pull/4703 - [MERGED] Safe webhook payload isolation & retry state reset
+- https://github.com/dagucloud/dagu/pull/4738 - [MERGED] Scheduler lock lease renewal & cancel Init on Stop (Fixes #4725)
+- https://github.com/dagucloud/dagu/pull/4740 - [MERGED] Serialize GitSync writes under DAGRepository.WithWriteLock (Fixes #4726)
+- https://github.com/dosco/deeporg/pull/701 - [MERGED] Persist gj_config apply writes to artifact stores
+- https://github.com/dosco/deeporg/pull/702 - [MERGED] Version-checked CAS config updates
+- https://github.com/kenn-io/agentsview/pull/3675 - [MERGED] Decode OpenClaw SQLite schema_version 43 navigation_json events
+- https://github.com/StaysUp/agentbus/pull/268 - [MERGED] Return 404 consistently across session context & search endpoints
+- https://github.com/wundergraph/graphql-go-tools/pull/1812 - [OPEN] Flatten arbitrarily nested arrays in GraphQL federation selectItems
 
 ## Education
-- B.A. in Economics (In Progress) — Hassiba Benbouali University of Chlef (UHBC, El Hassania Campus), Chlef, Algeria.
+- Commerce & Business Sciences (1st Year, In Progress) - Hassiba Benbouali University of Chlef (UHBC, El Hassania Campus), Chlef, Algeria.
