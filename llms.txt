@@ -21,7 +21,7 @@
 - [LendLoop](https://github.com/imadeddinedz/lendloop) (Next.js 15, Clerk, Convex, n8n + Postgres): HMAC-SHA256 webhooks (300s replay guard) and 20/20 Vitest specs passing.
 
 ## Work Experience
-- BI, Data & Operations Associate - Vision / LG Distributor (Chlef, Algeria, 2026 - Present): Connected 3 showroom ERP databases (Chlef, Medea, Relizane) plus a wholesale depot ERP into a 5-page Power BI reporting model; prepared Konka TV CKD manufacturing specification packages (~3,000 initial units); supported marketing, pricing, and vendor coordination with Chinese suppliers.
+- BI, Data & Operations Associate - Vision / LG Distributor (Chlef, Algeria, 2026 - Present): Connected 3 showroom ERP databases (Chlef, Medea, Relizane) plus a wholesale depot ERP into a 5-page Power BI reporting model; supported digital marketing, pricing analysis, product specification prep, and international supplier coordination.
 - OptiDZ (optidz.com, 2026, Paused): Built Electron local DB bridge, schema auto-discovery API (Node.js, Express, Prisma, PostgreSQL), Next.js 14 analytics frontend, AWS Bedrock Q&A assistant, and Terraform IaC (~90% launch-ready before AWS account access loss).
 
 ## Upstream Go Contributions (8 Merged, 1 Open)
